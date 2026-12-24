@@ -8,7 +8,7 @@
 
 ## 目录
 
-编号留有空位，便于日后插入；未挂链接的条目是待写章节。
+编号留有空位，便于日后插入。
 
 **约定**：度规号差 $\eta = \mathrm{diag}(-,+,+,+)$（Wald/Carroll 及量子引力文献的惯例，与 QFT 书的 $(+1,-1,-1,-1)$ 相反，对照在首次出现处给出）；默认 $c = 1$、显式保留 $G_N$，涉及量子化时恢复 $\hbar$。
 
@@ -26,18 +26,18 @@
 6. [Schwarzschild 解与黑洞几何](docs/06-schwarzschild.md)：球对称 ansatz 解出 $f=1-2G_NM/r$、Birkhoff 定理、Kretschmann 判据（$r=2G_NM$ 非奇异）、Kruskal 延拓与四区域、有效势与 ISCO $6G_NM$、光线偏折 $4G_NM/b$、视界面积与 $T,S$ 预告
 7. [因果结构](docs/07-causal-structure.md)：光锥与因果序、全局双曲与 Cauchy 面、因果菱形（两张零片 + caps + 角点 $S$）——$I^\pm$/$J^\pm$、依赖域、MOTS，"零锥量子化"的舞台为何是菱形
 8. [零超曲面几何](docs/08-null-hypersurface-geometry.md)：零生成元与仿射参数、横向度规 $q_{ab}$、膨胀/剪切/扭转、Raychaudhuri 方程与聚焦、面积振幅 $\varrho$ 的 ODE ——"引力时钟"与"面积上界"的物理核心，全书面向量子化目标的第一块基石
-9. 特征初值问题：零锥上的初始数据、double null 片、解的存在性与延拓——"在零锥上解约束"的存在性依据
+9. [特征初值问题](docs/09-characteristic-initial-value.md)：零锥上的初始数据、double null 片、解的存在性与延拓——"在零锥上解约束"的存在性依据
 
 ### 第三部分：边界、约束与相空间（面向量子化）
 
 10. [带边界的作用量](docs/10-boundary-terms-action.md)：GHY 边界项与 Dirichlet 变分原理、Brown–York 张量与 ADM 质量、零边界为什么没有 GHY（$\sqrt h=0$）、$\int\sqrt q\,\Theta$ 是全导数 ⇒ 角点项、缝合时 GHY 相消
-11. ADM 哈密顿形式与约束：超哈密顿约束与动量约束、时间问题（与[QFT 书量子引力导览的自检题 4](../qft-sm/docs/stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)的参数化粒子玩具模型对上）
+11. [ADM 哈密顿形式与约束](docs/11-adm-hamiltonian-constraints.md)：超哈密顿约束与动量约束、时间问题（与[QFT 书量子引力导览的自检题 4](../qft-sm/docs/stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)的参数化粒子玩具模型对上）
 12. [协变相空间与守恒荷](docs/12-covariant-phase-space.md)：预辛势 $\theta$、辛流形式 $\omega=\delta\theta$、$\Omega$ 与切片无关、$\delta H_\xi=\int_{\partial\Sigma}Q_\xi$、Komar 质量与 Wald 熵 $S=2\pi\oint Q=A/4G$、边缘模与角点 boost 荷 $K=\mathcal A/8\pi G$——经典侧收官章，QFT 书第 9 阶段的直接前置
 
 ### 第四部分：黑洞热力学（桥接量子）
 
-13. 黑洞热力学初步：黑洞力学四定律、Hawking 温度与熵（概念级；量子细节见 QFT 书第 9 阶段的弯曲时空篇）
-14. （选学）2+2 分解与 double null 叶层
+13. [黑洞热力学初步](docs/13-black-hole-thermodynamics.md)：黑洞力学四定律、Hawking 温度与熵（概念级；量子细节见 QFT 书第 9 阶段的弯曲时空篇）
+14. [（选学）2+2 分解与 double null 叶层](docs/14-two-plus-two-double-null.md)
 
 ## 与其他书的接口
 

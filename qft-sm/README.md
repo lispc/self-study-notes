@@ -41,7 +41,7 @@
 - **诺特定理**（对称性 ↔ 守恒律——这是整个标准模型的思想骨架）
 - 洛伦兹变换、四维矢量、相对论性运动学
 
-教材：Goldstein《经典力学》前几章，或朗道《力学》、梁昆淼。本阶段两块内容的路线图版见[理论力学书](../classical-mechanics/README.md)（分析力学）与[电动力学书](../electrodynamics/README.md)（狭义相对论收官部分）——笔记写完前以上述教材为准。
+教材：Goldstein《经典力学》前几章，或朗道《力学》、梁昆淼。本阶段两块内容的完整讲义见[理论力学书](../classical-mechanics/README.md)（分析力学）与[电动力学书](../electrodynamics/README.md)（狭义相对论收官部分）。
 
 **自检**：能从作用量推出运动方程；能说清诺特定理在讲什么。
 
@@ -93,7 +93,7 @@ QFT = 量子力学 + 狭义相对论。量子力学不过关，后面全是空�
 
 ## 第 5 阶段：对称性与群论补课（与第 4 阶段后期并行）
 
-- 李群/李代数，SU(2)、SU(3) 的表示论
+- [李群/李代数，SU(2)、SU(3) 的表示论](docs/stage-05-symmetry-group-theory/01-lie-groups-su2-su3.md)
 - [整体对称 vs 规范对称](docs/stage-05-symmetry-group-theory/02-global-vs-gauge-symmetry.md)
 - 自发对称性破缺、Goldstone 定理、Higgs 机制（[笔记](docs/stage-05-symmetry-group-theory/03-ssb-goldstone-higgs.md)）
 
@@ -107,7 +107,7 @@ QFT = 量子力学 + 狭义相对论。量子力学不过关，后面全是空�
 2. **电弱统一**：SU(2)×U(1)、希格斯机制、W/Z/光子质量谱、费米子质量来自 Yukawa 耦合（[笔记](docs/stage-06-standard-model/02-electroweak-unification.md)）
 3. **QCD**：色 SU(3)、夸克禁闭、部分子模型、跑动耦合（[笔记](docs/stage-06-standard-model/03-qcd.md)）
 4. **标准模型拉氏量**：三部分拼起来，逐项读懂那一页著名的公式（[笔记](docs/stage-06-standard-model/04-standard-model-lagrangian.md)）
-5. 选学深化：反常（anomaly）与相消、CKM 矩阵与 CP 破坏、中微子质量、超出标准模型的问题
+5. **选学深化**：反常（anomaly）与相消、CKM 矩阵与 CP 破坏、中微子质量、超出标准模型的问题（[笔记](docs/stage-06-standard-model/05-anomalies-ckm-neutrinos-bsm.md)）
 
 教材：Schwartz 后半本；Cheng & Li《Gauge Theory of Elementary Particle Physics》；Griffiths《Introduction to Elementary Particles》（偏现象学，可当先导读物）。
 
@@ -129,7 +129,7 @@ QFT = 量子力学 + 狭义相对论。量子力学不过关，后面全是空�
 
 选读教材：Zwiebach《A First Course in String Theory》前 14 章；概念问题读 Rovelli《Quantum Gravity》；渐近安全读 Reuter & Saueressig。任何一家的系统学习都是以学期计的独立支线，不属于本书主线。
 
-读完导览想继续深入，走[第 9 阶段](#第-9-阶段代数量子引力专题选学)专题；几何与经典前置见[广义相对论书](../general-relativity/README.md)的[第 5s 章一阶引力](../general-relativity/docs/05s-first-order-gravity.md)、[第 7 章因果结构](../general-relativity/docs/07-causal-structure.md)、[第 8 章零超曲面几何](../general-relativity/docs/08-null-hypersurface-geometry.md)、[第 10 章带边界的作用量](../general-relativity/docs/10-boundary-terms-action.md)、[第 12 章协变相空间](../general-relativity/docs/12-covariant-phase-space.md)（均已写完），以及第 11 章 ADM（待写）。
+读完导览想继续深入，走[第 9 阶段](#第-9-阶段代数量子引力专题选学)专题；几何与经典前置见[广义相对论书](../general-relativity/README.md)的[第 5s 章一阶引力](../general-relativity/docs/05s-first-order-gravity.md)、[第 7 章因果结构](../general-relativity/docs/07-causal-structure.md)、[第 8 章零超曲面几何](../general-relativity/docs/08-null-hypersurface-geometry.md)、[第 10 章带边界的作用量](../general-relativity/docs/10-boundary-terms-action.md)、[第 11 章 ADM](../general-relativity/docs/11-adm-hamiltonian-constraints.md)、[第 12 章协变相空间](../general-relativity/docs/12-covariant-phase-space.md)（均已写完）。
 
 ## 第 9 阶段：代数量子引力专题（选学）
 

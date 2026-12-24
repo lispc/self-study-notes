@@ -8,19 +8,19 @@
 
 ## 目录
 
-编号留有空位，便于日后插入；未挂链接的条目是待写章节。
+编号留有空位，便于日后插入。
 
 ### 第〇部分：牛顿力学的重审
 
 1. [牛顿力学回顾与批判](docs/01-newtonian-mechanics-review.md)：质点系与守恒律、约束与广义坐标、虚位移与 d'Alembert 原理——为什么牛顿形式不够用
 2. [中心力场](docs/02-central-force-kepler.md)：Kepler 问题的完整解法、轨道分类、Runge–Lenz 矢量（它的量子化身见[量子力学书 06s](../quantum-mechanics/docs/06s-hydrogen-matrix-mechanics.md)）
-3. 刚体运动：欧拉角、惯量张量、陀螺——转动群的力学现身（群语言见[量子力学书第 02 篇](../quantum-mechanics/docs/02-so3-su2-and-angular-momentum.md)）
+3. [刚体运动](docs/03-rigid-body-motion.md)：欧拉角、惯量张量、陀螺——转动群的力学现身（群语言见[量子力学书第 02 篇](../quantum-mechanics/docs/02-so3-su2-and-angular-momentum.md)）
 
 ### 第一部分：拉格朗日力学（对称性第一性原理）
 
 5. [最小作用量原理](docs/05-least-action-principle.md)：从 Galileo 相对性原理 + 时空均匀各向同性推出自由粒子的 $L = \frac12 mv^2$（Landau 式推导）、Euler–Lagrange 方程、拉氏量的非唯一性（$L \to L + \mathrm{d}f/\mathrm{d}t$）
 6. [对称性与守恒律](docs/06-noether-theorem.md)：Noether 定理（力学版）——时间均匀性、空间均匀性、转动不变性分别给出能量、动量、角动量，"守恒律是时空对称性的影子"
-7. 小振动：简正模与本征值问题、分子振动、从 $N$ 个耦合振子到链——[凝聚态书第 2 章声子](../condensed-matter/docs/02-lattice-vibrations-phonons.md)的经典原型
+7. [小振动](docs/07-small-oscillations.md)：简正模与本征值问题、分子振动、从 $N$ 个耦合振子到链——[凝聚态书第 2 章声子](../condensed-matter/docs/02-lattice-vibrations-phonons.md)的经典原型
 
 ### 第二部分：哈密顿力学与几何化
 
@@ -31,9 +31,9 @@
 
 ### 第三部分：深入与现代
 
-13. 可积性与三体问题：第一积分与可积的判定、Poincaré 的三体教训
-14. 混沌与 KAM：非线性振子、Poincaré 截面、KAM 定理说了什么——"经典力学可以多么不确定"，通往[热统书](../thermal-physics/README.md)第 18 章（各态历经与热化）的桥
-15. 经典场引子：从链的连续极限到弦、场的拉格朗日形式与 Noether 定理的场论版——[QFT 书经典场论](../qft-sm/docs/stage-03-relativistic-qm/02-lagrangian-field-theory.md)的非相对论预演
+13. [可积性与三体问题](docs/13-integrability-and-three-body.md)：第一积分与可积的判定、Poincaré 的三体教训
+14. [混沌与 KAM](docs/14-chaos-and-kam.md)：非线性振子、Poincaré 截面、KAM 定理说了什么——"经典力学可以多么不确定"，通往[热统书](../thermal-physics/README.md)第 18 章（各态历经与热化）的桥
+15. [经典场引子](docs/15-classical-fields-intro.md)：从链的连续极限到弦、场的拉格朗日形式与 Noether 定理的场论版——[QFT 书经典场论](../qft-sm/docs/stage-03-relativistic-qm/02-lagrangian-field-theory.md)的非相对论预演
 
 ## 与其他书的接口
 
