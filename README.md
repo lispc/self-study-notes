@@ -1,8 +1,18 @@
 # 学习仓库
 
-自学讲义仓库，目前八本书加一个论文阅读专栏（持续写作中），分三类：
+自学讲义仓库，目前十三本书加一个论文阅读专栏（持续写作中），分四类：
 
-## 科学
+## 数学
+
+现代数学主线五本，从工科本科数学（微积分、线性代数、复变函数）出发，第一期目标指向 John Baez *Post-Millennium Problem 1*（朗兰兹互反律与大黎曼猜想）及 2026 年 RH/GRH 证明图谱：
+
+- **[抽象代数](abstract-algebra/README.md)** — 群、环、域、有限域 $\mathbb{F}_{p^n}$、伽罗瓦理论与群表示，数学线的共同代数地基。
+- **[拓扑学](topology/README.md)** — 点集拓扑与局部紧致群、曲面亏格与基本群、同调与上同调、Lefschetz 不动点定理。
+- **[分析与偏微分方程](analysis-pde/README.md)** — 测度与 $L^p$ 空间、Hilbert 空间谱理论、Hilbert–Schmidt 积分核算子与复分析进阶工具（三线定理、Jensen 公式、Mellin 变换）。
+- **[代数几何](algebraic-geometry/README.md)** — 从仿射/射影簇、椭圆曲线与阿贝尔簇，走到概形与点函子、Hasse–Weil Zeta 函数、Weil 猜想、$\ell$-进平展上同调与 Grothendieck 动机。
+- **[数论与自守形式](number-theory/README.md)** — 从黎曼 $\zeta$ 函数、Dirichlet / Dedekind / Artin $L$-函数，经 $p$-进数、阿代尔环与模形式，合龙到尖点自守表示、朗兰兹互反律与大黎曼猜想。
+
+## 物理
 
 物理线七本，按依赖顺序排列：
 
@@ -11,10 +21,10 @@
 - **[广义相对论](general-relativity/README.md)** — 时空几何即引力：微分几何、Einstein 方程、零超曲面与带边界的作用量——QFT 书量子引力支线的几何前置（与量子力学并行读）。
 - **[量子力学](quantum-mechanics/README.md)** — 从旧量子论到多体语言，是热统、QFT 与凝聚态三本书的共同上游。
 - **[热力学与统计力学](thermal-physics/README.md)** — 宏观唯象薄层开路、微观统计为主体、公理化与基础问题封顶，是凝聚态与 QFT 两本书里统计工具的源头。
-- **[量子场论与标准模型自学路线图](qft-sm/README.md)** — 面向本科数学物理基础，目标"真正理解 QFT 与标准模型"。
+- **[量子场论与标准模型](qft-sm/README.md)** — 从经典场论、费曼图与重整化走到标准模型拉氏量，含现代振幅与量子引力支线。
 - **[凝聚态物理入门导论](condensed-matter/README.md)** — 从晶格振动到拓扑物态，与场论笔记大量互相引用。
 
-## 工程
+## 计算机
 
 - **[数字电路设计](digital-design/README.md)** — 从逻辑门到一颗五级流水 RISC-V 核，例子用开源工具链真跑。
 
@@ -22,7 +32,7 @@
 
 - **[论文阅读](paper-reading/README.md)** — 逐篇拆解前沿论文的论证链：每一步用到什么概念、这个概念在仓库哪本书哪一章有推导、哪些是论文自己的新东西。首篇是 Chandrasekaran《An algebraic quantization of gravity from the null cone》（arXiv:2611.34924）。
 
-八本书共享同一套笔记模板（一句话总结、编号小节、5 道带折叠答案的自检题）和同一个本地预览服务器；论文阅读专栏沿用同一套模板。
+十三本书共享同一套笔记模板（一句话总结、编号小节、5 道带折叠答案的自检题）和同一个本地预览服务器；论文阅读专栏沿用同一套模板。
 
 ## 本地预览
 

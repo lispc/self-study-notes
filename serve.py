@@ -20,12 +20,17 @@ PORT = int(os.environ.get("PORT", "9000"))
 
 # 书名目录 → (书的显示名, 一句话描述)
 BOOKS = {
+    "abstract-algebra": ("抽象代数", "群、环、域、有限域、伽罗瓦理论与群表示——现代数学各分支的公共代数语言"),
+    "topology": ("拓扑学", "从点集拓扑、曲面亏格到同调、上同调与 Lefschetz 不动点定理——几何与代数几何的拓扑底座"),
+    "analysis-pde": ("分析与偏微分方程", "从测度、Hilbert 空间与积分核算子到复分析进阶工具——自守形式与偏微分方程的分析地基"),
+    "algebraic-geometry": ("代数几何", "从多项式零点、椭圆曲线与概形，到有限域点计数、Weil 猜想与 Grothendieck 动机"),
+    "number-theory": ("数论与自守形式", "从黎曼 ζ 函数与经典 L-函数家族，经阿代尔与模形式，走向尖点自守表示、朗兰兹互反律与大黎曼猜想"),
     "classical-mechanics": ("理论力学", "对称性推出作用量、几何化收尾到混沌与 KAM——量子理论的对口预科"),
     "electrodynamics": ("电动力学", "场概念与狭义相对论的诞生地——通向 QFT 的第一座桥"),
     "general-relativity": ("广义相对论", "时空几何即引力：从微分几何到零超曲面与带边界的作用量——量子引力的经典入口"),
     "quantum-mechanics": ("量子力学", "从旧量子论到多体语言——QFT 与凝聚态的共同上游"),
     "thermal-physics": ("热力学与统计力学", "宏观唯象开路、微观统计为主体、公理化封顶——凝聚态与 QFT 统计工具的源头"),
-    "qft-sm": ("量子场论与标准模型 · 自学路线图", "从数学补课到标准模型拉氏量"),
+    "qft-sm": ("量子场论与标准模型", "从经典场论、费曼图与重整化走到标准模型拉氏量，含现代振幅与量子引力支线"),
     "condensed-matter": ("凝聚态物理入门导论", "从晶格振动到拓扑物态——场论思想的应用现场"),
     "digital-design": ("数字电路设计", "从逻辑门到一颗五级流水 RISC-V 核"),
     "paper-reading": ("论文阅读", "逐篇拆解前沿论文的论证链——概念与前置知识指向仓库对应章节"),
@@ -33,9 +38,10 @@ BOOKS = {
 
 # 首页的分类（slug 必须在 BOOKS 中；未列入任何分类的书归入末尾的"其他"）
 CATEGORIES = {
-    "科学": ["classical-mechanics", "electrodynamics", "general-relativity",
+    "数学": ["abstract-algebra", "topology", "analysis-pde", "algebraic-geometry", "number-theory"],
+    "物理": ["classical-mechanics", "electrodynamics", "general-relativity",
              "quantum-mechanics", "thermal-physics", "qft-sm", "condensed-matter"],
-    "工程": ["digital-design"],
+    "计算机": ["digital-design"],
     "论文阅读": ["paper-reading"],
 }
 

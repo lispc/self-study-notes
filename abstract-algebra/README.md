@@ -1,0 +1,34 @@
+# 抽象代数
+
+> 面向具备大学工科数学基础（微积分、线性代数、复变函数）的自学者。本书是整个`数学`分类的共同上游，也是[代数几何](../algebraic-geometry/README.md)与[数论与自守形式](../number-theory/README.md)的公共代数底座。主线观点：**抽象代数不是为了把简单事情写抽象，而是为了把"对称性"（群）、"多项式与数域的算术"（环与域）以及"对象之间的映射结构"（模与范畴）提炼成可跨领域复用的机器**。第一期 7 章直奔理解 John Baez *Post-Millennium Problem 1*（朗兰兹互反律与大黎曼猜想）所需的全部代数语言。
+>
+> 参考主线教材：Dummit & Foote《Abstract Algebra》；Artin《Algebra》；Serre《Linear Representations of Finite Groups》（第 6 章）。
+
+---
+
+## 目录
+
+编号留有空位，便于日后随 *Post-Millennium Problems* 系列持续增补。
+
+### 第一部分：群、环、域
+
+1. [群、商群与群作用](docs/01-groups-quotients-actions.md)：群公理与对称性视角、$\mathbb{Z}/n\mathbb{Z}$ 与 $(\mathbb{Z}/p\mathbb{Z})^\times$、$S_n$ 与 $\mathrm{GL}_n(F)$、Lagrange 定理、正规子群与第一同构定理、群作用与轨道-稳定化子定理
+2. [交换环、理想与素理想](docs/02-rings-ideals-primes.md)：交换含幺环、整环与域、理想与商环、素理想与极大理想、UFD/PID、中国剩余定理——以 $\mathbb{Z}[x,y]/(x^2+y^2-1)$ 首次解释"圆 $x^2+y^2=1$ 的素数"
+3. [域扩张与代数数](docs/03-fields-extensions-algebraic-numbers.md)：特征与素域、扩张次数与塔律、代数元与极小多项式、分裂域、可分与正规扩张、代数数域与代数闭包 $\overline{\mathbb{Q}}$
+4. [有限域 $\mathbb{F}_{p^n}$ 与 Frobenius 自同构](docs/04-finite-fields.md)：素数幂阶、存在唯一性证明、乘法群循环性、$\mathrm{Frob}_p\colon x \mapsto x^p$ 生成 $\operatorname{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p) \cong \mathbb{Z}/n\mathbb{Z}$、不动点刻画 $\mathbb{F}_{p^n}$
+
+### 第二部分：伽罗瓦理论与表示
+
+5. [伽罗瓦理论与绝对伽罗瓦群](docs/05-galois-theory.md)：伽罗瓦扩张与基本定理、三个经典算例（$\mathbb{Q}(\sqrt{2},\sqrt{3})$、$\mathbb{Q}(\sqrt[3]{2},\omega)$、分圆域 $\mathbb{Q}(\zeta_n)$）、不可根式解纲要、投射极限与绝对伽罗瓦群 $G_{\mathbb{Q}} = \operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$
+6. [群表示论基础：特征标与对偶表示](docs/06-group-representations.md)：线性表示与不可约分解、Maschke 定理与 Schur 引理、特征标正交关系、直和/张量积/对称幂/外幂、对偶（反步）表示 $\tilde{\rho}$、$S_3$ 与 $\mathbb{Z}/n\mathbb{Z}$ 完整算例、到拓扑群幺正表示的过渡
+
+### 第三部分：结构与范畴准备
+
+7. [模、张量积与范畴直觉](docs/07-modules-tensors-categories.md)：环上的模、自由模与挠模、张量积与基扩张、正合列与链复形预告、范畴/函子/自然变换与 Yoneda 引理直觉——为"点函子" $R \mapsto X(R)$ 与动机铺路
+
+## 与其他书的接口
+
+- 下游是[代数几何](../algebraic-geometry/README.md)：第 2 章（素理想与圆的坐标环）对接概形与 $\operatorname{Spec} R$；第 4 章（有限域与 Frobenius）对接 Hasse–Weil Zeta 函数与 Weil 猜想；第 7 章（函子与 Yoneda 直觉）对接点函子与 Grothendieck 动机。
+- 下游是[数论与自守形式](../number-theory/README.md)：第 5 章（绝对伽罗瓦群）与第 6 章（群表示、特征标、对称幂、对偶表示）直接支撑 Dirichlet 特征、Artin $L$-函数以及 $\mathrm{GL}_n(\mathbb{A}_{\mathbb{Q}})$ 的尖点自守表示。
+- 与[拓扑学](../topology/README.md)：第 7 章的链复形与正合列直觉支撑同调/上同调；第 1 章的群作用呼应覆盖空间与基本群。
+- 与物理线[量子力学书](../quantum-mechanics/README.md)：第 02 篇（SO(3)/SU(2) 与角动量）是第 6 章表示论在连续李群上的物理原型。

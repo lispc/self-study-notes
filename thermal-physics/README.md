@@ -1,6 +1,6 @@
 # 热力学与统计力学
 
-> 面向有本科量子力学基础的自学者（量子力学见[量子力学书](../quantum-mechanics/README.md)）。主线观点：**热力学与统计力学是同一理论的两种读法**——宏观唯象给出定律，微观统计给出定律的理由，公理化给出定律的最终形态。结构据此安排：现象热力学压成薄层开路（只讲宏观可测量的东西，并留下宏观理论答不了的问题）→ 微观统计为主体（量子为本、经典统计作为高温低密度极限，直接复用量子力学书的密度矩阵语言）→ 公理化与基础问题封顶（熵公设、各态历经、时间之箭）。本书是[凝聚态物理导论](../condensed-matter/README.md)与[QFT 路线图](../qft-sm/README.md)中全部统计工具的源头。
+> 面向有本科量子力学基础的自学者（量子力学见[量子力学书](../quantum-mechanics/README.md)）。主线观点：**热力学与统计力学是同一理论的两种读法**——宏观唯象给出定律，微观统计给出定律的理由，公理化给出定律的最终形态。结构据此安排：现象热力学压成薄层开路（只讲宏观可测量的东西，并留下宏观理论答不了的问题）→ 微观统计为主体（量子为本、经典统计作为高温低密度极限，直接复用量子力学书的密度矩阵语言）→ 公理化与基础问题封顶（熵公设、各态历经、时间之箭）。本书是[凝聚态物理导论](../condensed-matter/README.md)与[QFT 书](../qft-sm/README.md)中全部统计工具的源头。
 >
 > 参考主线教材：Schroeder《An Introduction to Thermal Physics》打底 + Pathria & Beale《Statistical Mechanics》查细节；公理化部分参考 Callen《Thermodynamics and an Introduction to Thermostatistics》；基础问题部分参考 Jaynes 文集与 Lebowitz 综述（Rev. Mod. Phys. 71, S346 (1999)）。
 

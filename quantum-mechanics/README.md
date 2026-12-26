@@ -1,6 +1,6 @@
 # 量子力学
 
-> 面向有本科数学物理基础（微积分、线性代数、常微分方程、普物）的自学者。本书是[量子场论路线图](../qft-sm/README.md)与[凝聚态物理导论](../condensed-matter/README.md)两本书的**共同上游**：QFT = 量子力学 + 狭义相对论，凝聚态全书则以多体量子力学为工作语言。主线观点：**从旧量子论走到多体语言与几何相位**——形式体系、精确可解体系、近似方法、二次量子化与线性响应、外场中的粒子与 Berry 相位，一条线串到底。
+> 面向有本科数学物理基础（微积分、线性代数、常微分方程、普物）的自学者。本书是[量子场论与标准模型](../qft-sm/README.md)与[凝聚态物理导论](../condensed-matter/README.md)两本书的**共同上游**：QFT = 量子力学 + 狭义相对论，凝聚态全书则以多体量子力学为工作语言。主线观点：**从旧量子论走到多体语言与几何相位**——形式体系、精确可解体系、近似方法、二次量子化与线性响应、外场中的粒子与 Berry 相位，一条线串到底。
 >
 > 参考主线教材：Sakurai《现代量子力学》、Griffiths《量子力学概论》、Shankar《Principles of Quantum Mechanics》。
 
@@ -59,7 +59,7 @@
 
 ## 与另两本书的接口
 
-- 本书整体 = [QFT 路线图](../qft-sm/README.md)的第 2 阶段：QFT = 量子力学 + 狭义相对论，本书正是其中"量子力学"那一半。
+- 本书整体 = [QFT 书](../qft-sm/README.md)的第 2 阶段：QFT = 量子力学 + 狭义相对论，本书正是其中"量子力学"那一半。
 - 相对论量子力学入门（Klein–Gordon / Dirac 方程的引入，以及负能量解、多粒子问题等困难——正是 QFT 存在的理由）在 QFT 书：[Klein–Gordon 与 Dirac 方程](../qft-sm/docs/stage-03-relativistic-qm/01-klein-gordon-and-dirac.md)；本书 06s2 是 Dirac 方程的精确解补充。
 - 路径积分的场论化（从量子力学路径积分到场的路径积分）在 QFT 书：[路径积分表述](../qft-sm/docs/stage-04-qft-core/07-path-integral.md)；本书 06s3 是它的量子力学源头例子。
 - 与[凝聚态物理导论](../condensed-matter/README.md)的接口：
