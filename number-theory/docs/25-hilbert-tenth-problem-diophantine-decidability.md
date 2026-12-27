@@ -149,6 +149,8 @@ $$\boxed{\;A \subseteq \mathbb{N}^m \text{ 是丢番图集} \;\iff\; A \text{ �
 | 全局域 $\mathbb{F}_q[t]$ 与 $\mathbb{F}_q(t)$ | **不可判定** | Denef（1979）、Pheidas（1991）、Videla（1994） |
 | 有理数域 $\mathbb{Q}$ | **至今开放！** | 受 Mazur 猜想约束；Koenigsmann（2016）证明 $\mathbb{Z}$ 在 $\mathbb{Q}$ 中 $\forall$-可定义 |
 
+（关于为什么 $\mathbb{C}, \mathbb{R}, \mathbb{Q}_p$ 满足量词消去而属于“温顺几何”，以及 o-极小性与 Pila–Wilkie 定理如何反过来攻克 Manin–Mumford 与 André–Oort 等丢番图猜想，详见补充章[第 25s 章](./25s-model-theory-tame-geometry-diophantine.md)。）
+
 ### 4.2 核心归约原则（丢番图定义 $\mathbb{Z}$）与单位群瓶颈
 
 要证明某个环 $R$（例如数域整数环 $\mathcal{O}_K$）上的 $\mathrm{H10}(R)$ 不可判定，最直接的思路就是**“在 $R$ 内部用丢番图方程把 $\mathbb{Z}$ 认出来”**！一旦存在 $P \in R[a, \vec{x}]$ 使

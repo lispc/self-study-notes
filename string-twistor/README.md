@@ -17,6 +17,7 @@
 | --- | --- |
 | **扭量理论主线（Penrose → Ward/ADHM → 扭量弦/天球全息）** | 拓扑 `05–06` + 代几 `09` + QFT `7.1–7.2` → 本书 `01 → 03 → 04 → 05` |
 | **弦-膜与全息主线（玻色弦 → 超弦 → D-膜/M-理论 → AdS/CFT）** | 拓扑 `05–06` + 代几 `09–11` + 数论 `02, 07` → 本书 `01 → 02 → 06 → 07 → 08 → 09` |
+| **魔群月光（VOA 与 Borcherds 证明）** | 数论 `07, 07s3` + 抽象代数 `08` → 本书 `01 → 06 → 01s` |
 
 ---
 
@@ -27,6 +28,7 @@
 ### 第一部分：共形场论与超对称桥梁
 
 1. [二维共形场论：Virasoro 代数、OPE、鬼场与模不变性](docs/01-two-dimensional-cft.md)：Witt 与 Virasoro 代数、径向有序与 Wick 定理算出 $c=1$ 与 $c=1/2$、顶点算符共形权 $h=\alpha' k^2/4$、鬼场中心荷 $c_{bc}=-26$ 与 $c_{\beta\gamma}=+11$、环面配分函数与 $\mathrm{SL}_2(\mathbb{Z})$ 模不变性（附 Cardy 熵公式推导）
+   - 1s. [顶点算子代数与魔群月光：从格 VOA、轨形到 Borcherds 证明](docs/01s-vertex-operator-algebras-monstrous-moonshine.md)：VOA 公理与 Zhu 定理（$c=24$ 全纯 VOA 特征标 $=J+\dim V_1$）、格 VOA 与 $V_{E_8}$ 的 $248$、Leech 格 VOA 特征标 $j-720$、FLM 轨形构造（扭曲基态权 $3/2$、简并 $2^{12}$，$V^\natural_2=300+98280+98304=196884$，$\operatorname{ch}V^\natural=J$）、Borcherds 证明（no-ghost 定理、魔群李代数 $\dim\mathfrak{m}_{(m,n)}=c(mn)$、分母恒等式 $p^{-1}\prod(1-p^mq^n)^{c(mn)}=J(p)-J(q)$ 与复制公式）、Mathieu/本影月光与模拟模形式导览
 2. [高维旋量、Clifford 代数、超对称与 BPS 态](docs/02-supersymmetry-high-dim-spinors.md)：Bott 周期模 8 旋量表（$D=10$ 唯一 Majorana–Weyl 高维壳上匹配 $8=8$）、4D $\mathcal{N}=1$ 超代数与 $\operatorname{Tr}(-1)^F=0$、Grassmann 超空间与 Wess–Zumino 模型、中心荷与 BPS 界 $M\ge\lvert Z\rvert$
 
 ### 第二部分：扭量理论
@@ -48,3 +50,4 @@
 
 - **数学上游**：[拓扑学](../topology/README.md)第 5–6 章（纤维丛、$\mathcal{O}(n)$、BPST 瞬子、Chern–Weil 与指标定理）；[代数几何](../algebraic-geometry/README.md)第 9–11 章（复流形、层上同调、$\mathbb{CP}^1$ 线丛上同调、Kähler/Hodge 菱形、Calabi–Yau 与镜像对称）；[数论与自守形式](../number-theory/README.md)第 2 章（$\zeta(-1)=-1/12$）、第 7 章（$\mathrm{SL}_2(\mathbb{Z})$ 模形式与 $\eta(\tau)$）与第 21 章（基本域 $\mathcal{F}$）。
 - **物理上游**：[量子场论与标准模型](../qft-sm/README.md)第 4–6 阶段与第 7 阶段（旋量螺旋度与 $\mathcal{N}=4$ SYM）、第 8 阶段（量子引力候选地图）；[广义相对论](../general-relativity/README.md)第 1–5、7、13 章（微分形式、Weyl 曲率、EH 作用量、因果结构与黑洞热力学）。
+- **魔群月光专题**：本书[第 1s 章](docs/01s-vertex-operator-algebras-monstrous-moonshine.md)与[数论第 7s3 章](../number-theory/docs/07s3-modular-functions-hauptmoduln-lattice-theta-series.md)（Hauptmoduln、偶幺模格 Theta 级数、Conway–Norton 猜想的模形式陈述）、[抽象代数第 8 章](../abstract-algebra/docs/08-finite-simple-groups-sporadic-monster.md)（有限单群分类、Leech 格与 Conway 群、魔群与 Griess 代数）构成三章系列：数论给模函数，代数给群，本章用顶点算子代数把两者装进同一个空间 $V^\natural$ 并走完 Borcherds 证明。
