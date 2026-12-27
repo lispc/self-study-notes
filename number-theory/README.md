@@ -33,7 +33,12 @@
 8. [$\mathrm{GL}_n(\mathbb{A}_{\mathbb{Q}})$ 的尖点自守表示与自守 $L$-函数](docs/08-cuspidal-automorphic-representations.md)：从 $n=1,2$ 推广到 $\mathrm{GL}_n(\mathbb{A}_{\mathbb{Q}})$、尖点条件的精确含义与作用、幺正归一化、Flath 受限张量积分解与 Satake 参数、自守 $L$-函数 $L(s,\pi)$、完备化 $\Lambda(s,\pi)$、对偶表示 $\tilde{\pi}$ 与 Godement–Jacquet 函数方程
 9. [朗兰兹互反律、大黎曼猜想与函子性](docs/09-langlands-reciprocity-and-grh.md)：完整陈述 *Post-Millennium Problem 1*、拆解 $L(M,s)=L(s-k/2,\pi)$ 中的 $-k/2$ 偏移、逐条推演五大推论（$L(H^k)$ 临界线、$\zeta_X$ 半整数零点与整数极点、任意亏格曲线与阿贝尔簇模性、Artin 猜想、动机来源的朗兰兹函子性），以及全系列经典特例总表
 
+### 第四部分：特殊值、BSD 与 Bloch–Kato 猜想
+
+10. [解析类数公式、Mordell–Weil 定理与 BSD 猜想](docs/10-elliptic-curves-bsd-conjecture.md)：0 维原型 Dirichlet 解析类数公式、Mordell–Weil 定理（Kummer + Selmer + Néron–Tate 高度递降）、Shafarevich–Tate 群 $\text{Ш}(E/\mathbb{Q})$ 与 Hasse 原理障碍、BSD 秩公式与首项系数公式逐项拆解
+11. [Bloch–Kato 猜想与 Tamagawa 数猜想](docs/11-bloch-kato-tamagawa-number-conjecture.md)：从 Beilinson 到 Bloch–Kato、极简 $p$-进 Hodge 理论与晶体局部条件 $H^1_f(\mathbb{Q}_p,V_p)$、广义 $\text{Ш}(M)$ 与 Tamagawa 数 $\operatorname{Tam}(M)=1$、完整陈述 Kings Conjectures 1.2.3 & 1.2.4（*Post-Millennium Problem 2*）及大一统验算总表
+
 ## 与其他书的接口
 
 - 上游是[抽象代数](../abstract-algebra/README.md)（第 4–6 章：有限域、伽罗瓦群、群表示与对偶表示）、[拓扑学](../topology/README.md)（第 1 章：局部紧致群与 Haar 测度）、[分析与偏微分方程](../analysis-pde/README.md)（第 2–4 章：Hilbert–Schmidt 核、谱理论、三线定理、Jensen 公式与 Mellin 变换）以及[代数几何](../algebraic-geometry/README.md)（第 2、2s、4–7 章：椭圆曲线、CM 形式群与 Chowla–Selberg 周期、Hasse–Weil $\zeta_X(s)$、Weil 猜想、$\ell$-进上同调与 Grothendieck 动机）。
-- 第 3 章的 $L(s,\chi_4)$ 直接对应代数几何第 4 章的圆 Zeta 函数 $\zeta_C(s)=\zeta(s-1)/L(s,\chi_4)$；第 7 章的椭圆曲线模性直接对应代数几何第 2、4 章的 $E$ 与 $L(E,s)$；第 02s、03s、04s、05s、07s 五篇补充章与代数几何第 02s 章共同组成[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)（Alpöge 2026 RH/GRH 证明路线）的完整工具箱；第 9 章收束 *Post-Millennium Problem 1* 主线。
+- 第 3 章的 $L(s,\chi_4)$ 直接对应代数几何第 4 章的圆 Zeta 函数 $\zeta_C(s)=\zeta(s-1)/L(s,\chi_4)$；第 7 章的椭圆曲线模性直接对应代数几何第 2、4 章的 $E$ 与 $L(E,s)$；第 02s、03s、04s、05s、07s 五篇补充章与代数几何第 02s 章共同组成[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)（Alpöge 2026 RH/GRH 证明路线）的完整工具箱；第 9 章收束 *Post-Millennium Problem 1* 主线；第 10–11 章配合[代数几何第 8 章](../algebraic-geometry/docs/08-motivic-cohomology-beilinson-conjectures.md)收束 *Post-Millennium Problem 2*（BSD 与 Bloch–Kato / Tamagawa 数猜想）。

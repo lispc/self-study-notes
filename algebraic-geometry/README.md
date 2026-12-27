@@ -26,8 +26,9 @@
 5. [Weil 猜想：从有限域到全局临界线](docs/05-weil-conjectures.md)：有理性、函数方程、有限域上的黎曼猜想与 Betti 数比较；关键桥梁——为何局部 $\lvert\alpha\rvert = p^{k/2}$ 推出全局 $L(H^k(X),s)$ 的临界线是 $\mathrm{Re}(s)=(k+1)/2$，以及 $\zeta_X(s)$ 零点/极点分布
 6. [Weil 上同调与 $\ell$-进平展上同调导览](docs/06-weil-cohomology-and-etale-cohomology.md)：为何有限域上需要新的上同调、Weil 上同调公理与 Lefschetz 迹公式、平展态射与 $H^k_{\text{ét}}(X_{\overline{\mathbb{Q}}},\mathbb{Q}_\ell)$、椭圆曲线 Tate 模 $T_\ell(E)$ 实例、绝对伽罗瓦群作用与 $L(H^k(X),s)$
 7. [Grothendieck 动机（Motives）入门](docs/07-grothendieck-motives.md)：多重上同调之谜、代数闭链与投影算子、把 $\mathbb{P}^1$ 拆成 $1 \oplus \mathbb{L}$、纯动机的权重与 $H^k(X)=\bigoplus M_i$、$L$-函数乘法性、度数平移为何把 $L$-函数换成倒数
+8. [代数闭链、动机上同调与 Beilinson 猜想](docs/08-motivic-cohomology-beilinson-conjectures.md)：Chow 群与代数 $K$-群、动机上同调 $H^i_{\mathcal{M}}(X,\mathbb{Q}(n))$、Betti–de Rham 比较与 Deligne 周期、Beilinson 调节子、Tate 扭转归约至 $s=0$ 与 Beilinson 猜想——衔接 BSD 与 *Post-Millennium Problem 2*（Bloch–Kato 猜想）
 
 ## 与其他书的接口
 
 - 上游是[抽象代数](../abstract-algebra/README.md)（第 2、4、5、7 章）、[拓扑学](../topology/README.md)（第 1–4 章）与[分析与偏微分方程](../analysis-pde/README.md)。
-- 与[数论与自守形式](../number-theory/README.md)紧密咬合：本书第 2s 章的复乘椭圆曲线与 Chowla–Selberg 周期对接数论第 04s、05s、07s 章及[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)；第 4 章的圆 Zeta 函数 $\zeta_C(s)=\zeta(s-1)/L(s,\chi_4)$ 对接数论第 3 章 Dirichlet $L$-函数；第 4 章的 $L(E,s)$ 对接数论第 7 章模形式与模性定理；第 6–7 章的 $L(H^k(X),s)$ 与 $L(M,s)$ 直接在数论第 9 章与尖点自守表示的 $L(s-k/2,\pi)$ 合龙。
+- 与[数论与自守形式](../number-theory/README.md)紧密咬合：本书第 2s 章的复乘椭圆曲线与 Chowla–Selberg 周期对接数论第 04s、05s、07s 章及[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)；第 4 章的圆 Zeta 函数 $\zeta_C(s)=\zeta(s-1)/L(s,\chi_4)$ 对接数论第 3 章 Dirichlet $L$-函数；第 4 章的 $L(E,s)$ 对接数论第 7 章模形式与模性定理；第 6–7 章的 $L(H^k(X),s)$ 与 $L(M,s)$ 直接在数论第 9 章与尖点自守表示的 $L(s-k/2,\pi)$ 合龙；第 8 章的动机上同调、Deligne 周期与 Beilinson 猜想直接对接数论第 10–11 章（BSD 与 Bloch–Kato 猜想）。
