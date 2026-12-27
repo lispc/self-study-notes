@@ -284,7 +284,7 @@ $$\boxed{\;L(E, s) = L(s, f), \qquad \text{即对所有素数 } p \text{ 有 } a
 $$E_{a,b,c}\colon y^2 = x(x - a^p)(x + b^p).$$
 
 它的判别式 $\Delta_E = 16(abc)^{2p}$ 是一个高次幂乘 $16$，导子 $N_E = \mathrm{rad}(abc)$（所有奇素因子都只出现一次）。
-2. **Ribet 降水平定理（1986/1990，证明 Serre $\varepsilon$-猜想特例）**：若 $E_{a,b,c}$ 是模的，由于 $\Delta_E$ 几乎处处是 $p$ 次幂，它所给出的模 $p$ 伽罗瓦表示 $\bar\rho_{E,p}$ 可以把水平 $N_E$ 中的所有奇素因子全部剥掉，降为**来自权 $2$、水平 $2$ 的尖点新形式**：$f \in S_2(\Gamma_0(2))$！
+2. **Ribet 降水平定理（1986/1990，证明 Serre $\varepsilon$-猜想特例；Serre 猜想、Tate 曲线判别法与 $R=\mathbb{T}$ 的完整展开见[第 7s2 章](./07s2-mod-p-galois-representations-serre-conjecture.md)）**：若 $E_{a,b,c}$ 是模的，由于 $\Delta_E$ 几乎处处是 $p$ 次幂，它所给出的模 $p$ 伽罗瓦表示 $\bar\rho_{E,p}$ 可以把水平 $N_E$ 中的所有奇素因子全部剥掉，降为**来自权 $2$、水平 $2$ 的尖点新形式**：$f \in S_2(\Gamma_0(2))$！
 3. **维度为零的致命矛盾**：算一下模曲线 $X_0(2)$ 的亏格，它是 $g(X_0(2)) = 0$，因此
 
 $$\dim S_2(\Gamma_0(2)) = g(X_0(2)) = 0!$$

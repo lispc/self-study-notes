@@ -178,7 +178,7 @@ $$L(s, \rho) = \prod_i L(s, \psi_i)^{n_i}.$$
    因为右端是 Hecke $L$-函数（1 维）的有限幂乘积，所以 $L(s,\rho)$ 的**全平面亚纯延拓与函数方程彻底成立**！唯一卡住的地方是 $n_i$ 可能是**负数**，导致分母零点可能造出未知极点。
 2. **已知整性的特例**：
    - $\dim\rho = 1$：完全成立（化为非主 Dirichlet $L$-函数）。
-   - $\dim\rho = 2$：射影像为二面体群 $D_n$、四面体群 $A_4$、八面体群 $S_4$ 的情形，已由 Hecke、Langlands（1980）和 Tunnell（1981）证明；二十面体群 $A_5$ 的**奇**表示情形（即 $\det\rho(c)=-1$）已随 Serre 模性猜想（Khare–Wintenberger, Kisin, 2009）基本解决。
+   - $\dim\rho = 2$：射影像为二面体群 $D_n$、四面体群 $A_4$、八面体群 $S_4$ 的情形，已由 Hecke、Langlands（1980）和 Tunnell（1981）证明；二十面体群 $A_5$ 的**奇**表示情形（即 $\det\rho(c)=-1$）已随 Serre 模性猜想（Khare–Wintenberger, Kisin, 2009）基本解决（见[第 7s2 章](./07s2-mod-p-galois-representations-serre-conjecture.md)）。
    - 如上例的 $L(s,\rho_2) = \zeta_{\mathbb{Q}(\sqrt[3]{2})}(s)/\zeta(s)$，也早已知是整函数（且对应于权 $1$ 模形式，第 7 章会看到）。
 3. **一般情形（如完全偶的 $A_5$ 表示及多数 $\dim\rho \ge 3$ 表示）仍广泛开放**。
 

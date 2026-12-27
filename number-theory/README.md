@@ -1,13 +1,13 @@
 # 数论与自守形式
 
-> 面向具备微积分、线性代数、复变函数基础，并配合阅读[抽象代数](../abstract-algebra/README.md)、[拓扑学](../topology/README.md)、[分析与偏微分方程](../analysis-pde/README.md)与[代数几何](../algebraic-geometry/README.md)的自学者。全书共 **28 篇**，采用**“菱形六篇结构”**：从共同起点（$\zeta$ 函数与经典 $L$-函数）出发，向四条并行学科干线（解析与加性 / 代数与类域论 / 二次型与丢番图 / 模形式、谱论与自守表示）展开，最终在顶层汇流至 **BSD、岩泽主猜想、朗兰兹互反律（*Post-Millennium Problem 1*）与 Bloch–Kato / Tamagawa 数猜想（*Post-Millennium Problem 2*）**。
+> 面向具备微积分、线性代数、复变函数基础，并配合阅读[抽象代数](../abstract-algebra/README.md)、[拓扑学](../topology/README.md)、[分析与偏微分方程](../analysis-pde/README.md)与[代数几何](../algebraic-geometry/README.md)的自学者。全书共 **31 篇**，采用**“菱形六篇结构”**：从共同起点（$\zeta$ 函数与经典 $L$-函数）出发，向四条并行学科干线（解析与加性 / 代数与类域论 / 二次型、丢番图几何与可判定性 / 模形式、谱论与自守表示）展开，最终在顶层汇流至 **BSD、岩泽主猜想、朗兰兹互反律（*Post-Millennium Problem 1*）与 Bloch–Kato / Tamagawa 数猜想（*Post-Millennium Problem 2*）**。
 >
-> 注：为保持全仓库 60 余处跨书链接不断裂，已有笔记（`01`–`14` 与 `02s`–`07s`）保持原文件名不动，目录顺序按知识体系重新编排。
+> 注：为保持全仓库 60 余处跨书链接不断裂，已有笔记（`01`–`14` 与 `02s`–`07s`）保持原文件名不动；同一章的第二篇补充用 `NNs2`（如 `07s2`），目录顺序按知识体系重新编排。
 >
 > 参考主线教材：
 > - 解析与加性：Davenport《Multiplicative Number Theory》；Iwaniec & Kowalski《Analytic Number Theory》；Vaughan《The Hardy–Littlewood Method》；Nathanson《Additive Number Theory》
 > - 代数与类域论：Neukirch《Algebraic Number Theory》；Serre《Local Fields》；Cassels & Fröhlich《Algebraic Number Theory》；Cox《Primes of the Form $x^2+ny^2$》
-> - 二次型、丢番图与超越数论：Serre《A Course in Arithmetic》；Baker《Transcendental Number Theory》；Hindry & Silverman《Diophantine Geometry》
+> - 二次型、丢番图几何与可判定性：Serre《A Course in Arithmetic》；Baker《Transcendental Number Theory》；Hindry & Silverman《Diophantine Geometry》；Poonen《Rational Points on Varieties》；Matiyasevich《Hilbert's Tenth Problem》
 > - 模形式、谱论与自守表示：Diamond & Shurman《A First Course in Modular Forms》；Iwaniec《Spectral Methods of Automorphic Forms》；Bump《Automorphic Forms and Representations》；Cogdell & Gelbart
 > - 算术几何、特殊值与岩泽理论：Silverman《AEC》&《ATAEC》；Washington《Introduction to Cyclotomic Fields》；Rubin《Euler Systems》；Greenberg《Iwasawa Theory for Elliptic Curves》
 
@@ -15,13 +15,14 @@
 
 ## 按目标选读路线
 
-不必从头硬啃全部 28 篇——按目标选一条最短通路即可：
+不必从头硬啃全部 31 篇——按目标选一条最短通路即可：
 
 | 学习目标 | 推荐阅读路径 |
 | --- | --- |
 | **解析数论与加性数论（陈氏定理 + 圆法 + Linnik）** | `01 → 02 → 02s → 03 → 03s → 12 → 13 → 14 → 15 → 16` |
 | **代数数论与类域论（标准研究生主线）** | `01 → 03 → 04 → 04s → 17 → 06 → 05 → 05s → 18` |
-| **二次型、丢番图逼近与超越数论** | `03s → 04 → 17 → 19 → 20`（配合 `10` 看 $g=0,1,\ge 2$ 三分律） |
+| **二次型、丢番图几何与希尔伯特第十问题** | `03s → 04 → 17 → 18 → 19 → 20 → 24 → 25`（配合 `10, 22`） |
+| **模性、Serre 猜想与费马大定理** | `05 → 05s → 07 → 17 → 22 → 07s2`（配合 `18, 23`） |
 | **Langlands 互反律与 GRH（*Post-Millennium Problem 1*）** | `01 → 02 → 03 → 04 → 05 → 06 → 07 → 21 → 08 → 09`（配合代数几何 `04–07`） |
 | **BSD、岩泽理论与 Bloch–Kato（*Post-Millennium Problem 2*）** | `04 → 05s → 06 → 07 → 17 → 18 → 22 → 10 → 23 → 11`（配合代数几何 `02, 08`） |
 | **Alpöge 2026 RH/GRH 证明路线** | `01 → 02 → 02s → 03 → 03s → 04 → 04s → 05s → 07 → 07s → 08`（见[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)） |
@@ -56,16 +57,19 @@
    - 5s. [Galois 上同调、Selmer 群与 Euler 系统入门](docs/05s-galois-cohomology-selmer-euler-systems.md)：1-上循环与 $H^1(G,M)$、Kummer 理论与局部限制、Selmer 群线性模型、Deligne 模形式 Galois 表示与模 $\lambda$ 同余、Euler 系统与 Hecke $L$-值下界（同时铺路 BSD / Problem 2）
 18. [局部与全局类域论及 Chebotarev 密度定理](docs/18-class-field-theory-chebotarev.md)：局部 Artin 互反映射、Brauer 群不变同构与 Tate 杯积、Lubin–Tate 形式群显式构造；全局伊代尔互反律、射线类群与 Hilbert 类域（验算 $H_{\mathbb{Q}(\sqrt{-5})}=\mathbb{Q}(\sqrt{-5},i)$）、Kronecker–Weber 定理、$\mathrm{GL}_1$ 朗兰兹互反律；Chebotarev 密度定理两步证明骨架与 $S_3$ 算例 $\mathbb{Q}(\sqrt[3]{2},\omega)$
 
-### 第四篇：二次型、丢番图逼近与超越数论
+### 第四篇：二次型、丢番图几何与可判定性
 
 19. [二次型与局部-全局原理：Hilbert 符号与 Hasse–Minkowski 定理](docs/19-quadratic-forms-hasse-minkowski.md)：二次空间与 $\mathbb{Q}_p^\times/(\mathbb{Q}_p^\times)^2$ 群结构、Hilbert 符号显式公式与乘积公式（等价于 Gauss 二次互反律及两补充律）、Hasse–Minkowski 定理分维证明（$n=2,3,4,\ge 5$ 与显式正反算例）、Hasse 不变量分类、Siegel–Weil 质量公式与 Selmer 三次曲线对照
 20. [丢番图逼近、超越数论与高亏格曲线](docs/20-diophantine-approximation-transcendence.md)：Dirichlet 逼近定理、连分数与 Hurwitz 界、Lagrange 周期定理与 Pell 方程（算例 $\sqrt{7}$）、Liouville 定理与 Roth 定理（$2+\varepsilon$ 与 Thue 方程）、Hermite $e$ 超越性完整证明、Lindemann–Weierstrass 与 $\pi$、Gelfond–Schneider 与 Baker 对数线性形式有效下界、Schmidt 子空间定理与曲线有理点三分律（$g=0,1,\ge 2$ 与 Faltings 定理）
+24. [丢番图几何进阶：Brauer–Manin 障碍、Chabauty–Coleman 与 $abc$ 猜想](docs/24-diophantine-geometry-brauer-manin-chabauty.md)：ABHN 正合列与 Brauer–Manin 配对（完整手算 Iskovskikh 曲面反例）、Colliot-Thélène 猜想与超越 Brauer–Manin；Chabauty–Coleman 显式求有理点（$r\lt g$、Coleman 积分、Strassmann 定理与上界 $\#C(\mathbb{Q})\le \#C(\mathbb{F}_p)+2g-2$）及 Kim 非阿贝尔 / 二次 Chabauty（$X_s^+(13)$）；$S$-单位方程与 Siegel 整数点定理、$abc$ 猜想、Mason–Stothers 定理完整证明与 Vojta 字典
+25. [希尔伯特第十问题与丢番图可判定性](docs/25-hilbert-tenth-problem-diophantine-decidability.md)：Lagrange 四平方和归约与 Gödel $\beta$-函数、MRDP 定理（丢番图集 = 递归可枚举集）与参数化 Pell 方程 $x^2-(a^2-1)y^2=1$ 编码指数增长；从 $\mathbb{C},\mathbb{R},\mathbb{Q}_p$ 到数域整数环 $\mathcal{O}_K$ 的椭圆曲线秩稳定性（Mazur–Rubin 与 2024–2025 年 Koymans–Pagano、Alpöge–Bhargava–Ho–Shnidman 无条件突破）；有理数域 $\mathbb{Q}$ 上的 Mazur 拓扑猜想与 Koenigsmann 定理（四元数代数与 Hilbert 符号全称定义 $\mathbb{Z}$）
 
 ### 第五篇：模形式、谱理论与自守表示
 
 7. [模形式、Hecke 算子与椭圆曲线的模性](docs/07-modular-forms-and-modularity.md)：上半平面与同余子群 $\Gamma_0(N)$、权 $k$ 尖点形式（Ramanujan $\Delta$ 范例）、Hecke 算子与 $L(s,f)$ 的函数方程、椭圆曲线模性定理与费马大定理纲要、对称幂 $L$-函数 $L(s,\operatorname{Sym}^m E)$
 21. [Maass 波形、双曲谱理论与迹公式](docs/21-maass-forms-spectral-theory-trace-formula.md)：双曲度规与基本域面积 $\pi/3$、双曲拉普拉斯算子 $\Delta$、Maass 尖点波形与 $K_{ir}$ 展开、Selberg $\lambda_1\ge 1/4$ 猜想、非全纯 Eisenstein 级数与 Roelcke–Selberg 谱分解、Selberg 迹公式与 Weyl 定律、Kuznetsov 迹公式（对偶 Kloosterman 和）、凸界与次凸界（Weyl / Burgess / 放大法）
    - 7s. [酉群对偶对、Poincaré 级数与 Theta 提升跷跷板](docs/07s-unitary-dual-pairs-theta-lifts-seesaw.md)：保型矩阵群与 Sylvester 惯性定律、$\mathrm{U}(n)$ 与 $\mathrm{U}(p,q)$、Poincaré 级数展开法、Howe 对偶对与 Weil 表示、Theta 提升与 Kudla 跷跷板恒等式
+   - 7s2. [模 $p$ 伽罗瓦表示、Serre 模性猜想与 Taylor–Wiles 方法](docs/07s2-mod-p-galois-representations-serre-conjecture.md)：模形式与椭圆曲线的模 $p$ 表示、奇性与 Brauer–Nesbitt、Ramanujan $691$ 同余与 $\Delta\equiv f_{11}\pmod{11}$、Serre 猜想弱/强形式（Artin 导子水平与权配方）、Tate 曲线判别法与 Ribet 降水平（重算 Frey 曲线 $(N,k)=(2,2)$）、Mazur 形变环与 $R=\mathbb{T}$、Taylor–Wiles 补丁法中奇性的作用、Khare–Wintenberger 换素数归纳
 8. [$\mathrm{GL}_n(\mathbb{A}_{\mathbb{Q}})$ 的尖点自守表示与自守 $L$-函数](docs/08-cuspidal-automorphic-representations.md)：从 $n=1,2$ 推广到 $\mathrm{GL}_n(\mathbb{A}_{\mathbb{Q}})$、尖点条件的精确含义与作用、幺正归一化、Flath 受限张量积分解与 Satake 参数、自守 $L$-函数 $L(s,\pi)$、完备化 $\Lambda(s,\pi)$、对偶表示 $\tilde{\pi}$ 与 Godement–Jacquet 函数方程
 
 ### 第六篇：算术几何、特殊值与现代大猜想（全书汇流）
