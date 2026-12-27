@@ -82,4 +82,5 @@
 - 上游几何底座是[广义相对论书](../general-relativity/README.md)：第 8 阶段导览只需知道 $S_{\mathrm{EH}}$ 的形式，第 9 阶段直接依赖其第 5s、7、8、10、11、12 章。
 - 与[热统书](../thermal-physics/README.md)：配分函数 $Z$ 与虚时路径积分（Wick 转动）是同一对象，有效作用量 $\Gamma[\phi]$ 是 Legendre–Fenchel 变换的场论翻版。
 - 与[凝聚态书](../condensed-matter/README.md)：声子与标量场量子化、准粒子与重整化、超导与 Higgs 机制、临界现象与 Wilson 重整化群、Goldstone 图与费曼图一一对应。
+- 下游前沿书：[弦论、共形场论与扭量几何](../string-twistor/README.md)——本书第 4–6 阶段以及第 7 阶段（旋量螺旋度与 $\mathcal{N}=4$ SYM）和第 8 阶段（量子引力导览）是该书的直接物理上游。
 - 与[论文阅读专栏](../paper-reading/README.md)：首篇（arXiv:2611.34924）以本书第 4 阶段 07s 与第 9 阶段四篇为直接伴读。

@@ -28,7 +28,14 @@
 7. [Grothendieck 动机（Motives）入门](docs/07-grothendieck-motives.md)：多重上同调之谜、代数闭链与投影算子、把 $\mathbb{P}^1$ 拆成 $1 \oplus \mathbb{L}$、纯动机的权重与 $H^k(X)=\bigoplus M_i$、$L$-函数乘法性、度数平移为何把 $L$-函数换成倒数
 8. [代数闭链、动机上同调与 Beilinson 猜想](docs/08-motivic-cohomology-beilinson-conjectures.md)：Chow 群与代数 $K$-群、动机上同调 $H^i_{\mathcal{M}}(X,\mathbb{Q}(n))$、Betti–de Rham 比较与 Deligne 周期、Beilinson 调节子、Tate 扭转归约至 $s=0$ 与 Beilinson 猜想——衔接 BSD 与 *Post-Millennium Problem 2*（Bloch–Kato 猜想）
 
+### 第四部分：复几何与弦论/扭量几何基础
+
+9. [复流形、全纯向量丛与层上同调](docs/09-complex-manifolds-sheaves-cohomology.md)：复结构与 Newlander–Nirenberg、$(p,q)$-形式与 Dolbeault 上同调、层与 Čech 上同调（指数层正合列得 $\operatorname{Pic}(M)$ 与 $c_1$）、Dolbeault 同构、完整手算 $\mathbb{CP}^1$ 上全部 $H^0/H^1(\mathcal{O}(n))$（验算 Serre 对偶与 Riemann–Roch）
+10. [Kähler 几何、Hodge 分解与 Hodge 菱形](docs/10-kahler-geometry-hodge-theory.md)：Kähler 条件 $\mathrm{d}\omega=0$ 与 Fubini–Study 度规、Kähler 恒等式推出 $\Delta_{\mathrm{d}}=2\Delta_{\partial}=2\Delta_{\bar\partial}$、Hodge 分解与菱形对称（排除 Hopf 曲面 $S^1\times S^3$）、手算 $\Sigma_g / \mathbb{CP}^n / T^n$ 菱形与 Hodge 猜想
+11. [Calabi–Yau 流形与镜像对称入门](docs/11-calabi-yau-manifolds-mirror-symmetry.md)：Calabi–Yau 四重等价（丘成桐定理）、$T^2$ / K3 与五次超曲面 $\mathbb{CP}^4[5]$ 完整计算（$c_1=0, c_2=10H^2, c_3=-40H^3, \chi=-200, h^{1,1}=1, h^{2,1}=101$）、镜像对称旋转菱形与有理曲线枚举（$2875, 609250, 317206375$）、SYZ $T$-对偶与同调镜像对称
+
 ## 与其他书的接口
 
 - 上游是[抽象代数](../abstract-algebra/README.md)（第 2、4、5、7 章）、[拓扑学](../topology/README.md)（第 1–4 章）与[分析与偏微分方程](../analysis-pde/README.md)。
 - 与[数论与自守形式](../number-theory/README.md)紧密咬合：本书第 2s 章的复乘椭圆曲线与 Chowla–Selberg 周期对接数论第 04s、05s、07s 章及[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)；第 4 章的圆 Zeta 函数 $\zeta_C(s)=\zeta(s-1)/L(s,\chi_4)$ 对接数论第 3 章 Dirichlet $L$-函数；第 4 章的 $L(E,s)$ 对接数论第 7 章模形式与模性定理；第 6–7 章的 $L(H^k(X),s)$ 与 $L(M,s)$ 直接在数论第 9 章与尖点自守表示的 $L(s-k/2,\pi)$ 合龙；第 8 章的动机上同调、Deligne 周期与 Beilinson 猜想直接对接数论第 10–11 章（BSD 与 Bloch–Kato 猜想）。
+- 下游物理交叉：第四部分（第 9–11 章：层上同调、Kähler/Hodge 菱形、Calabi–Yau 与镜像对称）直接支撑物理线新书[弦论、共形场论与扭量几何](../string-twistor/README.md)的 Penrose 变换、Ward 对应、扭量弦论（$\mathbb{CP}^{3|4}$）与 Calabi–Yau 紧化。

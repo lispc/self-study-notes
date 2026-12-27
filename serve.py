@@ -32,6 +32,7 @@ BOOKS = {
     "thermal-physics": ("热力学与统计力学", "宏观唯象开路、微观统计为主体、公理化封顶——凝聚态与 QFT 统计工具的源头"),
     "qft-sm": ("量子场论与标准模型", "从经典场论、费曼图与重整化走到标准模型拉氏量，含现代振幅与量子引力支线"),
     "condensed-matter": ("凝聚态物理入门导论", "从晶格振动到拓扑物态——场论思想的应用现场"),
+    "string-twistor": ("弦论、共形场论与扭量几何", "从二维共形场论与高维超对称出发，走向扭量空间与 Penrose/Ward 对应，再到玻色弦、超弦、D-膜、M-理论与 AdS/CFT"),
     "digital-design": ("数字电路设计", "从逻辑门到一颗五级流水 RISC-V 核"),
     "paper-reading": ("论文阅读", "逐篇拆解前沿论文的论证链——概念与前置知识指向仓库对应章节"),
 }
@@ -40,7 +41,8 @@ BOOKS = {
 CATEGORIES = {
     "数学": ["abstract-algebra", "topology", "analysis-pde", "algebraic-geometry", "number-theory"],
     "物理": ["classical-mechanics", "electrodynamics", "general-relativity",
-             "quantum-mechanics", "thermal-physics", "qft-sm", "condensed-matter"],
+             "quantum-mechanics", "thermal-physics", "qft-sm", "condensed-matter",
+             "string-twistor"],
     "计算机": ["digital-design"],
     "论文阅读": ["paper-reading"],
 }
