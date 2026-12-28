@@ -169,7 +169,7 @@ $$L(M, s) = L\!\left(s - \frac{k}{2},\; \pi\right)!$$
 
   而大黎曼猜想断言这些不可约动机 $L$-函数的全部非平凡零点都落在各自的临界线 $\mathrm{Re}(s) = \frac{k+1}{2}$ 上！
 - **Problem 2（BSD 猜想及其推广）**：对于椭圆曲线的权重 $1$ 动机 $h^1(E)$，BSD 猜想将 $L(h^1(E), s)$ 在临界中心 $s = 1$ 处的零点阶数与有理点群秩 $\operatorname{rank} E(\mathbb{Q})$ 联系起来；更一般的 **Beilinson / Bloch–Kato 猜想**把这一思想推广到了**任意纯动机 $M$** 的特殊值 $L(M, m)$（由动机的上同调/Chow 群控制）！
-- **Problem 3（Hodge 猜想与 Grothendieck 标准猜想）**：我们的动机构造依赖一个关键问号——**到底哪些上同调类来自代数闭链？** Hodge 猜想刻画了 Betti 上同调中哪些类是代数闭链；而 **Grothendieck 标准猜想**（如 Künneth 分解存在性、数值等价等于同调等价）正是保证纯动机范畴是一个完美的**半单阿贝尔范畴**（从而确实能把一切 $H^k(X)$ 拆成不可约原子 $M_i$）的核心基石！
+- **Problem 3（Hodge 猜想、Tate 猜想与 Grothendieck 标准猜想）**：我们的动机构造依赖一个关键问号——**到底哪些上同调类来自代数闭链？** Hodge 猜想刻画了 Betti 上同调中哪些类是代数闭链，Tate 猜想刻画了平展上同调中的伽罗瓦不变类；而 **Grothendieck 标准猜想**（如 Künneth 分解存在性、数值等价等于同调等价）正是保证纯动机范畴成为完美半单 **Tannakian 范畴**（等价于动机伽罗瓦群的表示范畴）的核心基石——详见[第 12 章](./12-hodge-tate-standard-conjectures.md)、[第 13 章](./13-tannakian-categories-motivic-galois-group.md)及绕开标准猜想的现代同伦动机[第 14 章](./14-voevodsky-a1-homotopy-six-functors.md)！
 
 ---
 

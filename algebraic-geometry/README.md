@@ -2,7 +2,7 @@
 
 > 面向已读[抽象代数](../abstract-algebra/README.md)与[拓扑学](../topology/README.md)核心章节（或具备等效直觉）的自学者。本书是理解 John Baez *Post-Millennium Problem 1*（以及后续 *Problem 2* BSD 猜想、*Problem 3* Hodge 猜想与动机）的几何主战场。主线观点：**用多项式方程定义的"形状"既可以用复拓扑和上同调去看它的维数骨架 $H^k(X)$，也可以放进 $\mathbb{Z}$ 上有限型概形去数它在每个有限域 $\mathbb{F}_{p^n}$ 里的点数，最终由 $\ell$-进平展上同调和 Grothendieck 动机把这两张面孔统一起来**。
 >
-> 参考主线教材：Shafarevich《Basic Algebraic Geometry》；Silverman《The Arithmetic of Elliptic Curves》（第 2 章）；Eisenbud & Harris《The Geometry of Schemes》（第 3 章）；Milne《Lectures on Étale Cohomology》与《Motives — Grothendieck's Dream》（第 5–7 章）。
+> 参考主线教材：Shafarevich《Basic Algebraic Geometry》；Silverman《The Arithmetic of Elliptic Curves》（第 2 章）；Eisenbud & Harris《The Geometry of Schemes》（第 3 章）；Milne《Lectures on Étale Cohomology》与《Motives — Grothendieck's Dream》（第 5–7、12–13 章）；Voisin《Hodge Theory and Complex Algebraic Geometry》（第 10、12 章）；Mazza–Voevodsky–Weibel《Lecture Notes on Motivic Cohomology》、Gallauer 与 Scholze 六函子讲义（第 14 章）。
 
 ---
 
@@ -34,8 +34,15 @@
 10. [Kähler 几何、Hodge 分解与 Hodge 菱形](docs/10-kahler-geometry-hodge-theory.md)：Kähler 条件 $\mathrm{d}\omega=0$ 与 Fubini–Study 度规、Kähler 恒等式推出 $\Delta_{\mathrm{d}}=2\Delta_{\partial}=2\Delta_{\bar\partial}$、Hodge 分解与菱形对称（排除 Hopf 曲面 $S^1\times S^3$）、手算 $\Sigma_g / \mathbb{CP}^n / T^n$ 菱形与 Hodge 猜想
 11. [Calabi–Yau 流形与镜像对称入门](docs/11-calabi-yau-manifolds-mirror-symmetry.md)：Calabi–Yau 四重等价（丘成桐定理）、$T^2$ / K3 与五次超曲面 $\mathbb{CP}^4[5]$ 完整计算（$c_1=0, c_2=10H^2, c_3=-40H^3, \chi=-200, h^{1,1}=1, h^{2,1}=101$）、镜像对称旋转菱形与有理曲线枚举（$2875, 609250, 317206375$）、SYZ $T$-对偶与同调镜像对称
 
+### 第五部分：纯动机梦想、标准猜想与现代同伦动机（*Post-Millennium Problem 3*）
+
+12. [Hodge 猜想深化、Tate 猜想与 Grothendieck 标准猜想](docs/12-hodge-tate-standard-conjectures.md)：复几何原型（Hard Lefschetz、$\mathfrak{sl}_2$-结构与 Hodge–Riemann 双线性正定性、Hodge 指数定理与 $\mathbb{P}^1\times\mathbb{P}^1$ 验算）；Hodge 猜想再审视（为何需 $\mathbb{Q}$-系数）与 Tate 猜想（数域/有限域双版本、$\zeta_X(s)$ 极点阶与 Artin–Tate 公式）；Grothendieck 五大标准猜想（$A, B, C, D, \mathrm{Hdg}$）蕴含图（$B + \mathrm{Hdg} \implies$ 全部）；核心高潮——由标准猜想与 Rosati/Weil 正性定理推出 Weil 猜想（有限域黎曼猜想）的概念证明
+13. [代数闭链等价关系、Tannakian 范畴与动机伽罗瓦群](docs/13-tannakian-categories-motivic-galois-group.md)：四种闭链等价关系（$\sim_{\mathrm{rat}} \Rightarrow \sim_{\mathrm{alg}} \Rightarrow \sim_{\mathrm{hom}} \Rightarrow \sim_{\mathrm{num}}$）与 Jannsen 半单性定理（1992）；亲手拆解椭圆曲线动机 $h(E) = \mathbf{1}\oplus h^1(E)\oplus\mathbb{L}$ 并手算 $E/\mathbb{F}_2$ 在 $\mathbb{F}_{2^n}$ 上 1 维振荡项正负交替；Tannakian 范畴与 Tannaka–Krein 重构定理、Koszul 符号陷阱（为何需 $C(X)$ 把维数 $-2$ 翻回 $+2$）；动机伽罗瓦群 $G_{\mathrm{mot}}$（Artin 动机 $\to G_k$、纯 Tate 动机 $\to \mathbb{G}_m$）大一统 Hodge（Mumford–Tate 群）、Tate（$\ell$-进单值群）与 Grothendieck 周期猜想
+14. [Voevodsky 混合动机、$\mathbb{A}^1$-同伦论与六函子形式体系](docs/14-voevodsky-a1-homotopy-six-functors.md)：混合动机与 Beilinson 观察（特征零阿贝尔范畴反推标准猜想）、Voevodsky 绕道直接构造三角范畴 $\mathrm{DM}(k)$ 与带转移有限对应；Morel–Voevodsky $\mathbb{A}^1$-同伦论、Nisnevich 拓扑、双指标球面（$\mathbb{P}^1\simeq S^{2,1}$）与稳定范畴 $\mathrm{SH}(k)$；Milnor $K$-理论、Voevodsky–Rost 攻克 Milnor 猜想与范数剩余同构定理（清晰辨析 Problem 2 与 Problem 3 两座“Bloch–Kato 猜想”）；稳定 $(\infty,1)$-范畴与 Grothendieck 六函子形式体系（$(f^*, f_*, f_!, f^!, \otimes, \underline{\mathrm{Hom}})$、基变换与投射公式的离散集玩具模型，对接 Gallauer 与 Scholze 讲义）
+
 ## 与其他书的接口
 
 - 上游是[抽象代数](../abstract-algebra/README.md)（第 2、4、5、7 章）、[拓扑学](../topology/README.md)（第 1–4 章）与[分析与偏微分方程](../analysis-pde/README.md)。
 - 与[数论与自守形式](../number-theory/README.md)紧密咬合：本书第 2s 章的复乘椭圆曲线与 Chowla–Selberg 周期对接数论第 04s、05s、07s 章及[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)；第 4 章的圆 Zeta 函数 $\zeta_C(s)=\zeta(s-1)/L(s,\chi_4)$ 对接数论第 3 章 Dirichlet $L$-函数；第 4 章的 $L(E,s)$ 对接数论第 7 章模形式与模性定理；第 6–7 章的 $L(H^k(X),s)$ 与 $L(M,s)$ 直接在数论第 9 章与尖点自守表示的 $L(s-k/2,\pi)$ 合龙；第 8 章的动机上同调、Deligne 周期与 Beilinson 猜想直接对接数论第 10–11 章（BSD 与 Bloch–Kato 猜想）。
 - 下游物理交叉：第四部分（第 9–11 章：层上同调、Kähler/Hodge 菱形、Calabi–Yau 与镜像对称）直接支撑物理线新书[弦论、共形场论与扭量几何](../string-twistor/README.md)的 Penrose 变换、Ward 对应、扭量弦论（$\mathbb{CP}^{3|4}$）与 Calabi–Yau 紧化。
+- *Post-Millennium Problem 3* 收官：第五部分（第 12–14 章）把第 5–8 章、第 10 章连成闭环——第 12 章用标准猜想推出有限域 Weil 猜想，直接回扣[数论第 9 章](../number-theory/docs/09-langlands-reciprocity-and-grh.md)（Problem 1）与[数论第 10 章](../number-theory/docs/10-elliptic-curves-bsd-conjecture.md)（Artin–Tate 与 BSD）；第 13 章的动机伽罗瓦群与周期猜想呼应[数论第 20 章](../number-theory/docs/20-diophantine-approximation-transcendence.md)及[论文阅读第 4 篇](../paper-reading/docs/04-openai-arithmetic-tensor-geometry.md)；第 14 章的 Milnor $K$-理论与范数剩余同构定理衔接[数论第 19 章](../number-theory/docs/19-quadratic-forms-hasse-minkowski.md)（Hilbert 符号）并与[数论第 11 章](../number-theory/docs/11-bloch-kato-tamagawa-number-conjecture.md)厘清两座同名 Bloch–Kato 猜想。

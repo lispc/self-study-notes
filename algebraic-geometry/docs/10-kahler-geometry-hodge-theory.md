@@ -138,7 +138,7 @@ $h^{0,0}=h^{1,1}=1$，$h^{1,0}=g$（全纯 1-形式个数，如椭圆曲线 $g=1
 **Hodge 猜想（Clay 千禧年难题之一；也是 John Baez *Post-Millennium Problem 3* 的预期核心！）**：每个**有理 Hodge 类** $\alpha \in H^{2p}(X, \mathbb{Q}) \cap H^{p,p}(X)$，都是代数子簇闭链类的**有理线性组合**！
 - $p = 0, n$：显然；
 - $p = 1$：即我们在[第 9 章](./09-complex-manifolds-sheaves-cohomology.md)用指数层正合列证明的 **Lefschetz $(1,1)$-定理**（已完全成立！）；
-- 一般 $p \ge 2$：至今完全开放！（而在[第 8 章](./08-motivic-cohomology-beilinson-conjectures.md)动机上同调的框架下，它与 Grothendieck 标准猜想共同守卫着“纯粹上同调 = 代数几何”的终极梦想。）
+- 一般 $p \ge 2$：至今完全开放！（进一步的 Hard Lefschetz 与 Hodge–Riemann 双线性正定性、Tate 猜想、Grothendieck 标准猜想及其推出 Weil 猜想的概念证明，详见[第 12 章](./12-hodge-tate-standard-conjectures.md)；动机伽罗瓦群与 Mumford–Tate 群视角见[第 13 章](./13-tannakian-categories-motivic-galois-group.md)。）
 
 ---
 
