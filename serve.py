@@ -25,6 +25,7 @@ BOOKS = {
     "analysis-pde": ("分析与偏微分方程", "从测度、Hilbert 空间与积分核算子到复分析进阶工具——自守形式与偏微分方程的分析地基"),
     "algebraic-geometry": ("代数几何", "从多项式零点、椭圆曲线与概形，到有限域点计数、Weil 猜想与 Grothendieck 动机"),
     "number-theory": ("数论与自守形式", "从黎曼 ζ 函数与经典 L-函数家族，经阿代尔与模形式，走向尖点自守表示、朗兰兹互反律与大黎曼猜想"),
+    "logic-set-theory": ("数理逻辑与公理集合论", "从 ZFC、序数基数与选择公理光谱出发，经哥德尔 L、HOD、Cohen 力迫与大基数天梯，走向决定性公理 AD、平稳塔与现代内模型前沿"),
     "classical-mechanics": ("理论力学", "对称性推出作用量、几何化收尾到混沌与 KAM——量子理论的对口预科"),
     "electrodynamics": ("电动力学", "场概念与狭义相对论的诞生地——通向 QFT 的第一座桥"),
     "general-relativity": ("广义相对论", "时空几何即引力：从微分几何到零超曲面与带边界的作用量——量子引力的经典入口"),
@@ -39,7 +40,7 @@ BOOKS = {
 
 # 首页的分类（slug 必须在 BOOKS 中；未列入任何分类的书归入末尾的"其他"）
 CATEGORIES = {
-    "数学": ["abstract-algebra", "topology", "analysis-pde", "algebraic-geometry", "number-theory"],
+    "数学": ["abstract-algebra", "topology", "analysis-pde", "algebraic-geometry", "number-theory", "logic-set-theory"],
     "物理": ["classical-mechanics", "electrodynamics", "general-relativity",
              "quantum-mechanics", "thermal-physics", "qft-sm", "condensed-matter",
              "string-twistor"],

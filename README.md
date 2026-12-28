@@ -1,16 +1,17 @@
 # 学习仓库
 
-自学讲义仓库，目前十四本书加一个论文阅读专栏（持续写作中），分四类：
+自学讲义仓库，目前十五本书加一个论文阅读专栏（持续写作中），分四类：
 
 ## 数学
 
-现代数学主线五本，从工科本科数学（微积分、线性代数、复变函数）出发，第一期目标指向 John Baez *Post-Millennium Problem 1*（朗兰兹互反律与大黎曼猜想）及 2026 年 RH/GRH 证明图谱：
+现代数学主线六本，从工科本科数学（微积分、线性代数、复变函数）出发，覆盖 John Baez *Post-Millennium Problems* 系列、魔群月光、复几何与现代集合论基础：
 
 - **[抽象代数](abstract-algebra/README.md)** — 群、环、域、有限域 $\mathbb{F}_{p^n}$、伽罗瓦理论与群表示，数学线的共同代数地基。
 - **[拓扑学](topology/README.md)** — 点集拓扑与局部紧致群、曲面亏格与基本群、同调与上同调、Lefschetz 不动点定理。
 - **[分析与偏微分方程](analysis-pde/README.md)** — 测度与 $L^p$ 空间、Hilbert 空间谱理论、Hilbert–Schmidt 积分核算子与复分析进阶工具（三线定理、Jensen 公式、Mellin 变换）。
 - **[代数几何](algebraic-geometry/README.md)** — 从仿射/射影簇、椭圆曲线与阿贝尔簇，走到概形与点函子、Hasse–Weil Zeta 函数、Weil 猜想、$\ell$-进平展上同调与 Grothendieck 动机。
 - **[数论与自守形式](number-theory/README.md)** — 从黎曼 $\zeta$ 函数、Dirichlet / Dedekind / Artin $L$-函数，经 $p$-进数、阿代尔环与模形式，合龙到尖点自守表示、朗兰兹互反律与大黎曼猜想。
+- **[数理逻辑与公理集合论](logic-set-theory/README.md)** — 从 ZFC、选择公理光谱、哥德尔可构造宇宙 $L$ 与 Cohen 力迫法出发，攀登大基数天梯与决定性公理（$\mathrm{AD}$），通向平稳塔、$\mathrm{HOD}$ 二分与 $\mathbb{P}_{\max}$ 内模型前沿。
 
 ## 物理
 
@@ -33,7 +34,7 @@
 
 - **[论文阅读](paper-reading/README.md)** — 逐篇拆解前沿论文的论证链：每一步用到什么概念、这个概念在仓库哪本书哪一章有推导、哪些是论文自己的新东西。首篇是 Chandrasekaran《An algebraic quantization of gravity from the null cone》（arXiv:2611.34924）。
 
-十四本书共享同一套笔记模板（一句话总结、编号小节、5 道带折叠答案的自检题）和同一个本地预览服务器；论文阅读专栏沿用同一套模板。
+十五本书共享同一套笔记模板（一句话总结、编号小节、5 道带折叠答案的自检题）和同一个本地预览服务器；论文阅读专栏沿用同一套模板。
 
 - **全书库进度评估**：见 [数学与物理讲义对照评估（与典型研究生教材的 Diff）](CURRICULUM-DIFF.md)。
 
