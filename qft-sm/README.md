@@ -37,6 +37,7 @@
 7. [路径积分表述](docs/stage-04-qft-core/07-path-integral.md)：从量子力学路径积分到场的路径积分（源头算例见[量子力学书 06s3 路径积分解氢原子](../quantum-mechanics/docs/06s3-coulomb-path-integral.md)）
    - 7s. [相空间路径积分与算符排序](docs/stage-04-qft-core/07s-phase-space-path-integral-and-ordering.md)：$\int\mathcal{D}q\,\mathcal{D}p\;e^{i\int(p\dot q - H)}$、Weyl 排序与 Moyal 星积、Schwinger–Dyson 方程与接触项——第 9 阶段的算符语言前置
 8. [（选学）构造性场论与平凡性](docs/stage-04-qft-core/08-constructive-qft-triviality.md)：哪些四维量子场论严格存在、四维 $\phi^4$ 平凡性与 Yang–Mills 存在性及质量间隙难题的精确卡点
+   - 8s. [严格构造性重整化群与 Balaban 纲领](docs/stage-04-qft-core/08s-constructive-rg-balaban-program.md)：Bochner–Minlos 高斯自由场测度与分布支撑、OS 反射正性与传递矩阵/质量间隙谱等价、多尺度协方差分解与聚合物簇展开、Balaban 小场/大场拆分与紫外稳定性、以及存在性/唯一性/质量间隙三道关卡（对接 *Post-Millennium Problem 4*）
 9. [（选学）格点场论](docs/stage-04-qft-core/09-lattice-field-theory.md)：与微扰论平行的非微扰路线——Wilson 作用量、强耦合展开与面积律、费米子 doubling、Monte Carlo 与连续极限
 
 ### 第 5 阶段：对称性与群论
@@ -50,6 +51,7 @@
 1. [非阿贝尔规范理论（Yang–Mills）](docs/stage-06-standard-model/01-yang-mills.md)：协变导数、场强张量、自相互作用与 QCD 渐近自由
 2. [电弱统一](docs/stage-06-standard-model/02-electroweak-unification.md)：$\mathrm{SU}(2)_L \times \mathrm{U}(1)_Y$、Higgs 机制、$W/Z$/光子质量谱与 Yukawa 耦合
 3. [量子色动力学（QCD）](docs/stage-06-standard-model/03-qcd.md)：色 $\mathrm{SU}(3)$、夸克禁闭、部分子模型与跑动耦合常数
+   - 3s. [QCD 手征对称性破缺、动态夸克禁闭与低能强子谱](docs/stage-06-standard-model/03s-chiral-symmetry-breaking-confinement-hadrons.md)：两味无质量 QCD 对称群与 $\mathrm{U}(1)_A$ 反常、Banks–Casher 关系、Vafa–Witten 定理与 't Hooft 反常匹配、动态夸克弦断裂与 *Post-Millennium Problem 4* 的粒子谱陈述、手征微扰论（$\chi$PT）与 GOR 关系
 4. [标准模型拉氏量](docs/stage-06-standard-model/04-standard-model-lagrangian.md)：规范、物质、Higgs 与 Yukawa 四块拼装，逐项读懂完整拉氏量
 5. [（选学）反常、CKM、中微子与 BSM](docs/stage-06-standard-model/05-anomalies-ckm-neutrinos-bsm.md)：规范反常相消、CKM 矩阵与 CP 破坏、中微子质量与超出标准模型的开放问题
 
@@ -84,3 +86,4 @@
 - 与[凝聚态书](../condensed-matter/README.md)：声子与标量场量子化、准粒子与重整化、超导与 Higgs 机制、临界现象与 Wilson 重整化群、Goldstone 图与费曼图一一对应。
 - 下游前沿书：[弦论、共形场论与扭量几何](../string-twistor/README.md)——本书第 4–6 阶段以及第 7 阶段（旋量螺旋度与 $\mathcal{N}=4$ SYM）和第 8 阶段（量子引力导览）是该书的直接物理上游。
 - 与[论文阅读专栏](../paper-reading/README.md)：首篇（arXiv:2611.34924）以本书第 4 阶段 07s 与第 9 阶段四篇为直接伴读。
+- 与数学线及 *Post-Millennium Problem 4*：第 4 阶段 08s（严格构造性 RG 与 Balaban 纲领）衔接[分析与偏微分方程](../analysis-pde/README.md)第 1–2 章（测度与 Hilbert 空间谱理论），并与第 6 阶段 03s（QCD 手征破缺、动态夸克禁闭与 $\chi$PT）共同构成理解 *Post-Millennium Problem 4*（禁闭与手征对称性破缺）的完整伴读。
