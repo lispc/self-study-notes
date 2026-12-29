@@ -217,7 +217,7 @@ $$a^a=\kappa\ell^a .$$
 
 （若不假定 $a$ 零，则可用 $H$ 的零性：$TH$ 中与 $\ell$ 正交的矢量必为 $\ell$ 的倍数加横向分量，而横向分量会离开 $TH$。）$\square$
 
-**$\kappa$ 的名字**：非仿射度。在 Killing 视界上它是常数，等于表面重力，Hawking 温度 $T=\kappa/2\pi$。这个 $2\pi$ 与论文里"把 boost 解析延拓到 $i\pi$ 得到 $e^{-2\pi K}$"是同一个 $2\pi$——见第 13 章与 [QFT 书第 9 阶段 03 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)。
+**$\kappa$ 的名字**：非仿射度。在 Killing 视界上它是常数，等于表面重力，Hawking 温度 $T=\kappa/2\pi$。这个 $2\pi$ 与论文里"把 boost 解析延拓到 $i\pi$ 得到 $e^{-2\pi K}$"是同一个 $2\pi$——见第 13 章与 [QFT 书第 9 阶段 03 篇](../../quantum-gravity/docs/05-jt-gravity-gravitational-clock.md)。
 
 </details>
 
@@ -396,5 +396,5 @@ $$\varrho(u)=u-\frac18\int_0^u(u-u')\varrho(u')\left(\partial_{u'}\bar q\right)^
 - Wald《General Relativity》第 9 章（Raychaudhuri 方程与奇点定理）、第 12 章（Killing 视界的表面重力）。
 - Hawking & Ellis《The Large Scale Structure of Space-Time》第 4 章（聚焦定理与陷俘面）。
 - Carroll《Spacetime and Geometry》第 9 章（黑洞与视界的热力学，$\kappa$ 与 $T$ 的关系）。
-- [QFT 书第 9 阶段 03 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)（JT 引力里 $\varrho$ 就是 dilaton：没有引力波自由度，所以出现 $\mathrm{I}_\infty$）、[04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)（面积谱与熵）。
+- [QFT 书第 9 阶段 03 篇](../../quantum-gravity/docs/05-jt-gravity-gravitational-clock.md)（JT 引力里 $\varrho$ 就是 dilaton：没有引力波自由度，所以出现 $\mathrm{I}_\infty$）、[04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)（面积谱与熵）。
 - 论文 arXiv:2611.34924 §3.2（(3.20)–(3.25f) 的原始出处）、§4.4（(4.27) 的时钟下界）、§5.2（剪切与时钟的单调性）、App D.3（聚焦与态数估计）。

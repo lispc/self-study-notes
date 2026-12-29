@@ -242,7 +242,7 @@ $$S_{\rm BH}=\frac{A}{4G_N}=4\pi G_NM^2 .$$
 
 1. **热力学第一定律**：$\mathrm{d}M=T\mathrm{d}S$。验证：$\mathrm{d}S=8\pi G_NM\,\mathrm{d}M$，$T\mathrm{d}S=\frac{1}{8\pi G_NM}\cdot8\pi G_NM\,\mathrm{d}M=\mathrm{d}M$ ✓。
 2. **Wald 熵**（第 12 章）：$S=2\pi\oint Q_\xi=\frac{A}{4G_N}$ ✓。
-3. **论文的权重**（[QFT 书第 9 阶段 04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)）：$e^{-2\pi K}=e^{-A/4G_N\hbar}$，指数正是 $S_{\rm BH}$。
+3. **论文的权重**（[QFT 书第 9 阶段 04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)）：$e^{-2\pi K}=e^{-A/4G_N\hbar}$，指数正是 $S_{\rm BH}$。
 
 **MOTS 检验**：在 $r=2G_NM$ 的球面上，出射零法矢的膨胀 $\Theta_{(\ell)}=0$（因为面积沿生成元不变），入射的 $\Theta_{(n)}\lt0$（面积向内收缩）——正是第 7、8 章定义的边缘陷俘面。**所以 Schwarzschild 视界是 MOTS 的原型**，也是论文 (5.51) 的检验案例。
 
@@ -566,4 +566,4 @@ $$\boxed{\Delta\phi=\frac{4G_NM}{b}.}\qquad\square$$
 - Carroll《Spacetime and Geometry》第 5 章（Schwarzschild 与 Kruskal 图）、第 6 章（测地线与经典检验）。
 - Misner, Thorne & Wheeler《Gravitation》第 31–33 章（Schwarzschild 几何的详细图像、ISCO、吸积盘）。
 - Poisson《A Relativist's Toolkit》第 9 章（黑洞与视界的局域定义）。
-- [QFT 书第 9 阶段 03 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)（JT 引力的 Schwarzschild 类比）、[04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)（论文的熵计算以 Schwarzschild 为背景）；第 7 章（因果结构与 Penrose 图）、第 8 章（视界作为零超曲面）、第 13 章（黑洞热力学）。
+- [QFT 书第 9 阶段 03 篇](../../quantum-gravity/docs/05-jt-gravity-gravitational-clock.md)（JT 引力的 Schwarzschild 类比）、[04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)（论文的熵计算以 Schwarzschild 为背景）；第 7 章（因果结构与 Penrose 图）、第 8 章（视界作为零超曲面）、第 13 章（黑洞热力学）。

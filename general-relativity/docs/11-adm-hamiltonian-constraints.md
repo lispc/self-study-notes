@@ -240,7 +240,7 @@ $$\left\{\mathcal{H}(x),\,\mathcal{H}(y)\right\} = \left(h^{ij}(x)\mathcal{H}_j(
 
 物理原因是：虽然经典在壳解空间上，4 维微分同胚群 $\mathrm{Diff}(M)$ 的作用构成李代数，但 ADM 把变换分解为依赖度规的"法向 + 切向"形变后，离开运动方程（off-shell）的约束代数就变成**度规依赖的开放代数**（李代数胚）。
 
-这一特征在正则量子化时引发严重障碍：把 $h^{ij}$ 与 $\mathcal{H}_j$ 都提升为非对易算符后，右边的乘积 $\widehat{h^{ij}(x)}\hat{\mathcal{H}}_j(x)$ 存在**算符排序模糊性**——要使对易子 $[\hat{\mathcal{H}}(x), \hat{\mathcal{H}}(y)]$ 仍把 $\hat{\mathcal{H}}_j$ 排在最右边（否则物理态条件 $\hat{\mathcal{H}}\Psi = \hat{\mathcal{H}}_i\Psi = 0$ 会产生反常导致无非平凡解），就必须在无紫外截断的连续场论里精准控制排序与重整化。这正是[理论力学书第 12 章 §4.3](../../classical-mechanics/docs/12-constraints-dirac-theory.md)与[QFT 书第 8 阶段 01 篇](../../qft-sm/docs/stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)指出"正则量子引力远比 Yang–Mills 困难"的技术核心。
+这一特征在正则量子化时引发严重障碍：把 $h^{ij}$ 与 $\mathcal{H}_j$ 都提升为非对易算符后，右边的乘积 $\widehat{h^{ij}(x)}\hat{\mathcal{H}}_j(x)$ 存在**算符排序模糊性**——要使对易子 $[\hat{\mathcal{H}}(x), \hat{\mathcal{H}}(y)]$ 仍把 $\hat{\mathcal{H}}_j$ 排在最右边（否则物理态条件 $\hat{\mathcal{H}}\Psi = \hat{\mathcal{H}}_i\Psi = 0$ 会产生反常导致无非平凡解），就必须在无紫外截断的连续场论里精准控制排序与重整化。这正是[理论力学书第 12 章 §4.3](../../classical-mechanics/docs/12-constraints-dirac-theory.md)与[QFT 书第 8 阶段 01 篇](../../quantum-gravity/docs/01-why-quantum-gravity-is-hard.md)指出"正则量子引力远比 Yang–Mills 困难"的技术核心。
 
 ## 6. 渐近平直边界项：ADM 质量与动量
 
@@ -291,9 +291,9 @@ $$\boxed{\;\hat{\mathcal{H}}\,\Psi[h] = \left[-16\pi G_N\hbar^2\,G_{ijkl}\frac{\
 
 ### 7.2 与参数化粒子玩具模型的精确对照
 
-Wheeler–DeWitt 方程最令人震撼的特征是：**等式右边是零，而不是 $i\hbar\partial_t\Psi$**。宇宙波泛函 $\Psi[h]$ 中完全没有外部时间参数 $t$——这就是[QFT 书第 8 阶段 01 篇 §4.2](../../qft-sm/docs/stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)提出的**时间问题**（problem of time）。
+Wheeler–DeWitt 方程最令人震撼的特征是：**等式右边是零，而不是 $i\hbar\partial_t\Psi$**。宇宙波泛函 $\Psi[h]$ 中完全没有外部时间参数 $t$——这就是[QFT 书第 8 阶段 01 篇 §4.2](../../quantum-gravity/docs/01-why-quantum-gravity-is-hard.md)提出的**时间问题**（problem of time）。
 
-它的力学本质在[理论力学书第 12 章 §3.4](../../classical-mechanics/docs/12-constraints-dirac-theory.md)与[QFT 书第 8 阶段 01 篇自检 4](../../qft-sm/docs/stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)的**参数化粒子玩具模型**中已完全暴露。把两者并排对照：
+它的力学本质在[理论力学书第 12 章 §3.4](../../classical-mechanics/docs/12-constraints-dirac-theory.md)与[QFT 书第 8 阶段 01 篇自检 4](../../quantum-gravity/docs/01-why-quantum-gravity-is-hard.md)的**参数化粒子玩具模型**中已完全暴露。把两者并排对照：
 
 | 要素 | 参数化相对论粒子（$S = \int\mathrm{d}\tau(p_\mu\dot x^\mu - N\mathcal{H})$） | ADM 广义相对论（无边 / 闭合宇宙） |
 |---|---|---|
@@ -313,7 +313,7 @@ Wheeler–DeWitt 方程最令人震撼的特征是：**等式右边是零，而�
 
 1. **内部时钟与关系性演化**：不在时空外找 $t$，而是利用 DeWitt 超度规的负号方向（如宇宙体积 $a$）或单调演化的物质场 $\phi$ 当作内部时钟（自检 5 的迷你超空间模型正是典型演示），把演化重新诠释为"某自由度相对于时钟自由度的条件概率"。但在一般弯曲时空中，不存在全局单调的好时钟，且不同时钟选择是否量子等价仍未解决。
 2. **渐近边界时钟**：在渐近平直（或渐近 AdS）时空中，$H_{\mathrm{boundary}} \neq 0$，无穷远观测者的固有时间不是规范冗余，演化由非零边界哈密顿量 $H_{\mathrm{boundary}}$ 驱动（这正是 AdS/CFT 避开时间问题的关键机制）。
-3. **先解约束 / 零锥与角点量子化**：绕过在全相空间里强加含结构函数的 $\hat{\mathcal{H}}\Psi = 0$，改用协变相空间（[第 12 章](12-covariant-phase-space.md)）或零超曲面初值（第 8–10 章），在约束解空间与角点面积/boost 荷上构造量子代数（直通[QFT 书第 9 阶段](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)）。
+3. **先解约束 / 零锥与角点量子化**：绕过在全相空间里强加含结构函数的 $\hat{\mathcal{H}}\Psi = 0$，改用协变相空间（[第 12 章](12-covariant-phase-space.md)）或零超曲面初值（第 8–10 章），在约束解空间与角点面积/boost 荷上构造量子代数（直通[QFT 书第 9 阶段](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)）。
 
 ## 小结
 
@@ -326,7 +326,7 @@ Wheeler–DeWitt 方程最令人震撼的特征是：**等式右边是零，而�
 | 约束代数 | $\{H[N], H[M]\} = D[h^{ij}(N\partial_i M - M\partial_i N)]$ | 含场依赖结构函数 $h^{ij}(x)$，非真正李代数 |
 | 边界与量子化 | $H_{\mathrm{boundary}} = N_\infty M_{\mathrm{ADM}} - N^i_\infty P_i^{\mathrm{ADM}}$；$\hat{\mathcal{H}}\Psi[h] = 0$ | 能量住在无穷远边界；无边时哈密顿量为零引发时间问题 |
 
-**通向下游的接口**：本章走的是"先选 3+1 切片、再建正则相空间"的路线，清楚暴露了约束、边界荷与结构函数障碍；下一章[第 12 章（协变相空间与守恒荷）](12-covariant-phase-space.md)将放弃叶层切片，直接在解空间上构造协变辛形式 $\Omega$，从更一般、更优雅的角度重新推导边界荷（Komar、ADM、Wald 熵与角点荷），并作为[QFT 书第 8–9 阶段](../../qft-sm/docs/stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)量子引力路线的直接起点。
+**通向下游的接口**：本章走的是"先选 3+1 切片、再建正则相空间"的路线，清楚暴露了约束、边界荷与结构函数障碍；下一章[第 12 章（协变相空间与守恒荷）](12-covariant-phase-space.md)将放弃叶层切片，直接在解空间上构造协变辛形式 $\Omega$，从更一般、更优雅的角度重新推导边界荷（Komar、ADM、Wald 熵与角点荷），并作为[QFT 书第 8–9 阶段](../../quantum-gravity/docs/01-why-quantum-gravity-is-hard.md)量子引力路线的直接起点。
 
 ## 自检问题
 
@@ -558,4 +558,4 @@ $$\Psi(\alpha, \phi) = \int\mathrm{d}k\,c(k)\exp\!\left[i k\left(\alpha \pm \sqr
 - S. Carroll, *Spacetime and Geometry* (Addison-Wesley, 2004), Appendix G（ADM 形式入门）。
 - M. Henneaux & C. Teitelboim, *Quantization of Gauge Systems* (Princeton University Press, 1992), Chapter 1 & Chapter 4（第一类约束、结构函数与一般约束代数）。
 - C. Kiefer, *Quantum Gravity* (Oxford University Press, 3rd ed., 2012), Chapter 4–5（Dirac 超曲面形变代数、Wheeler–DeWitt 方程、迷你超空间与时间问题）。
-- 本仓库上下游关联：[第 5 章（EH 作用量）](05-einstein-equations-eh-action.md)、[第 10 章（带边界的作用量）](10-boundary-terms-action.md)、[第 12 章（协变相空间与守恒荷）](12-covariant-phase-space.md)；[理论力学书第 12 章（约束系统与 Dirac 理论）](../../classical-mechanics/docs/12-constraints-dirac-theory.md)；[QFT 书第 8 阶段 01 篇（为什么引力难量子化）](../../qft-sm/docs/stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)。
+- 本仓库上下游关联：[第 5 章（EH 作用量）](05-einstein-equations-eh-action.md)、[第 10 章（带边界的作用量）](10-boundary-terms-action.md)、[第 12 章（协变相空间与守恒荷）](12-covariant-phase-space.md)；[理论力学书第 12 章（约束系统与 Dirac 理论）](../../classical-mechanics/docs/12-constraints-dirac-theory.md)；[QFT 书第 8 阶段 01 篇（为什么引力难量子化）](../../quantum-gravity/docs/01-why-quantum-gravity-is-hard.md)。

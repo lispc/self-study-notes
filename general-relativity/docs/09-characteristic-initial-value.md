@@ -272,7 +272,7 @@ Rendall 定理要求两个零方向 $u, v$ 同时都很小，这在研究强引�
    - Rendall 定理保证只要这些数据在 $S$ 处相容，拼接后的时空在 $S$ 附近就存在唯一的经典真空解。
 2. **通向[第 10 章](10-boundary-terms-action.md)（带边界的作用量）**：既然初值数据天然住在零片与角点 $S$ 上，变分原理也要搬到因果菱形上。第 10 章将看到，零边界上的外曲率项 $\int\sqrt{q}\,\Theta$ 是沿生成元的全导数，变分全部退化到角点 $S$ 上，化作角点 boost 项 $\int_S \sqrt{q}\ln(-\ell_+\cdot\ell_-/2)$。
 3. **通向[第 12 章](12-covariant-phase-space.md)（协变相空间与守恒荷）**：本章识别出的自由数据 $(\bar q_{AB}, \sigma^{AB})$ 与角点数据 $(\varrho_S, \text{boost})$ 将在零边界预辛势中精确配对——剪切与共形度规共轭，角点面积密度 $\varrho_S^2/(8\pi G_N)$ 正是角点 boost 变换的守恒荷（边缘模）。
-4. **通向 [QFT 书第 9 阶段](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)（零锥正则引力与黑洞熵）**：该专题直接在双零因果菱形上实施四维真空引力的非微扰量子化。之所以能绕开 ADM 形式里难以量子化的椭圆约束与“时间问题”，直接写出约化相空间并证明相邻区域沿角点 $S$ 缝合时共享 boost 荷相消，其经典存在性依据正是本章的 Sachs–Rendall 特征初值理论。
+4. **通向 [QFT 书第 9 阶段](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)（零锥正则引力与黑洞熵）**：该专题直接在双零因果菱形上实施四维真空引力的非微扰量子化。之所以能绕开 ADM 形式里难以量子化的椭圆约束与“时间问题”，直接写出约化相空间并证明相邻区域沿角点 $S$ 缝合时共享 boost 荷相消，其经典存在性依据正是本章的 Sachs–Rendall 特征初值理论。
 
 ## 小结
 
@@ -561,4 +561,4 @@ $$\psi(\mathbf{x}) = 1 + \frac{G_N}{2}\int_{\mathbb{R}^3} \frac{\psi^5(\mathbf{x
 - **Luk, J.** (2012), *On the local existence for the characteristic initial value problem in general relativity*, Int. Math. Res. Not. 2012(20), 4625–4678（无小性假设的半局域延拓定理）。
 - **Poisson, E.**, *A Relativist's Toolkit*, Chapter 2 & 3（零超曲面运动学、Damour–Navier–Stokes 方程与焦点聚焦的清晰推导）。
 - **Wald, R. M.**, *General Relativity*, Chapter 10（标准类空 Cauchy 初值问题与调和规范适定性，作对比参照）。
-- **本仓库上下游**：上游见[第 5 章](05-einstein-equations-eh-action.md)（10=6+4 计数）、[第 7 章](07-causal-structure.md)（因果菱形）与[第 8 章](08-null-hypersurface-geometry.md)（零超曲面与 Raychaudhuri 方程）；下游见[第 10 章](10-boundary-terms-action.md)（零边界与角点作用量）、[第 12 章](12-covariant-phase-space.md)（协变相空间与边缘模）及[零锥正则引力与黑洞熵](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)。
+- **本仓库上下游**：上游见[第 5 章](05-einstein-equations-eh-action.md)（10=6+4 计数）、[第 7 章](07-causal-structure.md)（因果菱形）与[第 8 章](08-null-hypersurface-geometry.md)（零超曲面与 Raychaudhuri 方程）；下游见[第 10 章](10-boundary-terms-action.md)（零边界与角点作用量）、[第 12 章](12-covariant-phase-space.md)（协变相空间与边缘模）及[零锥正则引力与黑洞熵](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)。

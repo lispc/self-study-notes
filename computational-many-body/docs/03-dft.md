@@ -1,7 +1,7 @@
 # 密度泛函理论：Hohenberg–Kohn、Kohn–Sham 与泛函阶梯
 
-> 路线图位置：第四部分（多电子问题怎么算）· 第 16 章
-> 前置知识：[第 14 章](14-exact-methods-fci-ed.md)（基组与严格解的框架）；第 6 章[相互作用电子气](06-interacting-electron-gas.md)（Hartree–Fock、均匀电子气的交换能——LDA 的原料）；[第 3 章](03-free-electron-gas.md)（费米海与态密度）；[第 4 章](04-band-theory.md)（能带——KS 能带的解读语言）。
+> 路线图位置：计算多体物理与量子化学 · 第二部分（密度泛函与多体格林函数）· 第 3 章
+> 前置知识：[第 14 章](01-exact-methods-fci-ed.md)（基组与严格解的框架）；第 6 章[相互作用电子气](../../condensed-matter/docs/06-interacting-electron-gas.md)（Hartree–Fock、均匀电子气的交换能——LDA 的原料）；[第 3 章](../../condensed-matter/docs/03-free-electron-gas.md)（费米海与态密度）；[第 4 章](../../condensed-matter/docs/04-band-theory.md)（能带——KS 能带的解读语言）。
 > 学习目标：会证 Hohenberg–Kohn 定理（两条，第一条三行反证法）；理解 Kohn–Sham 构造的逻辑（借非相互作用体系复现密度）与 $E_{xc}$ 吸收了什么；认识泛函阶梯（LDA → GGA → 杂化）及其"经验试错"性质；会用第 6 章结果亲手导出 LDA 交换能；说清能隙问题（导数不连续）、自相互作用误差与强关联失灵的机理；了解固体能带计算的日常工作流（平面波赝势 + 自洽循环）。
 >
 > 记号约定：原子单位（同第 14 章）。$n(\vec r)$ 为电子密度，$\int n = N$；KS 量带下标 s。

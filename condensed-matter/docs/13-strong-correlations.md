@@ -217,7 +217,7 @@ $P$ 是"禁止双占据"的投影算符。注意 $P$ 使算符代数变得别扭
 | Mott 绝缘体 | $U$ 把电子钉在格点上，挪动电荷要付 $U$ | 关联能隙 | 本章 §2–4 | NiO、铜氧化物母相 |
 | Anderson 绝缘体 | 强无序把波函数指数局域化 | **没有能隙**：$N(E_F)\neq0$，但载流子跑不动 | [第 10 章](10-quantum-transport.md) §6 | 强无序合金、非晶半导体 |
 
-**Peierls 机制**本书一直没正式写，在这里补上（它是 [20s](20s-luttinger-liquid.md) 提到的"一维 $2k_F$ 响应发散"的非相互作用版本，也是[第 12 章](12-topological-phases.md) SSH 模型的物理出身）。取半满一维单链，让晶格二聚化：键长交替为 $a\pm\delta$，晶胞加倍、Brillouin 区减半，新的区边界恰好落在 $k_F=\pi/2a$ 上——交替 hopping $t(1\pm\delta/a)$ 的两带对角化在那里打开 $\Delta\sim4t\delta/a$ 量级的能隙。电子端能量获益对占据态积分后 $\propto-\delta^2\ln(1/\delta)$（对数奇点来自半满费米点的完美 nesting），晶格弹性代价只有 $\propto+\delta^2$——小 $\delta$ 下对数恒赢，所以**一维半满金属原则上必然二聚化**（Peierls, 1955）。聚乙炔的基态就是它；二维/三维里 nesting 不完美，同类不稳定只在特殊费米面几何下出现（电荷密度波，CDW）。
+**Peierls 机制**本书一直没正式写，在这里补上（它是 [20s](13s-luttinger-liquid.md) 提到的"一维 $2k_F$ 响应发散"的非相互作用版本，也是[第 12 章](12-topological-phases.md) SSH 模型的物理出身）。取半满一维单链，让晶格二聚化：键长交替为 $a\pm\delta$，晶胞加倍、Brillouin 区减半，新的区边界恰好落在 $k_F=\pi/2a$ 上——交替 hopping $t(1\pm\delta/a)$ 的两带对角化在那里打开 $\Delta\sim4t\delta/a$ 量级的能隙。电子端能量获益对占据态积分后 $\propto-\delta^2\ln(1/\delta)$（对数奇点来自半满费米点的完美 nesting），晶格弹性代价只有 $\propto+\delta^2$——小 $\delta$ 下对数恒赢，所以**一维半满金属原则上必然二聚化**（Peierls, 1955）。聚乙炔的基态就是它；二维/三维里 nesting 不完美，同类不稳定只在特殊费米面几何下出现（电荷密度波，CDW）。
 
 **统一判据（Kohn, 1964）**：四种机制形态各异，但正常态金属与绝缘体的分界线可以一句话写死——**金属的基态对边界条件的扭曲敏感，绝缘体不敏感**。操作化：给环面上的系统穿入无穷小磁通 $\Phi$（twisted boundary condition，[06s](06s-fermi-liquid-toolbox.md) §5 的 Oshikawa 论证用的正是同一工具），基态能量对 $\Phi$ 的二阶响应就是 **Drude 权重**（电荷刚度）：
 

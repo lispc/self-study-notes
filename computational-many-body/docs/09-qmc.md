@@ -1,7 +1,7 @@
 # 量子蒙特卡洛：用随机行走解多体薛定谔方程
 
-> 路线图位置：第四部分（多电子问题怎么算——近似阶梯）· 第 22 章
-> 前置知识：[第 14 章](14-exact-methods-fci-ed.md)（基组、FCI、指数墙与符号问题——QMC 是同一魔王对面那条路）；量子力学书[变分法](../../quantum-mechanics/docs/07s-variational-and-wkb.md)（VMC 就是会变分的蒙特卡洛）；[第 15 章](15-post-hf-mp2-cc.md)（相关能的账本，QMC 要还的是同一笔）。
+> 路线图位置：计算多体物理与量子化学 · 第三部分（强静态相关、激发态、张量网络与采样）· 第 9 章
+> 前置知识：[第 14 章](01-exact-methods-fci-ed.md)（基组、FCI、指数墙与符号问题——QMC 是同一魔王对面那条路）；量子力学书[变分法](../../quantum-mechanics/docs/07s-variational-and-wkb.md)（VMC 就是会变分的蒙特卡洛）；[第 15 章](02-post-hf-mp2-cc.md)（相关能的账本，QMC 要还的是同一笔）。
 > 学习目标：会说清 QMC 在近似阶梯上的位置（与 DFT、CC 的分工）；会从虚时投影推出 DMC 的扩散–分支过程，并推出重要性采样后的漂移–扩散–分支方程；会解释费米子符号问题与固定节点近似；知道 Ceperley–Alder 电子气数据与 LDA 泛函参数化的关系。
 >
 > 记号约定：原子单位（同第 14 章）。$\vec R = (\vec r_1, \dots, \vec r_N)$ 记 $3N$ 维电子构型，$\tau$ 为虚时，$\psi_T$ 为试探波函数，$E_L(\vec R) = \psi_T^{-1}H\psi_T$ 为局域能量。
@@ -111,7 +111,7 @@ $$\frac{\partial f}{\partial\tau} = \frac12\nabla^2 f - \nabla\cdot\big(\vec v\,
 
 $$E_{\text{FN-DMC}} \ge E_0,$$
 
-**能量仍是变分上界**。于是整个近似的误差被压缩进一个几何对象：节点面。节点面对、能量严格；节点面差一点、能量略高且仍是上界——误差对节点面质量是二阶敏感的（节点面的一阶误差只引起能量的二阶误差），这就是为什么"还不错的"Slater–Jastrow 节点面能拿回 ~95% 关联能。改进节点面的路线：多行列式、backflow（轨道里掺入其他电子坐标的依赖）、以及[第 23 章](23-semiempirical-ml.md)的神经网络波函数。
+**能量仍是变分上界**。于是整个近似的误差被压缩进一个几何对象：节点面。节点面对、能量严格；节点面差一点、能量略高且仍是上界——误差对节点面质量是二阶敏感的（节点面的一阶误差只引起能量的二阶误差），这就是为什么"还不错的"Slater–Jastrow 节点面能拿回 ~95% 关联能。改进节点面的路线：多行列式、backflow（轨道里掺入其他电子坐标的依赖）、以及[第 23 章](10-semiempirical-ml.md)的神经网络波函数。
 
 ## 6. 品格、战果与疆界
 
@@ -124,7 +124,7 @@ $$E_{\text{FN-DMC}} \ge E_0,$$
 - **GFMC**（格林函数蒙特卡洛）：格点/离散空间的投影 QMC，核物理与晶格模型主力；
 - **路径积分蒙特卡洛（PIMC）**：有限温度、把配分函数写成路径积分采样，玻色体系（超流氦）的黄金标准，费米体系同样撞符号问题；
 - **实材料中的 DMC**：二维材料、过渡金属化合物、高压氢的能量学都在用，定位是"比 DFT 贵三个量级、准一个量级"的仲裁者；
-- **FermiNet 等神经网络波函数**（Pfau et al., 2020）：用深度网络直接参数化 $\psi_T$（含节点面），VMC 框架不变、拟设表达力暴涨——这是[第 23 章](23-semiempirical-ml.md)的主题，本篇不展开。
+- **FermiNet 等神经网络波函数**（Pfau et al., 2020）：用深度网络直接参数化 $\psi_T$（含节点面），VMC 框架不变、拟设表达力暴涨——这是[第 23 章](10-semiempirical-ml.md)的主题，本篇不展开。
 
 ## 小结
 
@@ -251,6 +251,6 @@ $$\text{Var}(\bar x) \approx \frac{\text{Var}(\{\bar x_b\})}{N_B}.$$
 ## 参考
 
 - W. M. C. Foulkes, L. Mitas, R. J. Needs & G. Rajagopal, Rev. Mod. Phys. **73**, 33 (2001)：QMC 标准综述——VMC/DMC、固定节点、赝势与有限尺寸修正的全部细节（本篇 3–6 节的骨干）。
-- D. M. Ceperley & B. J. Alder, Phys. Rev. Lett. **45**, 566 (1980)：均匀电子气的固定节点 DMC 能量——LDA 关联参数化的数据源（第 6 节；接口见本书[第 6 章](06-interacting-electron-gas.md)与[第 16 章](16-dft.md) 4.1 节）。
+- D. M. Ceperley & B. J. Alder, Phys. Rev. Lett. **45**, 566 (1980)：均匀电子气的固定节点 DMC 能量——LDA 关联参数化的数据源（第 6 节；接口见本书[第 6 章](../../condensed-matter/docs/06-interacting-electron-gas.md)与[第 16 章](03-dft.md) 4.1 节）。
 - B. L. Hammond, W. A. Lester & P. J. Reynolds《Monte Carlo Methods in Ab Initio Quantum Chemistry》：实空间 QMC 的专著级处理，推导细、拟设设计讲得透。
 - D. Pfau, J. S. Spencer, A. G. D. G. Matthews & W. M. C. Foulkes, Phys. Rev. Research **2**, 033429 (2020)（FermiNet）：神经网络波函数的 VMC——第 23 章的入口文献。

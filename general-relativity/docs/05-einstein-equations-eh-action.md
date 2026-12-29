@@ -125,7 +125,7 @@ $$\boxed{\;G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G_N\,T_{\mu\nu}.\;}$$
 - 加 $R^2$、$R_{\mu\nu}R^{\mu\nu}$、$R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$ 会给四阶方程（额外自由度、鬼），属于"高阶引力"（Starobinsky、Gauss–Bonnet 等），不在本章范围。
 - 加 $\Lambda$ 是零阶项，允许。
 
-**与 QFT 的接口**：$R^2$ 项在单圈有效作用量里会自动出现（[QFT 书第 9 阶段 01 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md)），所以"Einstein 理论是低能有效理论"这句话的技术内容是：**高阶项被 $\hbar$（或 $1/M_{\rm Pl}^2$）压低**。
+**与 QFT 的接口**：$R^2$ 项在单圈有效作用量里会自动出现（[QFT 书第 9 阶段 01 篇](../../quantum-gravity/docs/03-qft-curved-spacetime-semiclassical.md)），所以"Einstein 理论是低能有效理论"这句话的技术内容是：**高阶项被 $\hbar$（或 $1/M_{\rm Pl}^2$）压低**。
 
 ## 5. 弱场极限与 Newton
 

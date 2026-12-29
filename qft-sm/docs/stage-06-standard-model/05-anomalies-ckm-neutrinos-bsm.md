@@ -256,7 +256,7 @@ $\bar\theta$ 被动力学机制自动滚落到零！同时轴子获得微小质�
 | **2. 重子不对称（BAU）** | 观测到 $(n_B-n_{\bar B})/n_\gamma \approx 6\times 10^{-10}$；需满足 **Sakharov 三条件**（$B$ 破坏、$C/CP$ 破坏、偏离热平衡）。SM 虽有电弱 sphaleron 与 CKM，但 CP 破坏弱 10 个量级且 $m_h=125\ \mathrm{GeV}$ 不足以产生强一阶电弱相变 | 轻子生成（leptogenesis，天然对接 Type-I 跷跷板）、扩展希格斯电弱重子生成 |
 | **3. 等级问题（Hierarchy）** | 标量质量不受对称性保护，希格斯质量平方的一圈顶夸克修正 $\delta m_H^2 \sim -\tfrac{3y_t^2}{8\pi^2}\Lambda_{\mathrm{UV}}^2$ 呈二次紫外发散；若 $\Lambda_{\mathrm{UV}}\sim M_{\mathrm{Pl}}$，需 $10^{-34}$ 级精细调节 | 超对称（SUSY，费米子/玻色子圈抵消）、复合希格斯、大额外维度 |
 | **4. 强 CP、中微子与味结构** | $\lvert\bar\theta\rvert \lt 10^{-10}$ 的精细调节；中微子微小质量与大混合角；三代费米子质量跨越 12 个数量级（$0.05\ \mathrm{eV}$ 到 $173\ \mathrm{GeV}$） | PQ 轴子、跷跷板机制、大统一理论（$\mathrm{SU}(5)/\mathrm{SO}(10)$）、味对称性 |
-| **5. 量子引力** | 引力耦合 $G_N = M_{\mathrm{Pl}}^{-2}$ 带负量纲，微扰不可重整；且度规本身是动力学场，缺乏固定背景舞台 | 有效场论、弦论、圈量子引力、代数量子引力——衔接 [为什么引力难量子化](../stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md) |
+| **5. 量子引力** | 引力耦合 $G_N = M_{\mathrm{Pl}}^{-2}$ 带负量纲，微扰不可重整；且度规本身是动力学场，缺乏固定背景舞台 | 有效场论、弦论、圈量子引力、代数量子引力——衔接 [为什么引力难量子化](../../../quantum-gravity/docs/01-why-quantum-gravity-is-hard.md) |
 
 ## 小结
 
@@ -264,7 +264,7 @@ $\bar\theta$ 被动力学机制自动滚落到零！同时轴子获得微小质�
 - **SM 反常相消**：一代 15 个左手 Weyl 场精确通过 $[\mathrm{SU}(3)]^3$、$[\mathrm{SU}(3)]^2\mathrm{U}(1)_Y$、$[\mathrm{SU}(2)]^2\mathrm{U}(1)_Y$、$[\mathrm{U}(1)_Y]^3$、$[\text{grav}]^2\mathrm{U}(1)_Y$ 与 Witten $\mathrm{SU}(2)$ 整体反常（$3+1=4$ 个二重态）；夸克与轻子相互依赖，共同锁定电荷量子化 $Q_p + Q_e = 0$。
 - **味物理与 CP 破坏**：双幺正对角化 $M^u, M^d$ 保证树图无 FCNC，却在弱带电流留下 $V_{\mathrm{CKM}} = U_{uL}^\dagger U_{dL}$；三代恰有 3 转角 + 1 个 KM 相位（Jarlskog 不变量 $J\approx 3\times 10^{-5}$），GIM 机制借幺正性把圈图 FCNC 压低 $(m_c^2-m_u^2)/M_W^2$。
 - **中微子质量**：真空振荡要求非零 $\Delta m_{ij}^2$ 与 PMNS 混合；唯一量纲 5 有效算符 $\tfrac{1}{\Lambda}(LH)(LH)$ 给出 Majorana 质量，可由高能右手中微子 $\nu_R$ 的 Type-I 跷跷板机制 $m_\nu \approx m_D^2/M_R$ 自然实现。
-- **强 CP 与 BSM 出口**：$\lvert\bar\theta\rvert \lt 10^{-10}$ 可由 PQ 对称性与轴子动力学清零；暗物质、重子不对称（Sakharov 三条件）、等级问题、味结构与量子引力构成超越标准模型的五大路标。下一站可按兴趣进入 [第 7 阶段现代振幅方法](../stage-07-amplitudes/01-spinor-helicity-parke-taylor.md) 或 [第 8 阶段量子引力导览](../stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)。
+- **强 CP 与 BSM 出口**：$\lvert\bar\theta\rvert \lt 10^{-10}$ 可由 PQ 对称性与轴子动力学清零；暗物质、重子不对称（Sakharov 三条件）、等级问题、味结构与量子引力构成超越标准模型的五大路标。下一站可按兴趣进入 [第 7 阶段现代振幅方法](../stage-07-amplitudes/01-spinor-helicity-parke-taylor.md) 或 [第 8 阶段量子引力导览](../../../quantum-gravity/docs/01-why-quantum-gravity-is-hard.md)。
 
 ## 自检问题
 
@@ -459,4 +459,4 @@ $$m_a \approx 0.47\times\frac{1.35\times 10^8\ \mathrm{eV}\times 9.24\times 10^7
 - Schwartz《Quantum Field Theory and the Standard Model》第 29 章（味物理、CKM、GIM、中微子质量与跷跷板）与第 30 章（量子反常、Fujikawa 方法、标准模型反常相消、强 CP 问题与轴子）。
 - Peskin & Schroeder《An Introduction to Quantum Field Theory》第 19 章（手征反常、ABJ 三角图、Fujikawa 推导、$\pi^0\to\gamma\gamma$ 与规范反常相消）。
 - Cheng & Li《Gauge Theory of Elementary Particle Physics》第 12、13、16 章（味混合、GIM 机制、CP 破坏与中微子物理）。
-- 本仓库上游衔接：[电弱统一](02-electroweak-unification.md)、[QCD 笔记](03-qcd.md)、[标准模型拉氏量](04-standard-model-lagrangian.md)；下游延伸：[现代振幅方法](../stage-07-amplitudes/01-spinor-helicity-parke-taylor.md)、[为什么引力难量子化](../stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)。
+- 本仓库上游衔接：[电弱统一](02-electroweak-unification.md)、[QCD 笔记](03-qcd.md)、[标准模型拉氏量](04-standard-model-lagrangian.md)；下游延伸：[现代振幅方法](../stage-07-amplitudes/01-spinor-helicity-parke-taylor.md)、[为什么引力难量子化](../../../quantum-gravity/docs/01-why-quantum-gravity-is-hard.md)。

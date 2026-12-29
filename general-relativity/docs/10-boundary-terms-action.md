@@ -139,7 +139,7 @@ $$\delta S_{\rm null}=\frac{1}{8\pi G_N}\left(\delta A_+-\delta A_-\right),$$
 - 零锥区域的作用量，bulk 项在约束面上消去，边界项是面积差，**全部信息压在角点**；
 - 角点上的共轭结构 = 面积 × boost 相位；
 - 把 boost 解析延拓到 $i\pi$（半转）得到 $e^{-2\pi K}=e^{-A/4G_N\hbar}$——**Gibbs 权重**；
-- 熵 $S=\langle A\rangle/4G_N+\log Z$ 的第一项就是它（第 13 章、[QFT 书第 9 阶段 04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)）。
+- 熵 $S=\langle A\rangle/4G_N+\log Z$ 的第一项就是它（第 13 章、[QFT 书第 9 阶段 04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)）。
 
 ## 5. 角点项与"时间合成"
 

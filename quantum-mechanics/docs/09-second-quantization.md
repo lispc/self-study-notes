@@ -1,6 +1,6 @@
 # 二次量子化：多体问题的母语
 
-> 路线图位置：量子力学书 · 第四部分（多体语言）· 第 09 篇。本篇也是凝聚态书后续章节的语言基础：[凝聚态书第 2 章 晶格振动与声子](../../condensed-matter/docs/02-lattice-vibrations-phonons.md)、[第 6 章 相互作用电子气](../../condensed-matter/docs/06-interacting-electron-gas.md)、[第 13 章 强关联](../../condensed-matter/docs/13-strong-correlations.md)、[第 14 章 精确方法](../../condensed-matter/docs/14-exact-methods-fci-ed.md)。
+> 路线图位置：量子力学书 · 第四部分（多体语言）· 第 09 篇。本篇也是凝聚态书后续章节的语言基础：[凝聚态书第 2 章 晶格振动与声子](../../condensed-matter/docs/02-lattice-vibrations-phonons.md)、[第 6 章 相互作用电子气](../../condensed-matter/docs/06-interacting-electron-gas.md)、[第 13 章 强关联](../../condensed-matter/docs/13-strong-correlations.md)、[第 14 章 精确方法](../../computational-many-body/docs/01-exact-methods-fci-ed.md)。
 > 前置知识：单粒子量子力学（态矢、算符、表象变换）；全同粒子与对称化公设、Slater 行列式（[第 05s 篇](05s-identical-particles.md)——本篇第 2 节的出发点）；谐振子的代数解法（升降算符 $a,a^\dagger$，见本书[第 04 篇 谐振子阶梯算符](04-harmonic-oscillator-ladder.md)）。
 > 学习目标：理解为什么多体问题必须放弃 $N$ 体波函数语言；掌握 Fock 空间、产生湮灭算符与场算符的构造及（反）对易代数；会把任意单体、两体算符翻译成二次量子化形式；在三个贯穿全书的例子（凝胶模型、Hubbard 模型、晶格振动）中认出这套语言。
 
@@ -20,7 +20,7 @@ $$\Psi(\vec x_1,\cdots,\vec x_N) = \frac{1}{\sqrt{N!}}\sum_{P}(\pm1)^{P}\,\varph
 
 这个形式在原理上完备，在实践上却是灾难，原因有二。
 
-**灾难一：随 $N$ 指数膨胀。** 行列式展开有 $N!$ 项；更根本地，若在 $M$ 个单粒子轨道里放 $N$ 个费米子，独立的反对称态有 $\binom{M}{N}$ 个。取 $M=2N$（一个很穷的基组），$\binom{2N}{N}\sim 4^N/\sqrt{\pi N}$——$N=50$ 时已达 $10^{29}$ 量级。一摩尔电子的体系（$N\sim 10^{23}$）连写下波函数都是奢望。这就是[第 14 章](../../condensed-matter/docs/14-exact-methods-fci-ed.md)精确对角化方法永远打不破的"指数墙"。
+**灾难一：随 $N$ 指数膨胀。** 行列式展开有 $N!$ 项；更根本地，若在 $M$ 个单粒子轨道里放 $N$ 个费米子，独立的反对称态有 $\binom{M}{N}$ 个。取 $M=2N$（一个很穷的基组），$\binom{2N}{N}\sim 4^N/\sqrt{\pi N}$——$N=50$ 时已达 $10^{29}$ 量级。一摩尔电子的体系（$N\sim 10^{23}$）连写下波函数都是奢望。这就是[第 14 章](../../computational-many-body/docs/01-exact-methods-fci-ed.md)精确对角化方法永远打不破的"指数墙"。
 
 **灾难二：粒子数可变的系统根本没有固定 $N$ 的波函数。** 晶体里的声子可以被晶格热激发源源不断地产生和吸收；金属被光照后电子–空穴对成对出现；超导体的 BCS 基态是不同库珀对数态的相干叠加，粒子数本身有涨落。对这些系统，"先固定 $N$ 再写波函数"的第一步就走不通。
 
@@ -71,7 +71,7 @@ $$\{c_\alpha, c_\beta^\dagger\} = \delta_{\alpha\beta}, \qquad \{c_\alpha, c_\be
 
 $$c_\alpha\lvert\cdots,n_\alpha,\cdots\rangle = (-1)^{S_\alpha}\,n_\alpha\,\lvert\cdots,0,\cdots\rangle, \qquad S_\alpha = \sum_{\beta<\alpha}n_\beta,$$
 
-即把 $\alpha$ 轨道上的粒子"取出来"要越过它前面的 $S_\alpha$ 个粒子，每越过一个费米子贡献一个负号（这条符号链在一维系统里就是 Jordan–Wigner 弦，[第 20 章](../../condensed-matter/docs/20-dmrg-tensor-networks.md)的 Luttinger 液体部分会再遇到）。以后凡涉及费米子算符的交换次序，符号都不能丢——本书大量推导的全部"艺术性"就在于伺候好这些负号。
+即把 $\alpha$ 轨道上的粒子"取出来"要越过它前面的 $S_\alpha$ 个粒子，每越过一个费米子贡献一个负号（这条符号链在一维系统里就是 Jordan–Wigner 弦，[第 20 章](../../computational-many-body/docs/07-dmrg-tensor-networks.md)的 Luttinger 液体部分会再遇到）。以后凡涉及费米子算符的交换次序，符号都不能丢——本书大量推导的全部"艺术性"就在于伺候好这些负号。
 
 ## 5. 场算符：连续空间的产生湮灭算符
 
@@ -142,7 +142,7 @@ $$\hat H = \sum_{\vec k\sigma}\varepsilon_{\vec k}\,c_{\vec k\sigma}^\dagger c_{
 
 $$\hat H_{\text{tb}} = -t\sum_{\langle ij\rangle,\sigma}\left(c_{i\sigma}^\dagger c_{j\sigma} + c_{j\sigma}^\dagger c_{i\sigma}\right), \qquad \hat H_{\text{Hubbard}} = \hat H_{\text{tb}} + U\sum_i \hat n_{i\uparrow}\hat n_{i\downarrow}.$$
 
-紧束缚模型的基态（半满时是金属）可由能带理论完全解出；加上 Hubbard $U$ 项后，$t\ll U$ 时电子被钉在格点上形成 Mott 绝缘体——[第 13 章](../../condensed-matter/docs/13-strong-correlations.md)的主题。注意这个模型只有"两个参数 $t,U$"，却是凝聚态物理至今未解决的最难问题之一；它同时也是[第 14 章](../../condensed-matter/docs/14-exact-methods-fci-ed.md)精确对角化和[第 20 章](../../condensed-matter/docs/20-dmrg-tensor-networks.md)张量网络方法的试金石。
+紧束缚模型的基态（半满时是金属）可由能带理论完全解出；加上 Hubbard $U$ 项后，$t\ll U$ 时电子被钉在格点上形成 Mott 绝缘体——[第 13 章](../../condensed-matter/docs/13-strong-correlations.md)的主题。注意这个模型只有"两个参数 $t,U$"，却是凝聚态物理至今未解决的最难问题之一；它同时也是[第 14 章](../../computational-many-body/docs/01-exact-methods-fci-ed.md)精确对角化和[第 20 章](../../computational-many-body/docs/07-dmrg-tensor-networks.md)张量网络方法的试金石。
 
 ### 7.3 晶格振动：一堆玻色模
 
@@ -246,7 +246,7 @@ $$\langle0|c_\beta c_\gamma c_\mu^\dagger c_\nu c_\alpha^\dagger c_\beta^\dagger
 
 （其余三项因 $\gamma\neq\alpha,\beta$ 全部消失），故 $\langle\Phi'|\hat T|\Phi\rangle = t_{\gamma\alpha} = \langle\gamma|t|\alpha\rangle$。
 
-**这就是 Slater–Condon 规则的雏形**：两个行列式只差一个自旋轨道（$\alpha\to\gamma$）时，单体算符矩阵元等于该替换轨道的单粒子矩阵元，"旁观"轨道 $\beta$ 无贡献；相差两个及以上轨道时矩阵元为零（同法可证）。这条规则是[第 14 章](../../condensed-matter/docs/14-exact-methods-fci-ed.md) FCI/ED 在行列式基下组装哈密顿量矩阵的基本构件——那里每个矩阵元都是这样一场产生湮灭算符的搬运游戏。
+**这就是 Slater–Condon 规则的雏形**：两个行列式只差一个自旋轨道（$\alpha\to\gamma$）时，单体算符矩阵元等于该替换轨道的单粒子矩阵元，"旁观"轨道 $\beta$ 无贡献；相差两个及以上轨道时矩阵元为零（同法可证）。这条规则是[第 14 章](../../computational-many-body/docs/01-exact-methods-fci-ed.md) FCI/ED 在行列式基下组装哈密顿量矩阵的基本构件——那里每个矩阵元都是这样一场产生湮灭算符的搬运游戏。
 
 </details>
 

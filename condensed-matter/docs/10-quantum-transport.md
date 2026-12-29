@@ -122,7 +122,7 @@ $$g(L) = \frac{E_{\rm Th}}{\delta E}, \qquad E_{\rm Th} = \frac{\hbar D}{L^2}\ (
 
 逐维读出命运：
 
-- **$d=1$**：$\beta$ 处处为负——任意弱无序都局域化（与 [20s](20s-luttinger-liquid.md) 的 Luttinger 液体结论遥相呼应：一维电子系统没有真正的金属态）；
+- **$d=1$**：$\beta$ 处处为负——任意弱无序都局域化（与 [20s](13s-luttinger-liquid.md) 的 Luttinger 液体结论遥相呼应：一维电子系统没有真正的金属态）；
 - **$d=2$**：$\beta\lt0$ 但从零负起——所有态技术上都是局域的，只是 $k_Fl$ 大时 $\xi\sim l\,e^{\pi k_Fl/2}$ 天文数字般大，弱局域化的对数修正正是它的先兆。"（退火无序、$T=0$ 的）二维金属不存在"曾是定理级结论；2DEG 中表观的金属–绝缘体转变至今是研究前沿；
 - **$d=3$**：$\beta$ 穿过零点——$g\gt g_c$ 是金属、$g\lt g_c$ 局域，$g_c$ 是不稳定不动点：**无序驱动的金属–绝缘体转变**（Anderson 转变），临界行为 $\sigma\propto(n-n_c)^\mu$、$\xi\propto\lvert n-n_c\rvert^{-\nu}$，一参数标度给出 $\mu=\nu$（$\epsilon$ 展开估计 $\nu\approx1$，现代数值给 $\nu\approx1.57$，框架存活）。
 
@@ -130,7 +130,7 @@ $$g(L) = \frac{E_{\rm Th}}{\delta E}, \qquad E_{\rm Th} = \frac{\hbar D}{L^2}\ (
 
 Landauer 框架最辉煌的战果在磁场里。[第 11 章](11-quantum-hall-effect.md)会看到：量子霍尔样品的手征边缘态就是理想 1D 通道——单向传播、背散射被手征性禁戒，$T=1$ 严格成立。多端口推广（Landauer–Büttiker 公式 $I_i=(e^2/h)\sum_j(T_{ji}\mu_i-T_{ij}\mu_j)$）把 Hall 平台的精确量子化读成**边缘通道计数**：$\sigma_{xy}=\nu e^2/h$，每个填充的 Landau 能级贡献一条通道（详见第 11 章 §7）。第 12 章会把"通道数 = 体的拓扑不变量"提升为体–边对应的一般结构。
 
-本章刻意没展开的两个方向：相互作用下的透射理论（Meir–Wingreen 公式，需要 Keldysh 格林函数——语言在[第 17 章](17-beyond-dft-gw-dmft.md)备好），以及库仑阻塞与人造原子（介观的另一半江湖，与[第 13 章](13-strong-correlations.md)强关联相接）。
+本章刻意没展开的两个方向：相互作用下的透射理论（Meir–Wingreen 公式，需要 Keldysh 格林函数——语言在[第 17 章](../../computational-many-body/docs/04-beyond-dft-gw-dmft.md)备好），以及库仑阻塞与人造原子（介观的另一半江湖，与[第 13 章](13-strong-correlations.md)强关联相接）。
 
 ## 小结
 
@@ -263,4 +263,4 @@ $$g = \frac{E_{\rm Th}}{\delta E} = \frac{\hbar D}{L^2}\cdot\nu L^d = \hbar\nu D
 - 原始文献：Landauer, IBM J. Res. Dev. 1, 223 (1957) 与 Philos. Mag. 21, 863 (1970)；van Wees et al., Phys. Rev. Lett. 60, 848 (1988) 与 Wharam et al., J. Phys. C 21, L209 (1988)（电导量子化）；Büttiker, Phys. Rev. Lett. 57, 1761 (1986)（多端口公式）。
 - Imry《Introduction to Mesoscopic Physics》第 2–5 章：AB 振荡、弱局域化、UCF；Lee & Ramakrishnan, Rev. Mod. Phys. 57, 287 (1985)：无序电子系统综述。
 - Anderson, Phys. Rev. 109, 1492 (1958)（局域化原文）；Thouless, Phys. Rep. 13, 93 (1974)（Thouless 数）；Abrahams, Anderson, Licciardello & Ramakrishnan, Phys. Rev. Lett. 42, 673 (1979)（标度理论）；Wegner, Z. Phys. B 25, 327 (1976)（$\epsilon$ 展开）。
-- 交叉参考：本书[第 3 章](03-free-electron-gas.md) §4.5（半经典边界与 Ioffe–Regel）、[第 11 章](11-quantum-hall-effect.md)（边缘通道与 Hall 平台）、[20s](20s-luttinger-liquid.md)（一维无金属世界）、量子力学书[第 10 篇](../../quantum-mechanics/docs/10-linear-response-kubo.md)（Kubo 语言：同一电导的平衡涨落读法）。
+- 交叉参考：本书[第 3 章](03-free-electron-gas.md) §4.5（半经典边界与 Ioffe–Regel）、[第 11 章](11-quantum-hall-effect.md)（边缘通道与 Hall 平台）、[20s](13s-luttinger-liquid.md)（一维无金属世界）、量子力学书[第 10 篇](../../quantum-mechanics/docs/10-linear-response-kubo.md)（Kubo 语言：同一电导的平衡涨落读法）。

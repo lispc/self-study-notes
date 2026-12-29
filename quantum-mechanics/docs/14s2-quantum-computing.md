@@ -217,4 +217,4 @@ $S_1,S_2$ 对 $\lvert100\rangle,\lvert011\rangle$ 给出**相同**读数 $(-,+)$
 - Preskill《Quantum Computation》讲义（Caltech Ph219）第 5–7 章——Grover 几何与纠错的物理讲法。
 - Feynman, *Int. J. Theor. Phys.* **21**, 467 (1982)——量子模拟的原始动机。
 - Kitaev, *Ann. Phys.* **303**, 2 (2003)（toric code）；Fowler et al., *Phys. Rev. A* **86**, 032324 (2012)（表面码工程）。
-- 本书第 14s 篇（[量子信息初步](14s-quantum-information.md)）、第 14 篇（退相干）、第 13 篇（相位语言）；凝聚态书[拓扑序](../../condensed-matter/docs/12s-topological-order.md)（toric code 的拓扑序叙事）、[精确方法](../../condensed-matter/docs/14-exact-methods-fci-ed.md)（指数墙）；[数字电路书](../../digital-design/README.md)（可逆逻辑的经典侧）。
+- 本书第 14s 篇（[量子信息初步](14s-quantum-information.md)）、第 14 篇（退相干）、第 13 篇（相位语言）；凝聚态书[拓扑序](../../condensed-matter/docs/12s-topological-order.md)（toric code 的拓扑序叙事）、[精确方法](../../computational-many-body/docs/01-exact-methods-fci-ed.md)（指数墙）；[数字电路书](../../digital-design/README.md)（可逆逻辑的经典侧）。

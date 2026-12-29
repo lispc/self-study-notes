@@ -32,22 +32,11 @@
 10. [量子输运浅尝](docs/10-quantum-transport.md)：三个长度尺度、Landauer 公式与接触电阻、点接触的电导量子化、弱局域化与 Anderson 标度理论
 11. [量子 Hall 效应](docs/11-quantum-hall-effect.md)：Landau 能级、精确量子化、边缘态、Laughlin 论证（[补充材料：分数量子霍尔效应与任意子](docs/11s-fractional-quantum-hall.md)）
 12. [拓扑物态入门](docs/12-topological-phases.md)：Berry 相、SSH 模型、TKNN/Chern 数、拓扑绝缘体（[补充材料：拓扑序——长程纠缠、规范结构与弦网](docs/12s-topological-order.md)）
-13. [强关联浅尝](docs/13-strong-correlations.md)：Mott 绝缘体、Hubbard 模型、超交换、高温超导悬案
+13. [强关联浅尝](docs/13-strong-correlations.md)：Mott 绝缘体、Hubbard 模型、超交换、高温超导悬案（[补充材料：一维的无费米面世界——Luttinger 液体与玻色化](docs/13s-luttinger-liquid.md)）
 
-### 第四部分：多电子问题怎么算——近似阶梯（计算方法）
+> 注：原第四部分“多电子问题怎么算——近似阶梯（FCI/MP2/CCSD(T)/DFT/GW/DMFT/CASSCF/激发态/DMRG/嵌入/QMC/ML 势）”共 11 篇已独立成书，见[计算多体物理与量子化学](../computational-many-body/README.md)。
 
-14. [多电子问题与精确解](docs/14-exact-methods-fci-ed.md)：基组、Slater–Condon 规则、FCI 与指数墙、H₂ 显微镜、ED 与符号问题（[补充材料：高斯基组与双体积分求值](docs/14s-gaussian-integrals.md)）
-15. [HF 之后](docs/15-post-hf-mp2-cc.md)：相关能、Brillouin 定理与 MP2、Goldstone 图、大小一致性、耦合簇 CCSD(T)
-16. [密度泛函理论](docs/16-dft.md)：Hohenberg–Kohn、Kohn–Sham、泛函阶梯、能隙问题与失灵清单
-17. [超越 DFT](docs/17-beyond-dft-gw-dmft.md)：格林函数与 Dyson 方程、屏蔽自能 GW、动力学平均场 DMFT、方法地图
-18. [多参考与 CASSCF](docs/18-multireference-casscf.md)：活性空间、静态相关的正面强攻、CASPT2/NEVPT2、磁交换常数接口
-19. [激发态方法](docs/19-excited-states.md)：线性响应与 RPA、EOM-CC、TD-DFT 与 Casida 方程、Bethe–Salpeter
-20. [DMRG 与张量网络](docs/20-dmrg-tensor-networks.md)：纠缠面积律、矩阵乘积态、扫掠变分、化学活性空间（[补充材料：一维的无费米面世界——Luttinger 液体与玻色化](docs/20s-luttinger-liquid.md)）
-21. [嵌入方法](docs/21-embedding-methods.md)：QM/MM、DFT+U、子系统 DFT、DMET——分而治之收官
-22. [量子蒙特卡洛](docs/22-qmc.md)：VMC 与 Slater–Jastrow、DMC 虚时投影、符号问题与固定节点近似、Ceperley–Alder 电子气数据
-23. [从半经验到力场与机器学习势](docs/23-semiempirical-ml.md)：半经验方法（xTB）、分子力场、神经网络波函数与 ML 势
-
-## 与量子力学书、QFT 书的接口
+## 与量子力学书、QFT 书、计算多体书的接口
 
 - [二次量子化](../quantum-mechanics/docs/09-second-quantization.md)（量子力学书第 09 篇）←→ [谐振子代数解法](../quantum-mechanics/docs/04-harmonic-oscillator-ladder.md)、[标量场量子化](../qft-sm/docs/stage-04-qft-core/01-scalar-field-quantization.md)
 - [线性响应与 Kubo 公式](../quantum-mechanics/docs/10-linear-response-kubo.md)（量子力学书第 10 篇）←→ [微扰论](../quantum-mechanics/docs/07-perturbation-theory.md)（含时微扰论与费米黄金定则是 Kubo 公式的直接前身）
@@ -55,4 +44,4 @@
 - 第 6 章（Fermi 液体）←→ [一圈修正与重整化](../qft-sm/docs/stage-04-qft-core/06-one-loop-renormalization.md)（准粒子与穿衣粒子）
 - 第 7、8 章（磁性、超导）←→ 自发对称性破缺、Goldstone、希格斯机制（[电弱统一](../qft-sm/docs/stage-06-standard-model/02-electroweak-unification.md)）
 - 第 9 章（重整化群）←→ [Wilson 有效理论视角](../qft-sm/docs/stage-04-qft-core/06-one-loop-renormalization.md)
-- 第 15、17 章（微扰图、Dyson 方程与自能）←→ [一圈修正与重整化](../qft-sm/docs/stage-04-qft-core/06-one-loop-renormalization.md)（Goldstone/连接簇定理 ↔ 费曼图；自能 ↔ 传播子重整化）
+- 下游计算方法：第 4、6、13 章（能带论、Hartree–Fock、强关联）直接衔接独立新书[计算多体物理与量子化学](../computational-many-body/README.md)（FCI/CCSD(T)/DFT/GW/DMFT/DMRG/QMC）。

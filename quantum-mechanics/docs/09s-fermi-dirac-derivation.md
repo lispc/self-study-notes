@@ -77,7 +77,7 @@ $$n(\vec k) = \langle\mathrm{GS}\rvert\,c_{\vec k}^\dagger c_{\vec k}\,\lvert\ma
 
 不再是 0/1 阶跃：$k\gt k_F$ 的态有了部分占据（拖尾），$k\lt k_F$ 的态被部分掏空。Fermi 液体理论（凝聚态书[第 6 章](../../condensed-matter/docs/06-interacting-electron-gas.md) §7–8）给出救赎：只要相互作用绝热开启且不触发相变，费米面附近的激发仍是**准粒子**，动量分布在费米面上保留一个跃变，只是幅度从 1 降为**准粒子权重 $Z\lt 1$**（Migdal：$n(k_F^-)-n(k_F^+)=Z$）——其余 $1-Z$ 的谱权重摊进非相干背景。$Z$ 度量"电子里还剩多少成分像自由电子"，ARPES 直接测它（[06s](../../condensed-matter/docs/06s-fermi-liquid-toolbox.md) §6 的体检表）。跃变的**位置**则完全不动：Luttinger 定理把费米面包围的体积钉死在电子密度上（[06s](../../condensed-matter/docs/06s-fermi-liquid-toolbox.md) §5）。
 
-越出 Fermi 液体的标本：一维相互作用电子气（[20s](../../condensed-matter/docs/20s-luttinger-liquid.md)）没有准粒子极点，$n(\vec k)$ 在 $k_F$ 处只剩幂律奇性，阶跃彻底消失。所以金属"看起来像自由电子气"，靠的不是 Fermi–Dirac 分布的字面成立，而是绝热连续 + $Z>0$。
+越出 Fermi 液体的标本：一维相互作用电子气（[20s](../../condensed-matter/docs/13s-luttinger-liquid.md)）没有准粒子极点，$n(\vec k)$ 在 $k_F$ 处只剩幂律奇性，阶跃彻底消失。所以金属"看起来像自由电子气"，靠的不是 Fermi–Dirac 分布的字面成立，而是绝热连续 + $Z>0$。
 
 ## 7. 温度从何而来：开放问题
 
@@ -204,7 +204,7 @@ $Z$ 是单粒子格林函数准粒子极点的留数（$G=Z/(\omega-\varepsilon_
 
 **Luttinger 定理**：跃变的**位置**与相互作用无关——费米面包围的体积恒等于 $n/2$（单位体积电子数，自旋二重；[06s](../../condensed-matter/docs/06s-fermi-liquid-toolbox.md) §5 的 Oshikawa 磁通论证）。一句话：**幅度由动力学（$Z$）决定，位置由拓扑（粒子数）钉死**。
 
-**ARPES**：角分辨光电子能谱直接成像谱函数 $A(\vec k,\omega)$，其能量积分正比于 $n(\vec k)$：沿跨越费米面的动量切线，谱权重的台阶高度量出 $\approx Z$，准粒子色散的斜率量出 $m^\ast/m$，峰宽量出寿命。正常金属 $Z\sim0.5$–$0.9$；重费米子 $Z\sim10^{-3}$–$10^{-2}$（[第 13 章](../../condensed-matter/docs/13-strong-correlations.md)）；一维 Luttinger 液体（[20s](../../condensed-matter/docs/20s-luttinger-liquid.md)）连台阶都没有：$n(k)-n(k_F)\propto-\mathrm{sgn}(k-k_F)\,\lvert k-k_F\rvert^{2\alpha}$，幂律连续——准粒子图像的坟场。
+**ARPES**：角分辨光电子能谱直接成像谱函数 $A(\vec k,\omega)$，其能量积分正比于 $n(\vec k)$：沿跨越费米面的动量切线，谱权重的台阶高度量出 $\approx Z$，准粒子色散的斜率量出 $m^\ast/m$，峰宽量出寿命。正常金属 $Z\sim0.5$–$0.9$；重费米子 $Z\sim10^{-3}$–$10^{-2}$（[第 13 章](../../condensed-matter/docs/13-strong-correlations.md)）；一维 Luttinger 液体（[20s](../../condensed-matter/docs/13s-luttinger-liquid.md)）连台阶都没有：$n(k)-n(k_F)\propto-\mathrm{sgn}(k-k_F)\,\lvert k-k_F\rvert^{2\alpha}$，幂律连续——准粒子图像的坟场。
 
 </details>
 
@@ -214,4 +214,4 @@ $Z$ 是单粒子格林函数准粒子极点的留数（$G=Z/(\omega-\varepsilon_
 - Pathria & Beale《Statistical Mechanics》第 6 章（理想量子气体的系综推导与经典极限）与附录（Stirling 与最可几法）。
 - Pauli, Phys. Rev. 58, 716 (1940)：自旋-统计定理原文；Duck & Sudarshan《Pauli and the Spin-Statistics Theorem》：证明谱系与历史；Streater & Wightman《PCT, Spin and Statistics, and All That》：公理化版本。
 - 热化与 ETH：Deutsch, Phys. Rev. A 43, 2046 (1991)；Srednicki, Phys. Rev. E 50, 888 (1994)；Rigol, Dunjko & Olshanii, Nature 452, 854 (2008)；综述 D'Alessio, Kafri, Polkovnikov & Rigol, Adv. Phys. 65, 239 (2016)；典型性 Goldstein et al., Phys. Rev. Lett. 96, 050403 (2006) 与 Popescu, Short & Winter, Nat. Phys. 2, 754 (2006)。
-- 交叉参考：本书[第 05s 篇](05s-identical-particles.md)（对称化公设）、[第 09 篇](09-second-quantization.md)（反对易代数）、[第 10 篇](10-linear-response-kubo.md)（系综在响应理论中的取用）；凝聚态书[第 3 章](../../condensed-matter/docs/03-free-electron-gas.md)（FD 分布的应用现场）、[第 6 章](../../condensed-matter/docs/06-interacting-electron-gas.md)与 [06s](../../condensed-matter/docs/06s-fermi-liquid-toolbox.md)（$Z$ 与 Luttinger 定理）、[20s](../../condensed-matter/docs/20s-luttinger-liquid.md)（一维反例）。
+- 交叉参考：本书[第 05s 篇](05s-identical-particles.md)（对称化公设）、[第 09 篇](09-second-quantization.md)（反对易代数）、[第 10 篇](10-linear-response-kubo.md)（系综在响应理论中的取用）；凝聚态书[第 3 章](../../condensed-matter/docs/03-free-electron-gas.md)（FD 分布的应用现场）、[第 6 章](../../condensed-matter/docs/06-interacting-electron-gas.md)与 [06s](../../condensed-matter/docs/06s-fermi-liquid-toolbox.md)（$Z$ 与 Luttinger 定理）、[20s](../../condensed-matter/docs/13s-luttinger-liquid.md)（一维反例）。

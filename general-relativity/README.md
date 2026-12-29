@@ -31,7 +31,7 @@
 ### 第三部分：边界、约束与相空间（面向量子化）
 
 10. [带边界的作用量](docs/10-boundary-terms-action.md)：GHY 边界项与 Dirichlet 变分原理、Brown–York 张量与 ADM 质量、零边界为什么没有 GHY（$\sqrt h=0$）、$\int\sqrt q\,\Theta$ 是全导数 ⇒ 角点项、缝合时 GHY 相消
-11. [ADM 哈密顿形式与约束](docs/11-adm-hamiltonian-constraints.md)：超哈密顿约束与动量约束、时间问题（与[QFT 书量子引力导览的自检题 4](../qft-sm/docs/stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)的参数化粒子玩具模型对上）
+11. [ADM 哈密顿形式与约束](docs/11-adm-hamiltonian-constraints.md)：超哈密顿约束与动量约束、时间问题（与[QFT 书量子引力导览的自检题 4](../quantum-gravity/docs/01-why-quantum-gravity-is-hard.md)的参数化粒子玩具模型对上）
 12. [协变相空间与守恒荷](docs/12-covariant-phase-space.md)：预辛势 $\theta$、辛流形式 $\omega=\delta\theta$、$\Omega$ 与切片无关、$\delta H_\xi=\int_{\partial\Sigma}Q_\xi$、Komar 质量与 Wald 熵 $S=2\pi\oint Q=A/4G$、边缘模与角点 boost 荷 $K=\mathcal A/8\pi G$——经典侧收官章，QFT 书第 9 阶段的直接前置
 
 ### 第四部分：黑洞热力学（桥接量子）

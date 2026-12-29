@@ -151,7 +151,7 @@ $$\ell^a\nabla_a f=g^{ab}\ell_a\ell_b=0,$$
 - 角点 $S$ 上的二维数据（共形度规 = 两个偏振 + 面积元）；
 - caps 上的数据（面积元与膨胀的初值）。
 
-论文 §3.2 的自由数据正是这个清单：**共形度规给两个偏振，Raychaudhuri 从初值积分出面积**。这些在 [QFT 书第 9 阶段 04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)有论文层面的复述，本章只负责几何。
+论文 §3.2 的自由数据正是这个清单：**共形度规给两个偏振，Raychaudhuri 从初值积分出面积**。这些在 [QFT 书第 9 阶段 04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)有论文层面的复述，本章只负责几何。
 
 ### 6.3 为什么不用类空切片
 
@@ -176,7 +176,7 @@ $$\Theta_{(\ell)}=0,\qquad \Theta_{(n)}\lt 0 .$$
 
 ## 8. 因果菱形为什么是量子场论的标准区域
 
-在代数量子场论里，给每个区域 $O$ 配一个 von Neumann 代数 $\mathcal{A}(O)$（[QFT 书第 9 阶段 02 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/02-operator-algebras-in-qft.md)）。因果菱形是最常用的一类区域，原因有三：
+在代数量子场论里，给每个区域 $O$ 配一个 von Neumann 代数 $\mathcal{A}(O)$（[QFT 书第 9 阶段 02 篇](../../quantum-gravity/docs/04-operator-algebras-in-qft.md)）。因果菱形是最常用的一类区域，原因有三：
 
 1. **它是"完整"的**：$D=D''$（取两次因果补不变），所以 $\mathcal{A}(D)$ 是因果完备的代数。
 2. **它的模流有几何意义**：在真空中，楔形区域的模哈密顿量是 boost 生成元（Bisognano–Wiedemann）；对共形场论，因果菱形的模流是共形变换。**"boost = 时间演化"这条线索，正是论文用角点 boost 当引力时钟的量子场论前身。**
@@ -283,7 +283,7 @@ $$\ell^b\nabla_b\ell_a=\ell^b\nabla_a\ell_b=\tfrac12\nabla_a(\ell^2)=0 .$$
 
 所以 $\ell^b\nabla_b\ell^a=0$——积分曲线是**仿射参数化的零测地线**。一般情形（$H$ 由 $\ell^2=0$ 定义而非 $f$ 的梯度）会得到 $\ell^b\nabla_b\ell^a=\kappa\ell^a$，$\kappa$ 叫**非仿射度**；重参数化 $u\to u'$ 可以把 $\kappa$ 消掉，代价是 $\ell\to e^{\int\kappa}\ell$。
 
-**仿射参数的意义**：$\ell^a=(\partial_u)^a$，$u$ 就是沿生成元"走的距离"。在论文里，$u$ 从 cap 上归一化（$u=0$ 在 $\partial\Sigma_0$），在角点 $S$ 读出——**这个读数就是引力时钟**（[QFT 书第 9 阶段 03 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)）。$\square$
+**仿射参数的意义**：$\ell^a=(\partial_u)^a$，$u$ 就是沿生成元"走的距离"。在论文里，$u$ 从 cap 上归一化（$u=0$ 在 $\partial\Sigma_0$），在角点 $S$ 读出——**这个读数就是引力时钟**（[QFT 书第 9 阶段 03 篇](../../quantum-gravity/docs/05-jt-gravity-gravitational-clock.md)）。$\square$
 
 **补充**：注意 $\ell$ 与 $f$ 的归一化不是唯一的。$f\to e^{\omega}f$ 会给 $\ell\to e^\omega(\ell+f\nabla\omega)$，在 $H_p$ 上 $f=0$，故 $\ell\to e^\omega\ell$——这是生成元的重参数化，对应"选不同的时钟刻度"。论文 (3.27) 用 cap 上的面积元固定这个刻度。
 
@@ -324,5 +324,5 @@ $$K_{[\mu\nu]}=h_\mu{}^\rho h_\nu{}^\sigma\nabla_{[\rho}n_{\sigma]} .$$
 - Hawking & Ellis《The Large Scale Structure of Space-Time》第 6 章（$I^\pm$、$J^\pm$ 的严格性质与因果性条件层级）。
 - Carroll《Spacetime and Geometry》第 5 章（因果结构与 Penrose 图）。
 - Poisson《A Relativist's Toolkit》第 2 章（零超曲面）、第 9 章（因果菱形与局域黑洞）。
-- [QFT 书第 9 阶段 02 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/02-operator-algebras-in-qft.md)（局域代数与因果菱形）、[03 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)（JT 引力中的因果菱形与时钟）、[04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)（零锥数据与角点）。
+- [QFT 书第 9 阶段 02 篇](../../quantum-gravity/docs/04-operator-algebras-in-qft.md)（局域代数与因果菱形）、[03 篇](../../quantum-gravity/docs/05-jt-gravity-gravitational-clock.md)（JT 引力中的因果菱形与时钟）、[04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)（零锥数据与角点）。
 - 论文 arXiv:2611.34924 §1、§3.2（因果菱形作为量子化区域）、§5.3（MOTS 定义 (5.51)）。

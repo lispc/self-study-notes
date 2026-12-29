@@ -54,7 +54,7 @@ $$\text{先定可观测量代数（用约化作用量对源 }j\text{ 求导来�
 
 标题里的 "algebraic" 就是这个意思。它不是什么哲学立场，而是**唯一在"没有背景"时仍然可操作的定义顺序**。
 
-前置：[QFT 第 9 阶段 02 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/02-operator-algebras-in-qft.md)（GNS、型分类）、[量子力学 09s2](../../quantum-mechanics/docs/09s2-second-quantization-rigor.md)（C*-代数的入口）。
+前置：[QFT 第 9 阶段 02 篇](../../quantum-gravity/docs/04-operator-algebras-in-qft.md)（GNS、型分类）、[量子力学 09s2](../../quantum-mechanics/docs/09s2-second-quantization-rigor.md)（C*-代数的入口）。
 
 ### 3.4 时钟：角点 boost
 
@@ -65,7 +65,7 @@ $$\text{先定可观测量代数（用约化作用量对源 }j\text{ 求导来�
 - 单位 boost 的 Noether 荷 $Q_\xi=\mathcal A/(8\pi G_N)$；
 - 解析延拓 boost 到 $i\pi$，角点项给 $e^{-2\pi K}=e^{-\mathcal A/(4G_N\hbar)}$——Gibbs 权重。
 
-前置：[GR 12](../../general-relativity/docs/12-covariant-phase-space.md) §5–6 与自检 5；[QFT 第 9 阶段 03 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)（JT 里的同一构造）。
+前置：[GR 12](../../general-relativity/docs/12-covariant-phase-space.md) §5–6 与自检 5；[QFT 第 9 阶段 03 篇](../../quantum-gravity/docs/05-jt-gravity-gravitational-clock.md)（JT 里的同一构造）。
 
 ## 4. 论证链：十步
 
@@ -110,7 +110,7 @@ $$\ddot\varrho+\frac{\varrho}{8}\left(\partial_u\bar q\right)^{AB}\left(\partial
 - 可以被**有限维**截断到 $\mathcal B(\mathcal H_D)$；
 - 迹上的求和是真正的求和（而不是形式记号）。
 
-> 工具：[QFT 第 9 阶段 02 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/02-operator-algebras-in-qft.md)（型分类、III$_1$ 为什么没有迹）、[量子力学 03s2](../../quantum-mechanics/docs/03s2-phase-space-quantum-mechanics.md)（高斯态、Wigner 函数）。
+> 工具：[QFT 第 9 阶段 02 篇](../../quantum-gravity/docs/04-operator-algebras-in-qft.md)（型分类、III$_1$ 为什么没有迹）、[量子力学 03s2](../../quantum-mechanics/docs/03s2-phase-space-quantum-mechanics.md)（高斯态、Wigner 函数）。
 
 ### 第 6 步：绝对收敛（论文最锋利的一刀）
 
@@ -130,7 +130,7 @@ $$\sum_k\frac{e^{-2ik/s}}{k^2}=\mathrm{Li}_2\!\left(e^{-2i/s}\right),$$
 
 **有限闭式**。而按 $G_N$ 逐阶展开，$O(G_N)$ 修正里出现 $\sum_k 1/k$ 的**对数发散**。同一组图，先求和再展开是有限的，先展开再求和是发散的——**求和的顺序有物理意义**。
 
-> 工具：[QFT 第 9 阶段 04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)（论文层面的复述）、[量子力学 14s](../../quantum-mechanics/docs/14s-quantum-information.md)（迹距离/保真度是同一套 Hilbert 空间不等式的亲戚）。
+> 工具：[QFT 第 9 阶段 04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)（论文层面的复述）、[量子力学 14s](../../quantum-mechanics/docs/14s-quantum-information.md)（迹距离/保真度是同一套 Hilbert 空间不等式的亲戚）。
 
 ### 第 7 步：有限维 Hilbert 空间
 
@@ -140,7 +140,7 @@ $$\ell(D)\text{ 固定}\;\Longrightarrow\;\mathcal H_D\text{ 有限维}\;\Longri
 
 步长的来源：插入一个 boost 频率为 $k$ 的引力子，面积加 $8\pi G_N\hbar k$（论文 (4.12b)）。
 
-> 工具：[GR 8](../../general-relativity/docs/08-null-hypersurface-geometry.md) §5.3（$\varrho\le u$ 与"剪切增大时钟读数"）、[QFT 第 9 阶段 04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)。
+> 工具：[GR 8](../../general-relativity/docs/08-null-hypersurface-geometry.md) §5.3（$\varrho\le u$ 与"剪切增大时钟读数"）、[QFT 第 9 阶段 04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)。
 
 ### 第 8 步：熵与对数修正
 
@@ -154,13 +154,13 @@ $$q=\frac{257}{302},\qquad \frac{q}{2(1-q)}-\frac12=\frac{106}{45},$$
 
 与 Sen 用欧氏方法得到的一圈系数一致（自检 5 验算）。
 
-> 工具：[QFT 第 9 阶段 04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)（完整链条）、[GR 12](../../general-relativity/docs/12-covariant-phase-space.md) §5（Wald 熵 $A/4G$ 的经典版）。
+> 工具：[QFT 第 9 阶段 04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)（完整链条）、[GR 12](../../general-relativity/docs/12-covariant-phase-space.md) §5（Wald 熵 $A/4G$ 的经典版）。
 
 ### 第 9 步：半经典极限
 
 相干初态下，$\langle T_{\mu\nu}\rangle$ 满足单圈半经典 Einstein 方程；反作用用 in-in（Schwinger–Keldysh）形式算，接触项由排序处方管住。
 
-> 工具：[QFT 第 9 阶段 01 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md)（单圈有效作用量、in-in、半经典方程）、[QFT 07s](../../qft-sm/docs/stage-04-qft-core/07s-phase-space-path-integral-and-ordering.md)（接触项）。
+> 工具：[QFT 第 9 阶段 01 篇](../../quantum-gravity/docs/03-qft-curved-spacetime-semiclassical.md)（单圈有效作用量、in-in、半经典方程）、[QFT 07s](../../qft-sm/docs/stage-04-qft-core/07s-phase-space-path-integral-and-ordering.md)（接触项）。
 
 ### 第 10 步：公理化（App E）
 
@@ -174,8 +174,8 @@ $$q=\frac{257}{302},\qquad \frac{q}{2(1-q)}-\frac12=\frac{106}{45},$$
 |---|---|---|
 | 每个中间态求和绝对收敛 | 幺正性 + Cauchy–Schwarz；$\mathrm{Li}_2$ vs $\log$ | 本篇 §4 第 6 步 |
 | 因果菱形 Hilbert 空间有限维 | 时钟截断 + 聚焦（$\varrho\le u$）+ 剪切增大时钟读数 | [GR 8](../../general-relativity/docs/08-null-hypersurface-geometry.md) |
-| 黑洞熵的对数修正 $106/45$ | 类型 I 的迹 + $2\pi$ boost 权重 + 角点单圈 | [QFT 9-04](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md) |
-| 单圈半经典 Einstein 方程 | 相干态 + in-in + 接触项 | [QFT 9-01](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md) |
+| 黑洞熵的对数修正 $106/45$ | 类型 I 的迹 + $2\pi$ boost 权重 + 角点单圈 | [QFT 9-04](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md) |
+| 单圈半经典 Einstein 方程 | 相干态 + in-in + 接触项 | [QFT 9-01](../../quantum-gravity/docs/03-qft-curved-spacetime-semiclassical.md) |
 
 ## 6. §2 的 JT 引力为什么必须放开头
 
@@ -187,7 +187,7 @@ JT 里 dilaton 在两个角点被固定，时钟读数只依赖测地长度，�
 
 这个对照把论文的逻辑讲透了：2 维里"零锥 + 角点"的所有结构都在，唯独缺了"剪切影响时钟"这条链；4 维里补上它，整个有限性论证才成立。
 
-> 前置：[QFT 第 9 阶段 03 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)（JT 的完整构造与 $\mathrm{I}_\infty$）、[GR 8](../../general-relativity/docs/08-null-hypersurface-geometry.md) §5.3。
+> 前置：[QFT 第 9 阶段 03 篇](../../quantum-gravity/docs/05-jt-gravity-gravitational-clock.md)（JT 的完整构造与 $\mathrm{I}_\infty$）、[GR 8](../../general-relativity/docs/08-null-hypersurface-geometry.md) §5.3。
 
 ## 7. 读法与已知缺口
 
@@ -202,7 +202,7 @@ JT 里 dilaton 在两个角点被固定，时钟读数只依赖测地长度，�
 1. **Lorentzian 公理体系（App E）**：闭时空振幅 → Hilbert 空间 + 迹，与欧氏 Osterwalder–Schrader 的等价。任何书都没写。
 2. **弯曲时空单圈热核（Seeley–DeWitt $a_2$）与角点单圈**（App D.1/D.3）：$106/45$ 的系数就是 $a_2$ 的 Gauss–Bonnet 项积出来的。QFT 06 篇有一圈重整化，但没有曲率热核。
 3. **Sen 的熵函数方法**：作为欧氏侧的对照，仓库只有结论。
-4. **纠缠积（entangling product）的完整代数版**（§3.6）：[QFT 9-02](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/02-operator-algebras-in-qft.md) 有代数语言，但没有"两侧荷相加为零"的缝合定理。
+4. **纠缠积（entangling product）的完整代数版**（§3.6）：[QFT 9-02](../../quantum-gravity/docs/04-operator-algebras-in-qft.md) 有代数语言，但没有"两侧荷相加为零"的缝合定理。
 
 这四条不影响读懂主线；卡住时按"结论级"处理即可。
 
@@ -246,7 +246,7 @@ $$\ddot\varrho+\frac{\varrho}{8}\left(\partial_u\bar q\right)^2=0 .$$
 
 <details markdown="1"><summary>点击显示答案</summary>
 
-**类型 III$_1$ 的困难**（QFT 局域代数的标准情形，[QFT 9-02](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/02-operator-algebras-in-qft.md)）：
+**类型 III$_1$ 的困难**（QFT 局域代数的标准情形，[QFT 9-02](../../quantum-gravity/docs/04-operator-algebras-in-qft.md)）：
 
 1. **没有迹**。类型 III 的 von Neumann 代数上不存在正规的半有限迹 $\mathrm{Tr}$，因此不能写 $\rho=\sum p_i|i\rangle\langle i|$，也不能定义 $\mathrm{Tr}\,\rho$。
 2. **没有密度矩阵**。任何态都是"奇异"的，不能由某个可积算符表示；只能作为代数上的线性泛函存在。
@@ -372,7 +372,7 @@ $$\frac{q}{2(1-q)}-\frac12=\frac{106}{45}.$$
 
 - V. Chandrasekaran, "An algebraic quantization of gravity from the null cone", arXiv:2611.34924v1（2026）。本仓库的原文抽取件不在版本控制内，阅读时以 arXiv 为准。
 - 论文 §1 的文献地图：微扰不可重整 [1]、圈量子引力的 Hamiltonian 约束 [3–6]、AdS/CFT 与纠缠熵 [7–10]、子区域代数与边缘模 [11–14]、零锥初值 [21–25]、JT 引力 [26]、三维引力 [27]、Virasoro TQFT [28]、Sen 的熵修正 [34]。
-- 本仓库的伴读：[QFT 第 9 阶段 04 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)（论文逐节复述）、[03 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)（JT）、[02 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/02-operator-algebras-in-qft.md)（算子代数）、[01 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md)（弯曲时空 QFT）。
+- 本仓库的伴读：[QFT 第 9 阶段 04 篇](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)（论文逐节复述）、[03 篇](../../quantum-gravity/docs/05-jt-gravity-gravitational-clock.md)（JT）、[02 篇](../../quantum-gravity/docs/04-operator-algebras-in-qft.md)（算子代数）、[01 篇](../../quantum-gravity/docs/03-qft-curved-spacetime-semiclassical.md)（弯曲时空 QFT）。
 - 几何前置：[GR 5s](../../general-relativity/docs/05s-first-order-gravity.md)、[7](../../general-relativity/docs/07-causal-structure.md)、[8](../../general-relativity/docs/08-null-hypersurface-geometry.md)、[10](../../general-relativity/docs/10-boundary-terms-action.md)、[12](../../general-relativity/docs/12-covariant-phase-space.md)。
 - 算符语言：[QFT 07s](../../qft-sm/docs/stage-04-qft-core/07s-phase-space-path-integral-and-ordering.md)（相空间路径积分、Weyl 排序、接触项）、[量子力学 03s2](../../quantum-mechanics/docs/03s2-phase-space-quantum-mechanics.md)（Wigner 函数与 Moyal 星积）。
 - 经典力学底座：[理论力学 9–10](../../classical-mechanics/docs/09-hamilton-equations-poisson-brackets.md)（辛形式）、[12](../../classical-mechanics/docs/12-constraints-dirac-theory.md)（约束与约化）。

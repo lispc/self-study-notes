@@ -1,24 +1,26 @@
 # AGENTS.md
 
-QFT/量子力学/凝聚态/广义相对论/数字电路/数学自学讲义仓库（"学习仓库"）。主要内容：根 `README.md`（书库入口）+ 十五本书各自一个顶层目录（数学线：`abstract-algebra/`、`topology/`、`analysis-pde/`、`algebraic-geometry/`、`number-theory/`、`logic-set-theory/`；物理线：`classical-mechanics/`、`electrodynamics/`、`general-relativity/`、`quantum-mechanics/`、`thermal-physics/`、`qft-sm/`、`condensed-matter/`、`string-twistor/`；计算机线：`digital-design/`；各含 `README.md` 路线图与 `docs/` 笔记）+ 论文阅读专栏 `paper-reading/`（`README.md` 是论文索引，`docs/` 是逐篇思路摘要）+ `serve.py`（本地预览服务器）。笔记为简体中文，含 LaTeX 公式。
+QFT/量子力学/凝聚态/广义相对论/数字电路/数学自学讲义仓库（"学习仓库"）。主要内容：根 `README.md`（书库入口）+ 十七本书各自一个顶层目录（数学线：`abstract-algebra/`、`topology/`、`analysis-pde/`、`algebraic-geometry/`、`number-theory/`、`logic-set-theory/`；物理线：`classical-mechanics/`、`electrodynamics/`、`general-relativity/`、`quantum-mechanics/`、`thermal-physics/`、`qft-sm/`、`condensed-matter/`、`computational-many-body/`、`quantum-gravity/`、`string-twistor/`；计算机线：`digital-design/`；各含 `README.md` 路线图与 `docs/` 笔记）+ 论文阅读专栏 `paper-reading/`（`README.md` 是论文索引，`docs/` 是逐篇思路摘要）+ `serve.py`（本地预览服务器）。笔记为简体中文，含 LaTeX 公式。
 
 ## 目录与文件约定
 
 - 仓库 = 多本"书"并列：`<书名>/README.md` 是该书的路线图/目录，`<书名>/docs/` 是笔记。
 - 量子力学书笔记路径：`quantum-mechanics/docs/NN-文档名.md`，平铺编号，与凝聚态书同风格，编号对应该书 README 目录的章号，留空位；氢原子一族为 06/06s/06s2/06s3。本书是 QFT 书与凝聚态书的共同上游。
-- QFT 书笔记路径：`qft-sm/docs/stage-XX-主题/NN-文档名.md`，编号按阶段内的学习顺序，留空位便于插入。原 stage-00-math 与 stage-02-quantum-mechanics 的内容已独立成量子力学书，这两个 stage 目录不再存在。
-- 凝聚态书笔记路径：`condensed-matter/docs/NN-文档名.md`，编号对应该书 README 目录的章号，留空位。
+- QFT 书笔记路径：`qft-sm/docs/stage-XX-主题/NN-文档名.md`，编号按阶段内的学习顺序，留空位便于插入。原 stage-00-math 与 stage-02-quantum-mechanics 已独立成量子力学书，原 stage-08-quantum-gravity 与 stage-09-algebraic-quantum-gravity 已独立成量子引力书（`quantum-gravity/`），这四个 stage 目录不再存在。
+- 凝聚态书笔记路径：`condensed-matter/docs/NN-文档名.md`，编号对应该书 README 目录的章号，留空位（原第四部分 14–23 章已独立成 `computational-many-body/`）。
+- 计算多体物理与量子化学书笔记路径：`computational-many-body/docs/NN-文档名.md`（01–10 含 01s），平铺编号，对应该书 README 目录章号；上游是量子力学书与凝聚态书。
+- 量子引力书笔记路径：`quantum-gravity/docs/NN-文档名.md`（01–06），平铺编号，对应该书 README 目录章号；上游是广义相对论书、理论力学书、量子力学书与 QFT 书，直接伴读 `paper-reading/` 首篇。
 - 数字电路书笔记路径：`digital-design/docs/NN-文档名.md`，编号对应该书 README 目录的章号，留空位；含 ```verilog / ```bash 代码块。物理书的单位/度规约定不适用于本书。
 - 热统书笔记路径：`thermal-physics/docs/NN-文档名.md`，编号对应该书 README 目录的章号，留空位。本书 $k_B$ 默认显式保留（不取自然单位），熵、温度公式以含 $k_B$ 的形式书写，首次出现说明；上游是量子力学书，下游是凝聚态书与 QFT 书。
 - 理论力学书笔记路径：`classical-mechanics/docs/NN-文档名.md`，编号对应该书 README 目录的章号，留空位。本书是仓库物理线的起点书（下游链：电动力学 → 量子力学 → 热统 → QFT/凝聚态）。
 - 电动力学书笔记路径：`electrodynamics/docs/NN-文档名.md`，编号对应该书 README 目录的章号，留空位。**单位制：高斯制主线**（Maxwell 方程组的无 $4\pi\varepsilon_0$ 形式，首次出现说明），SI 对照收进附录章；狭义相对论收官章与 QFT 书 stage-03 的协变电磁学笔记衔接，注意内容不重复。
-- 广义相对论书笔记路径：`general-relativity/docs/NN-文档名.md`，编号对应该书 README 目录的章号，留空位（补充材料用 `NNs`，如 `05s`）。度规号差 $\eta=\mathrm{diag}(-,+,+,+)$（Wald/Carroll 惯例，与 QFT 书相反，首次出现处给出对照），默认 $c=1$、显式保留 $G_N$。本书上游是理论力学书与电动力学书，下游是 QFT 书第 8 阶段（量子引力导览）与第 9 阶段（代数量子引力专题）。
+- 广义相对论书笔记路径：`general-relativity/docs/NN-文档名.md`，编号对应该书 README 目录的章号，留空位（补充材料用 `NNs`，如 `05s`）。度规号差 $\eta=\mathrm{diag}(-,+,+,+)$（Wald/Carroll 惯例，与 QFT 书相反，首次出现处给出对照），默认 $c=1$、显式保留 $G_N$。本书上游是理论力学书与电动力学书，下游是量子引力书（`quantum-gravity/`）与弦论书（`string-twistor/`）。
 - 论文阅读专栏笔记路径：`paper-reading/docs/NN-论文短名.md`，编号是篇目序号。每篇按"问题 → 关键想法 → 论证链 → 结论 → 前置清单"组织，概念首次出现时给仓库内相对路径链接（`../general-relativity/docs/...` 这类），不复制论文的完整推导。`paper-reading/README.md` 是论文索引，新增篇目要同步挂链接。
 - 数学六书笔记路径：`abstract-algebra/docs/NN-文档名.md`、`topology/docs/NN-文档名.md`、`analysis-pde/docs/NN-文档名.md`、`algebraic-geometry/docs/NN-文档名.md`、`number-theory/docs/NN-文档名.md`、`logic-set-theory/docs/NN-文档名.md`，平铺编号，对应该书 README 目录的章号，留空位便于后续随 Post-Millennium Problems 系列持续增补（补充章节用 `NNs`，如 `02s`）。物理书的自然单位/度规约定不适用于数学书，但笔记格式模板与 8 条数学渲染规避规则完全适用。
 - 弦论/扭量书笔记路径：`string-twistor/docs/NN-文档名.md`，平铺编号，对应该书 README 目录的章号，留空位。第一部分（CFT/SUSY）与第三部分（弦-膜/AdS-CFT）采用 $\eta=\mathrm{diag}(-,+,\dots,+)$；第二部分（扭量理论）对接 QFT 书第 7 阶段旋量螺旋度采用 $(+,-,-,-)$（复化后等价）。上游是 `topology/`（第 5–6 章）、`algebraic-geometry/`（第 9–11 章）、`number-theory/`（第 2、7、21 章）、`qft-sm/`（第 4–8 阶段）与 `general-relativity/`（第 1–5、7、13 章）。
-- 新增笔记后必须同步该书 README：十五本书统一把目录条目改为链接；论文阅读专栏同步 `paper-reading/README.md` 的篇目列表。`/<书>/` 目录页就是 README 渲染出来的，漏同步的笔记会出现在目录页底部的"README 未收录的笔记"清单里。
+- 新增笔记后必须同步该书 README：十七本书统一把目录条目改为链接；论文阅读专栏同步 `paper-reading/README.md` 的篇目列表。`/<书>/` 目录页就是 README 渲染出来的，漏同步的笔记会出现在目录页底部的"README 未收录的笔记"清单里。
 - 跨书引用用相对路径（如凝聚态笔记引用 QFT 笔记：`../../qft-sm/docs/stage-XX/...`）。
-- `serve.py` 是两层结构：`/` 书库首页按类别列书（`BOOKS` 字典现有十六项：十五本书 + 论文阅读；分类在 `CATEGORIES`，未归类的落到"其他"）；`/<书>/` 目录页直接渲染该书的 `README.md`（目录单源维护，不另做自动文件罗列），页尾自动附"README 未收录的笔记"兜底清单；新增书时在 `BOOKS` 加一行、在 `CATEGORIES` 对应类别里加 slug 即可。另外：`/<书>`（无尾斜杠）会 301 到 `/<书>/`，README 里的相对链接依赖这个尾斜杠。
+- `serve.py` 是两层结构：`/` 书库首页按类别列书（`BOOKS` 字典现有十八项：十七本书 + 论文阅读；分类在 `CATEGORIES`，未归类的落到"其他"）；`/<书>/` 目录页直接渲染该书的 `README.md`（目录单源维护，不另做自动文件罗列），页尾自动附"README 未收录的笔记"兜底清单；新增书时在 `BOOKS` 加一行、在 `CATEGORIES` 对应类别里加 slug 即可。另外：`/<书>`（无尾斜杠）会 301 到 `/<书>/`，README 里的相对链接依赖这个尾斜杠。
 
 ## 笔记格式模板
 

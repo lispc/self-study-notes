@@ -178,7 +178,7 @@
 
 *对标教材*：Peskin & Schroeder《An Introduction to Quantum Field Theory》、Schwartz《QFT and the Standard Model》、Weinberg《The Quantum Theory of Fields》Vols. I–III。
 
-- **多了什么**：传统 Peskin 完全不涉及的四大前沿板块——构造性 QFT 与 $\phi^4$ 平凡性（[04-08](qft-sm/docs/stage-04-qft-core/08-constructive-qft-triviality.md)）、格点场论（[04-09](qft-sm/docs/stage-04-qft-core/09-lattice-field-theory.md)）、现代散射振幅与旋量螺旋度 / $\mathcal{N}=4$ SYM（[第 7 阶段](qft-sm/docs/stage-07-amplitudes/01-spinor-helicity-parke-taylor.md)）、弯曲时空 QFT、算子代数、JT 引力与零锥代数量子引力（[第 9 阶段](qft-sm/docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md)）。
+- **多了什么**：传统 Peskin 完全不涉及的四大前沿板块——构造性 QFT 与 $\phi^4$ 平凡性（[04-08](qft-sm/docs/stage-04-qft-core/08-constructive-qft-triviality.md)）、格点场论（[04-09](qft-sm/docs/stage-04-qft-core/09-lattice-field-theory.md)）、现代散射振幅与旋量螺旋度 / $\mathcal{N}=4$ SYM（[第 7 阶段](qft-sm/docs/stage-07-amplitudes/01-spinor-helicity-parke-taylor.md)）、弯曲时空 QFT、算子代数、JT 引力与零锥代数量子引力（[第 9 阶段](quantum-gravity/docs/03-qft-curved-spacetime-semiclassical.md)）。
 - **少了什么**：
   - **有效场论（EFT）系统方法**：算符匹配、幂次计数、手征微扰论 $\chi$PT、重夸克有效理论 HQET；
   - **高能 QCD 与对撞机微扰核心**：深度非弹性散射（DIS）、部分子分布函数（PDF）、DGLAP 演化方程、红外/共线发散与 KLN 定理；
@@ -191,7 +191,7 @@
 
 *对标教材*：Ashcroft & Mermin《Solid State Physics》、Altland & Simons《Condensed Matter Field Theory》、Fradkin《Field Theories of Condensed Matter Physics》、Martin《Electronic Structure》、Szabo & Ostlund《Modern Quantum Chemistry》。
 
-- **多了什么（罕见的“双轨制全书”）**：上半本（01–13）覆盖常规固体物理 + 分数量子霍尔与拓扑序（[11s](condensed-matter/docs/11s-fractional-quantum-hall.md)、[12s](condensed-matter/docs/12s-topological-order.md)）+ Luttinger 液体（[20s](condensed-matter/docs/20s-luttinger-liquid.md)）；下半本（14–23）完整配齐从头算量子化学与计算多体物理大全（FCI/ED、MP2/CCSD(T)、DFT、GW/DMFT、CASSCF、DMRG/张量网络、量子嵌入、QMC、半经验与机器学习势）。
+- **多了什么（罕见的“双轨制全书”）**：上半本（01–13）覆盖常规固体物理 + 分数量子霍尔与拓扑序（[11s](condensed-matter/docs/11s-fractional-quantum-hall.md)、[12s](condensed-matter/docs/12s-topological-order.md)）+ Luttinger 液体（[20s](condensed-matter/docs/13s-luttinger-liquid.md)）；下半本（14–23）完整配齐从头算量子化学与计算多体物理大全（FCI/ED、MP2/CCSD(T)、DFT、GW/DMFT、CASSCF、DMRG/张量网络、量子嵌入、QMC、半经验与机器学习势）。
 - **少了什么**：
   - **无序与局域化**：Anderson 局域化标度理论、弱局域化、多体局域化（MBL）与随机矩阵；
   - **非平衡多体场论**：Keldysh 实时格林函数完整体系、Floquet 拓扑物态与介观输运散粒噪声；

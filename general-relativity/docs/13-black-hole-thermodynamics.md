@@ -193,7 +193,7 @@ $$\Delta A = \delta(16\pi G_N^2 M^2) = 32\pi G_N^2 M E \sim 16\pi G_N\hbar = 16\
 
 ### 4.3 量子破壁：Hawking 辐射定出精确比例常数
 
-1974–1975 年，Hawking 原本试图反驳 Bekenstein，却在计算恒星坍缩成黑洞背景上的自由量子场演化时（用 Bogoliubov 变换，完整推导见 [QFT 书第 9 阶段第 1 篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md)）震惊地发现：**量子真空涨落使黑洞向外发射精确的热谱辐射**（被视界外有效势修正以灰体因子），其温度严格由表面引力决定：
+1974–1975 年，Hawking 原本试图反驳 Bekenstein，却在计算恒星坍缩成黑洞背景上的自由量子场演化时（用 Bogoliubov 变换，完整推导见 [QFT 书第 9 阶段第 1 篇](../../quantum-gravity/docs/03-qft-curved-spacetime-semiclassical.md)）震惊地发现：**量子真空涨落使黑洞向外发射精确的热谱辐射**（被视界外有效势修正以灰体因子），其温度严格由表面引力决定：
 
 $$\boxed{\;T_H = \frac{\hbar\kappa}{2\pi k_B} \quad \left(\text{恢复 }c\text{：}T_H = \frac{\hbar\kappa}{2\pi c k_B}\right).\;}$$
 
@@ -263,9 +263,9 @@ $$T_H = \frac{\hbar}{k_B\beta} = \frac{\hbar\kappa}{2\pi k_B} = \frac{\hbar}{8\p
 经典广义相对论加半经典几何在这里抵达了它的边界，同时把两道最深刻的问题交给下游的量子场论与量子引力：
 
 1. **微观态计数与全息性**：统计力学（热统书第 7 章）告诉我们 $S = k_B\ln\Gamma$。那么对一个太阳质量的黑洞（$S_{\mathrm{BH}}/k_B \sim 10^{77}$），这 $\exp(A/4\ell_P^2)$ 个微观量子态究竟是什么自由度？为什么黑洞熵按边界**面积** $A$ 而非内部**体积** $V$ 标度？经典 Wald 荷与欧几里得路径积分虽然算出了精准的宏观熵值，却无法枚举微观希尔伯特空间里的态。
-   - **下游接口**：[QFT 书第 9 阶段第 4 篇（零锥正则量子引力与黑洞熵）](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)直接承接本书第 8 章（Raychaudhuri 面积上界）与第 12 章（边缘模与角点 boost 荷），展示在有限 $G_N$ 下如何通过面积算符谱与角点自由度给出微观态计数与对数修正。
+   - **下游接口**：[QFT 书第 9 阶段第 4 篇（零锥正则量子引力与黑洞熵）](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)直接承接本书第 8 章（Raychaudhuri 面积上界）与第 12 章（边缘模与角点 boost 荷），展示在有限 $G_N$ 下如何通过面积算符谱与角点自由度给出微观态计数与对数修正。
 2. **弯曲时空量子辐射与黑洞信息佯谬**：纯态物质坍缩为黑洞，若 Hawking 辐射始终是严格热态（混态）直到黑洞完全蒸发，初态到终态的演化将破坏量子力学的幺正性；要恢复幺正性，辐射的冯诺依曼熵必须遵循 **Page 曲线**，在 Page 时间后转而下降，这意味着必须理解视界内外纠缠与引力半经典反作用的精细结构。
-   - **下游接口**：[QFT 书第 9 阶段第 1 篇（弯曲时空量子场论与半经典引力）](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md)用 Bogoliubov 变换正面推导 Unruh/Hawking 效应与半经典反作用；随后的[算子代数篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/02-operator-algebras-in-qft.md)与[JT 引力与引力时钟篇](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)则进一步用代数方法重构广义熵 $S_{\mathrm{gen}}$。
+   - **下游接口**：[QFT 书第 9 阶段第 1 篇（弯曲时空量子场论与半经典引力）](../../quantum-gravity/docs/03-qft-curved-spacetime-semiclassical.md)用 Bogoliubov 变换正面推导 Unruh/Hawking 效应与半经典反作用；随后的[算子代数篇](../../quantum-gravity/docs/04-operator-algebras-in-qft.md)与[JT 引力与引力时钟篇](../../quantum-gravity/docs/05-jt-gravity-gravitational-clock.md)则进一步用代数方法重构广义熵 $S_{\mathrm{gen}}$。
 
 ## 小结
 
@@ -278,7 +278,7 @@ $$T_H = \frac{\hbar}{k_B\beta} = \frac{\hbar\kappa}{2\pi k_B} = \frac{\hbar}{8\p
 | Hawking 温度 | $T_H = \frac{\hbar\kappa}{2\pi k_B} = \frac{\hbar}{8\pi G_N M k_B}$ | 弯曲时空 QFT 辐射 / 欧几里得无锥奇点 $\beta = 2\pi/\kappa$ |
 | Bekenstein–Hawking 熵 | $S_{\mathrm{BH}} = \frac{k_B A}{4G_N\hbar} = \frac{k_B A}{4\ell_P^2}$ | 第一定律 + $T_H$ / Gibbons–Hawking 作用量 / Wald 荷 |
 
-本章完成了广义相对论书经典部分与量子世界之间的桥接：几何给出了定律骨架（第零至第三定律），统计与量子给出了血肉（$T_H$ 与 $S_{\mathrm{BH}}$），而微观态起源与信息守恒的深入推导正式转交 [QFT 书第 9 阶段](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md)。
+本章完成了广义相对论书经典部分与量子世界之间的桥接：几何给出了定律骨架（第零至第三定律），统计与量子给出了血肉（$T_H$ 与 $S_{\mathrm{BH}}$），而微观态起源与信息守恒的深入推导正式转交 [QFT 书第 9 阶段](../../quantum-gravity/docs/03-qft-curved-spacetime-semiclassical.md)。
 
 ## 自检问题
 
@@ -516,4 +516,4 @@ $$S = k_B\left(\tilde{\beta}\langle E\rangle + \ln Z\right) = \frac{k_B}{\hbar}\
 - **Wald**, *Quantum Field Theory in Curved Spacetime and Black Hole Thermodynamics*：第 5–7 章（黑洞热力学与 Wald 熵的权威专著）。
 - **Poisson**, *A Relativist's Toolkit*：§5.5（黑洞力学定律与 Killing 视界计算细节）。
 - **原始文献**：J. M. Bardeen, B. Carter, S. W. Hawking, *The Four Laws of Black Hole Mechanics*, Commun. Math. Phys. 31, 161 (1973)；J. D. Bekenstein, Phys. Rev. D 7, 2333 (1973)；S. W. Hawking, Commun. Math. Phys. 43, 199 (1975)；G. W. Gibbons & S. W. Hawking, Phys. Rev. D 15, 2752 (1977)。
-- **本仓库上下游**：上游见[第 6 章（Schwarzschild 解）](06-schwarzschild.md)、[第 8 章（零超曲面几何）](08-null-hypersurface-geometry.md)、[第 10 章（带边界作用量）](10-boundary-terms-action.md)、[第 12 章（协变相空间与守恒荷）](12-covariant-phase-space.md)与[热统书](../../thermal-physics/README.md)；下游见 [QFT 书第 9 阶段第 1 篇（弯曲时空量子场论与半经典引力）](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md)与[第 4 篇（零锥正则量子引力与黑洞熵）](../../qft-sm/docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)。
+- **本仓库上下游**：上游见[第 6 章（Schwarzschild 解）](06-schwarzschild.md)、[第 8 章（零超曲面几何）](08-null-hypersurface-geometry.md)、[第 10 章（带边界作用量）](10-boundary-terms-action.md)、[第 12 章（协变相空间与守恒荷）](12-covariant-phase-space.md)与[热统书](../../thermal-physics/README.md)；下游见 [QFT 书第 9 阶段第 1 篇（弯曲时空量子场论与半经典引力）](../../quantum-gravity/docs/03-qft-curved-spacetime-semiclassical.md)与[第 4 篇（零锥正则量子引力与黑洞熵）](../../quantum-gravity/docs/06-null-canonical-gravity-black-hole-entropy.md)。

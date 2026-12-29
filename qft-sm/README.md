@@ -1,8 +1,19 @@
 # 量子场论与标准模型
 
-> 面向已学过[理论力学](../classical-mechanics/README.md)、[电动力学](../electrodynamics/README.md)与[量子力学](../quantum-mechanics/README.md)（或具备等效本科数学物理基础）的自学者。主线观点：**量子场论是量子力学与狭义相对论的唯一自洽框架，标准模型则是由对称性与规范原理组装出的粒子物理总蓝图**——从经典场论与相对论量子力学出发，经标量场量子化、费曼图、QED 与重整化，补齐非阿贝尔规范理论与对称性破缺后组装出标准模型拉氏量，并延伸出三条现代前沿选学支线：现代振幅方法、量子引力导览、代数量子引力专题。
+> 面向已学过[理论力学](../classical-mechanics/README.md)、[电动力学](../electrodynamics/README.md)与[量子力学](../quantum-mechanics/README.md)（或具备等效本科数学物理基础）的自学者。主线观点：**量子场论是量子力学与狭义相对论的唯一自洽框架，标准模型则是由对称性与规范原理组装出的粒子物理总蓝图**——从经典场论与相对论量子力学出发，经标量场量子化、费曼图、QED 与重整化，补齐非阿贝尔规范理论与对称性破缺后组装出标准模型拉氏量，并延伸出构造性场论（*Post-Millennium Problem 4*）与现代散射振幅两条选学支线（原第 8–9 阶段量子引力内容已独立成书[量子引力与代数量子引力](../quantum-gravity/README.md)）。
 >
-> 参考主线教材：Schwartz《Quantum Field Theory and the Standard Model》（入门与计算主线）；Peskin & Schroeder《An Introduction to Quantum Field Theory》（标准参考）；Georgi《Lie Algebras in Particle Physics》（群论与对称性）；Zee《Quantum Field Theory in a Nutshell》（物理直觉补充）；前沿支线教材见各阶段注记。
+> 参考主线教材：Schwartz《Quantum Field Theory and the Standard Model》（入门与计算主线）；Peskin & Schroeder《An Introduction to Quantum Field Theory》（标准参考）；Georgi《Lie Algebras in Particle Physics》（群论与对称性）；Zee《Quantum Field Theory in a Nutshell》（物理直觉补充）；构造性场论与振幅参考见各阶段注记。
+
+---
+
+## 按目标选读路线
+
+| 学习目标 | 推荐阅读路径 |
+| --- | --- |
+| **标准模型最小主线（18 篇）** | 第 3 阶段 `01–03` → 第 4 阶段 `01–07` → 第 5 阶段 `01–03` → 第 6 阶段 `01–05` |
+| **构造性场论、格点与 *Post-Millennium Problem 4*** | 第 4 阶段 `06–09`（含 `08s`）→ 第 5 阶段 `03` → 第 6 阶段 `01, 03, 03s, 05` |
+| **通向弦论与扭量振幅** | 第 4 阶段 `05–07` → 第 6 阶段 `01` → 第 7 阶段 `01–02` → [弦论书](../string-twistor/README.md) |
+| **通向代数量子引力** | 第 4 阶段 `01–02, 07, 07s` → [量子引力书](../quantum-gravity/README.md) |
 
 ---
 
@@ -62,28 +73,13 @@
 1. [旋量螺旋度与 Parke–Taylor 公式](docs/stage-07-amplitudes/01-spinor-helicity-parke-taylor.md)：多胶子树图的组合爆炸为何被旋量螺旋度压缩成一行公式
 2. [$\mathcal{N}=4$ 超对称 Yang–Mills](docs/stage-07-amplitudes/02-n4-sym-hydrogen-atom.md)："21 世纪的氢原子"——共形性、可积性、正几何与 AdS/CFT 导览
 
-### 第 8 阶段：量子引力导览（选学）
-
-选读参考：Zwiebach《A First Course in String Theory》前 14 章；Rovelli《Quantum Gravity》；Reuter & Saueressig（渐近安全）。经典与几何前置见[广义相对论书](../general-relativity/README.md)。
-
-1. [为什么引力难量子化](docs/stage-08-quantum-gravity/01-why-quantum-gravity-is-hard.md)：$G_N$ 量纲灾难与微扰不可重整、有效场论视角的量子修正、背景独立性与时间问题、黑洞熵与信息——归结为四条验收标准
-2. [量子引力候选理论地图](docs/stage-08-quantum-gravity/02-quantum-gravity-candidates.md)：弦论、圈量子引力、渐近安全、CDT/因果集/扭量各回答了哪些标准、卡在哪里
-
-### 第 9 阶段：代数量子引力专题（选学）
-
-沿因果菱形/零锥上的代数量子引力路线补齐语言。目标样例：Chandrasekaran《An algebraic quantization of gravity from the null cone》（arXiv:2611.34924）的正文 §1–§6 与附录 A–C（读法地图见[论文阅读专栏首篇](../paper-reading/docs/01-null-cone-quantum-gravity.md)）。前置：第 4 阶段路径积分及其补充材料 07s、第 5 阶段规范对称性、第 8 阶段两篇、[广义相对论书](../general-relativity/README.md)第 [5s](../general-relativity/docs/05s-first-order-gravity.md)/[7](../general-relativity/docs/07-causal-structure.md)/[8](../general-relativity/docs/08-null-hypersurface-geometry.md)/[10](../general-relativity/docs/10-boundary-terms-action.md)/[12](../general-relativity/docs/12-covariant-phase-space.md) 章、[理论力学书第 12 章](../classical-mechanics/docs/12-constraints-dirac-theory.md)、[量子力学书 9s2](../quantum-mechanics/docs/09s2-second-quantization-rigor.md)（C*-代数与 GNS 入口）。
-
-1. [弯曲时空量子场论与半经典引力](docs/stage-09-algebraic-quantum-gravity/01-qft-curved-spacetime-semiclassical.md)：真空不唯一与 Bogoliubov 变换、Unruh/Hawking 效应、单圈有效作用量、Schwinger–Keldysh（in-in）形式、KMS 条件与半经典 Einstein 方程
-2. [QFT 中的算子代数](docs/stage-09-algebraic-quantum-gravity/02-operator-algebras-in-qft.md)：von Neumann 代数与型分类、GNS 构造、纯态延拓与型 I 因子——子区域代数的语言
-3. [JT 引力与引力时钟](docs/stage-09-algebraic-quantum-gravity/03-jt-gravity-gravitational-clock.md)：dilaton、二维因果菱形的完整量子化与粘合——四维纲领的二维热身
-4. [零锥正则引力与黑洞熵](docs/stage-09-algebraic-quantum-gravity/04-null-canonical-gravity-black-hole-entropy.md)：特征数据的正则结构、引力时钟与离散面积谱、Bekenstein–Hawking 熵及对数修正、有限 $G_N$ 下跃迁振幅的绝对收敛性
+> 注：原第 8 阶段（量子引力导览）与第 9 阶段（代数量子引力专题）共 6 篇已独立成书，见[量子引力与代数量子引力](../quantum-gravity/README.md)。
 
 ## 与其他书的接口
 
 - 上游是[理论力学书](../classical-mechanics/README.md)（Noether 定理、辛结构与约束理论）、[电动力学书](../electrodynamics/README.md)（狭义相对论与经典电磁场）与[量子力学书](../quantum-mechanics/README.md)（本书原第 0、2 阶段的全部内容）。
-- 上游几何底座是[广义相对论书](../general-relativity/README.md)：第 8 阶段导览只需知道 $S_{\mathrm{EH}}$ 的形式，第 9 阶段直接依赖其第 5s、7、8、10、11、12 章。
+- 下游量子引力分支：[量子引力与代数量子引力](../quantum-gravity/README.md)以本书第 4 阶段路径积分与 [07s 相空间路径积分](docs/stage-04-qft-core/07s-phase-space-path-integral-and-ordering.md)为直接场论上游，配合[广义相对论书](../general-relativity/README.md)支撑[论文阅读专栏首篇](../paper-reading/docs/01-null-cone-quantum-gravity.md)。
 - 与[热统书](../thermal-physics/README.md)：配分函数 $Z$ 与虚时路径积分（Wick 转动）是同一对象，有效作用量 $\Gamma[\phi]$ 是 Legendre–Fenchel 变换的场论翻版。
-- 与[凝聚态书](../condensed-matter/README.md)：声子与标量场量子化、准粒子与重整化、超导与 Higgs 机制、临界现象与 Wilson 重整化群、Goldstone 图与费曼图一一对应。
-- 下游前沿书：[弦论、共形场论与扭量几何](../string-twistor/README.md)——本书第 4–6 阶段以及第 7 阶段（旋量螺旋度与 $\mathcal{N}=4$ SYM）和第 8 阶段（量子引力导览）是该书的直接物理上游。
-- 与[论文阅读专栏](../paper-reading/README.md)：首篇（arXiv:2611.34924）以本书第 4 阶段 07s 与第 9 阶段四篇为直接伴读。
+- 与[凝聚态书](../condensed-matter/README.md)及[计算多体书](../computational-many-body/README.md)：声子与标量场量子化、准粒子与重整化、超导与 Higgs 机制、临界现象与 Wilson 重整化群、Goldstone 图与费曼图一一对应。
+- 下游前沿书：[弦论、共形场论与扭量几何](../string-twistor/README.md)——本书第 4–6 阶段以及第 7 阶段（旋量螺旋度与 $\mathcal{N}=4$ SYM）是该书的直接物理上游。
 - 与数学线及 *Post-Millennium Problem 4*：第 4 阶段 08s（严格构造性 RG 与 Balaban 纲领）衔接[分析与偏微分方程](../analysis-pde/README.md)第 1–2 章（测度与 Hilbert 空间谱理论），并与第 6 阶段 03s（QCD 手征破缺、动态夸克禁闭与 $\chi$PT）共同构成理解 *Post-Millennium Problem 4*（禁闭与手征对称性破缺）的完整伴读。

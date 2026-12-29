@@ -1,7 +1,7 @@
 # 超越 DFT：准粒子 GW 与动力学平均场 DMFT
 
-> 路线图位置：第四部分（多电子问题怎么算）· 第 17 章
-> 前置知识：[第 16 章](16-dft.md)（KS 框架与它的失灵清单——本章的出发点）；第 6 章[相互作用电子气](06-interacting-electron-gas.md)（屏蔽与介电函数、RPA、Fermi 液体与准粒子）；第 13 章[强关联浅尝](13-strong-correlations.md)（Hubbard 模型、原子极限、Hubbard 带、Mott 物理）；[QFT 书一圈重整化](../../qft-sm/docs/stage-04-qft-core/06-one-loop-renormalization.md)（Dyson 方程、自能与真空极化——本章的图语言直接来自那里）。
+> 路线图位置：计算多体物理与量子化学 · 第二部分（密度泛函与多体格林函数）· 第 4 章
+> 前置知识：[第 16 章](03-dft.md)（KS 框架与它的失灵清单——本章的出发点）；第 6 章[相互作用电子气](../../condensed-matter/docs/06-interacting-electron-gas.md)（屏蔽与介电函数、RPA、Fermi 液体与准粒子）；第 13 章[强关联浅尝](../../condensed-matter/docs/13-strong-correlations.md)（Hubbard 模型、原子极限、Hubbard 带、Mott 物理）；[QFT 书一圈重整化](../../qft-sm/docs/stage-04-qft-core/06-one-loop-renormalization.md)（Dyson 方程、自能与真空极化——本章的图语言直接来自那里）。
 > 学习目标：理解为什么激发态谱必须用格林函数的语言（谱函数 = 光电发射实验的直接预言）；会从 Dyson 方程读出"自能 = 一切相互作用修正"，并推出 GW 近似的逻辑（用第 6 章的屏蔽 $W$ 做一阶自能）；理解 DMFT 的映射（晶格 → 自洽杂质）与原子极限下 $\Sigma(\omega) = U^2/4\omega$ 的 Hubbard 带劈裂；把 FCI → HF → MP2/CC → DFT → GW/DMFT 串成一张"在哪里做近似"的完整地图。
 >
 > 记号约定：原子单位（同第 14 章）。频率为实轴或 Matsubara 视上下文注明；$\mu$ 为化学势，半满 Hubbard 模型取 $\mu = U/2$（粒子–空穴对称点）。
@@ -104,7 +104,7 @@ $$G(\omega) = \frac{\omega}{\omega^2 - U^2/4} \qquad\Longrightarrow\qquad \Sigma
 | GW | 自能取 $iGW$ | $N^4$ | 能隙/激发谱 | 顶角、强关联 |
 | DMFT | $\Sigma$ 局域化 | 多项式+求解器 | Mott、f 电子 | 非局域关联 |
 
-三条读法：(i) **变近似的位置**——波函数（FCI→CC）、密度（DFT）、格林函数（GW/DMFT），三种货币各有汇率；(ii) **变近似的哲学**——微扰截断（MP2、GW）可系统改进但需要小参数，变分猜形式（DFT）与映射猜结构（DMFT）无小参数但能碰强关联；(iii) **指数墙永远在场**——每种方法都是在墙下选择哪一块砖不去搬。至于更远的岛——多参考（[第 18 章](18-multireference-casscf.md)）、激发态（[第 19 章](19-excited-states.md)）、张量网络（[第 20 章](20-dmrg-tensor-networks.md)）、嵌入方法（[第 21 章](21-embedding-methods.md)）——它们各自是这张地图上某处的放大镜。
+三条读法：(i) **变近似的位置**——波函数（FCI→CC）、密度（DFT）、格林函数（GW/DMFT），三种货币各有汇率；(ii) **变近似的哲学**——微扰截断（MP2、GW）可系统改进但需要小参数，变分猜形式（DFT）与映射猜结构（DMFT）无小参数但能碰强关联；(iii) **指数墙永远在场**——每种方法都是在墙下选择哪一块砖不去搬。至于更远的岛——多参考（[第 18 章](05-multireference-casscf.md)）、激发态（[第 19 章](06-excited-states.md)）、张量网络（[第 20 章](07-dmrg-tensor-networks.md)）、嵌入方法（[第 21 章](08-embedding-methods.md)）——它们各自是这张地图上某处的放大镜。
 
 ## 小结
 
