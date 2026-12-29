@@ -1,6 +1,6 @@
 # 数论与自守形式
 
-> 面向具备微积分、线性代数、复变函数基础，并配合阅读[抽象代数](../abstract-algebra/README.md)、[拓扑学](../topology/README.md)、[分析与偏微分方程](../analysis-pde/README.md)与[代数几何](../algebraic-geometry/README.md)的自学者。全书共 **33 篇**，采用**“菱形六篇结构”**：从共同起点（$\zeta$ 函数与经典 $L$-函数）出发，向四条并行学科干线（解析与加性 / 代数与类域论 / 二次型、丢番图几何与可判定性 / 模形式、谱论与自守表示）展开，最终在顶层汇流至 **BSD、岩泽主猜想、朗兰兹互反律（*Post-Millennium Problem 1*）与 Bloch–Kato / Tamagawa 数猜想（*Post-Millennium Problem 2*）**。
+> 面向具备微积分、线性代数、复变函数基础，并配合阅读[抽象代数](../abstract-algebra/README.md)、[拓扑学](../topology/README.md)、[分析与偏微分方程](../analysis-pde/README.md)与[代数几何](../algebraic-geometry/README.md)的自学者。全书共 **36 篇**，采用**“菱形六篇结构”**：从共同起点（$\zeta$ 函数与经典 $L$-函数）出发，向四条并行学科干线（解析与加性 / 代数与类域论 / 二次型、丢番图几何与可判定性 / 模形式、谱论与自守表示）展开，最终在顶层汇流至 **BSD、岩泽主猜想、朗兰兹互反律（*Post-Millennium Problem 1*）与 Bloch–Kato / Tamagawa 数猜想（*Post-Millennium Problem 2*）**。
 >
 > 注：为保持全仓库 60 余处跨书链接不断裂，已有笔记（`01`–`14` 与 `02s`–`07s`）保持原文件名不动；同一章的第二篇补充用 `NNs2`（如 `07s2`），目录顺序按知识体系重新编排。
 >
@@ -15,7 +15,7 @@
 
 ## 按目标选读路线
 
-不必从头硬啃全部 33 篇——按目标选一条最短通路即可：
+不必从头硬啃全部 36 篇——按目标选一条最短通路即可：
 
 | 学习目标 | 推荐阅读路径 |
 | --- | --- |
@@ -24,7 +24,7 @@
 | **二次型、丢番图几何、希尔伯特第十问题与模型论** | `03s → 04 → 17 → 18 → 19 → 20 → 24 → 25 → 25s`（配合 `10, 22`） |
 | **模性、Serre 猜想与费马大定理** | `05 → 05s → 07 → 17 → 22 → 07s2`（配合 `18, 23`） |
 | **魔群月光（模形式一侧）** | `07 → 19 → 07s3`（配合抽象代数 `08`、弦论 `01s`） |
-| **Langlands 互反律与 GRH（*Post-Millennium Problem 1*）** | `01 → 02 → 03 → 04 → 05 → 06 → 07 → 21 → 08 → 09`（配合代数几何 `04–07`） |
+| **Langlands 互反律、局部/函数域与 GRH（*Post-Millennium Problem 1*）** | `01 → 02 → 03 → 04 → 05 → 06 → 07 → 21 → 08 → 08s → 26 → 27 → 09`（配合代数几何 `04–07, 15`） |
 | **BSD、岩泽理论与 Bloch–Kato（*Post-Millennium Problem 2*）** | `04 → 05s → 06 → 07 → 17 → 18 → 22 → 10 → 23 → 11`（配合代数几何 `02, 08`） |
 | **Alpöge 2026 RH/GRH 证明路线** | `01 → 02 → 02s → 03 → 03s → 04 → 04s → 05s → 07 → 07s → 08`（见[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)） |
 
@@ -74,6 +74,7 @@
    - 7s2. [模 $p$ 伽罗瓦表示、Serre 模性猜想与 Taylor–Wiles 方法](docs/07s2-mod-p-galois-representations-serre-conjecture.md)：模形式与椭圆曲线的模 $p$ 表示、奇性与 Brauer–Nesbitt、Ramanujan $691$ 同余与 $\Delta\equiv f_{11}\pmod{11}$、Serre 猜想弱/强形式（Artin 导子水平与权配方）、Tate 曲线判别法与 Ribet 降水平（重算 Frey 曲线 $(N,k)=(2,2)$）、Mazur 形变环与 $R=\mathbb{T}$、Taylor–Wiles 补丁法中奇性的作用、Khare–Wintenberger 换素数归纳
    - 7s3. [模函数、Hauptmodul 与格的 Theta 级数](docs/07s3-modular-functions-hauptmoduln-lattice-theta-series.md)：McKay 观察 $196884=1+196883$、价公式证明 $j\colon X(1)\cong\mathbb{P}^1$ 与规范 Hauptmodul $J=j-744$、$\Gamma_0(N)$ 亏格公式与 $\eta$ 商 Hauptmodul（$T_{2B}=\eta(\tau)^{24}/\eta(2\tau)^{24}+24$）、Fricke 对合与 $\Gamma_0(p)^+$、Riemann–Hurwitz 加类数重算 Ogg 的十五个超奇异素数（$X_0(37)^+=$ `37a1`）、Faber 多项式与复制公式 $2T_2J=J^2-393768$、Rademacher 公式与 $e^{4\pi\sqrt n}$ 增长、偶幺模格 Theta 级数的模性（$\Theta_{E_8}=E_4$、Milnor 等谱环面、Niemeier 格）、$\Theta_\Lambda=E_4^3-720\Delta$ 与 $\Theta_\Lambda/\Delta=j-720$、Conway–Norton 月光猜想的模形式陈述
 8. [$\mathrm{GL}_n(\mathbb{A}_{\mathbb{Q}})$ 的尖点自守表示与自守 $L$-函数](docs/08-cuspidal-automorphic-representations.md)：从 $n=1,2$ 推广到 $\mathrm{GL}_n(\mathbb{A}_{\mathbb{Q}})$、尖点条件的精确含义与作用、幺正归一化、Flath 受限张量积分解与 Satake 参数、自守 $L$-函数 $L(s,\pi)$、完备化 $\Lambda(s,\pi)$、对偶表示 $\tilde{\pi}$ 与 Godement–Jacquet 函数方程
+   - 8s. [局部朗兰兹对应、Weil–Deligne 表示、Arthur 参数与 $\lambda=1/4$ Maass 波形](docs/08s-local-langlands-weil-deligne-arthur.md)：局部 Weil 群 $W_F$ 与 Grothendieck $\ell$-进单值定理、Weil–Deligne 表示 $(r,N)$（算通 Tate 曲线 Steinberg 表示）、$\mathrm{GL}_n(F)$ 光滑容许表示与 Bernstein–Zelevinsky 片段分类、局部朗兰兹对应（LLC）与阿基米德位 $W_{\mathbb{R}}/W_{\mathbb{C}}$、Ramanujan 缓增性与 Arthur 参数（$\mathrm{SL}_2(\mathbb{C})$ 因子刻画非缓增谱）、Sato–Tate 分布律，以及 $\lambda=1/4$ Maass 尖点波形与偶二维 Artin 表示的代数性猜想
 
 ### 第六篇：算术几何、特殊值与现代大猜想（全书汇流）
 
@@ -82,6 +83,8 @@
 23. [$p$-进 $L$-函数与岩泽理论（Iwasawa Main Conjecture）](docs/23-p-adic-l-functions-iwasawa-theory.md)：Kummer 同余与 Kubota–Leopoldt $p$-进 $L$-函数（含 $p$-进测度）、岩泽代数 $\Lambda=\mathbb{Z}_p[[T]]$ 与 Weierstrass 预备定理、岩泽类数公式 $e_n=\mu p^n+\lambda n+\nu$、Iwasawa 主猜想（Mazur–Wiles / Rubin）与 Herbrand–Ribet 定理（$p=691\mid B_{12}$）、椭圆曲线岩泽主猜想（Kato + Skinner–Urban）与 Mazur 控制定理
 9. [朗兰兹互反律、大黎曼猜想与函子性](docs/09-langlands-reciprocity-and-grh.md)：完整陈述 *Post-Millennium Problem 1*、拆解 $L(M,s)=L(s-k/2,\pi)$ 中的 $-k/2$ 偏移、逐条推演五大推论（$L(H^k)$ 临界线、$\zeta_X$ 半整数零点与整数极点、任意亏格曲线与阿贝尔簇模性、Artin 猜想、动机来源的朗兰兹函子性），以及全系列经典特例总表
 11. [Bloch–Kato 猜想与 Tamagawa 数猜想](docs/11-bloch-kato-tamagawa-number-conjecture.md)：从 Beilinson 到 Bloch–Kato、极简 $p$-进 Hodge 理论与晶体局部条件 $H^1_f(\mathbb{Q}_p,V_p)$、广义 $\text{Ш}(M)$ 与 Tamagawa 数 $\operatorname{Tam}(M)=1$、完整陈述 Kings Conjectures 1.2.3 & 1.2.4（*Post-Millennium Problem 2*）及大一统验算总表
+26. [$p$-进 Hodge 理论、Fontaine–Mazur 猜想与权重-单值性猜想](docs/26-p-adic-hodge-fontaine-mazur-weight-monodromy.md)：Tate 的 $\mathbb{C}_p(k)$ 上同调与 Hodge–Tate 分解、Fontaine 四大周期环（$B_{\mathrm{HT}}, B_{\mathrm{dR}}, B_{\mathrm{cris}}, B_{\mathrm{st}}$ 与 $p$-进 $2\pi i$ 元素 $t=\log([\varepsilon])$）、晶体 $\subset$ 半稳定 $\subset$ de Rham $\subset$ Hodge–Tate 层级与 Berger $p$-进单值定理、Fontaine–Mazur 猜想及阿贝尔簇权重 $\{0,1\}$ 刻画、Deligne 权重-单值性猜想（Jacobson–Morozov 单值过滤）与 Scholze Perfectoid 空间倾倒等价突破
+27. [函数域朗兰兹、Drinfeld 模与 Shtuka 入门](docs/27-function-field-langlands-drinfeld-shtukas.md)：数域与函数域罗塞塔石碑（全局 $\mathrm{Frob}_q$ 与二维曲面 $C\times_{\mathbb{F}_q}C$）、秩 $r$ Drinfeld 模（Carlitz 模与显式类域论、Drinfeld 1974 证 $\mathrm{GL}_2$ 朗兰兹）、Shtuka（带零/极双腿的向量丛 Frobenius 修改、秩 1 退化为 Lang 同源）、Drinfeld–L. Lafforgue 迹公式合龙证毕 $\mathrm{GL}_r$ 朗兰兹与广义 Ramanujan、V. Lafforgue 多腿 $G$-Shtuka 与游览算子，以及 Fargues–Fontaine 曲线、混合特征局部 Shtuka 与“数域 Shtuka”梦境
 
 ---
 
@@ -89,4 +92,4 @@
 
 - 上游是[抽象代数](../abstract-algebra/README.md)（第 4–6 章：有限域、伽罗瓦群、群表示与对偶表示）、[拓扑学](../topology/README.md)（第 1 章：局部紧致群与 Haar 测度）、[分析与偏微分方程](../analysis-pde/README.md)（第 2–4 章：Hilbert 空间谱理论、Hilbert–Schmidt 核、三线定理、Jensen 公式与 Mellin 变换）以及[代数几何](../algebraic-geometry/README.md)（第 2、2s、4–8 章：椭圆曲线、CM 形式群与 Chowla–Selberg 周期、Hasse–Weil $\zeta_X(s)$、Weil 猜想、$\ell$-进上同调、Grothendieck 动机与 Beilinson 猜想）。
 - 第 3 章的 $L(s,\chi_4)$ 直接对应代数几何第 4 章的圆 Zeta 函数 $\zeta_C(s)=\zeta(s-1)/L(s,\chi_4)$；第 7、22 章对应代数几何第 2、4 章的 $E$ 与 $L(E,s)$；第 15 章的 Kloosterman–Weil 界衔接代数几何第 5 章的 Weil 猜想并与第 21 章 Kuznetsov 迹公式闭环；第 18 章的 Lubin–Tate 形式群呼应代数几何第 2s 章。
-- 第 02s、03s、04s、05s、07s 五篇补充章与代数几何第 02s 章共同组成[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)（Alpöge 2026 RH/GRH 证明路线）的完整工具箱；第 9 章收束 *Post-Millennium Problem 1*；第 10、11、22、23 章配合[代数几何第 8 章](../algebraic-geometry/docs/08-motivic-cohomology-beilinson-conjectures.md)收束 *Post-Millennium Problem 2*（BSD、岩泽主猜想与 Bloch–Kato / Tamagawa 数猜想）。第 07s3 章（模函数、Hauptmodul 与格的 Theta 级数）与[抽象代数第 8 章](../abstract-algebra/docs/08-finite-simple-groups-sporadic-monster.md)（有限单群、Leech 格与魔群）、[弦论第 1s 章](../string-twistor/docs/01s-vertex-operator-algebras-monstrous-moonshine.md)（顶点算子代数与月光猜想的证明）共同组成魔群月光专题。第 20、24、25s 章衔接[论文阅读第 4 篇](../paper-reading/docs/04-openai-arithmetic-tensor-geometry.md)（OpenAI 算术张量几何与丢番图大猜想系列导读）；第 25、25s 章与新书[数理逻辑与公理集合论](../logic-set-theory/README.md)（ZFC、力迫法、超滤/超幂与大基数、决定性公理）互为姊妹接口。
+- 第 02s、03s、04s、05s、07s 五篇补充章与代数几何第 02s 章共同组成[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)（Alpöge 2026 RH/GRH 证明路线）的完整工具箱；第 8、8s、9、26、27 章配合[代数几何第 15 章](../algebraic-geometry/docs/15-etale-fundamental-group-anabelian-p-curvature.md)（平展基本群、远阿贝尔截面猜想与 $p$-曲率）构成完整朗兰兹纲领与 *Post-Millennium Problem 1* 的纵深板块；第 10、11、22、23、26 章配合[代数几何第 8 章](../algebraic-geometry/docs/08-motivic-cohomology-beilinson-conjectures.md)收束 *Post-Millennium Problem 2*（BSD、岩泽主猜想与 Bloch–Kato / Tamagawa 数猜想）。第 07s3 章（模函数、Hauptmodul 与格的 Theta 级数）与[抽象代数第 8 章](../abstract-algebra/docs/08-finite-simple-groups-sporadic-monster.md)（有限单群、Leech 格与魔群）、[弦论第 1s 章](../string-twistor/docs/01s-vertex-operator-algebras-monstrous-moonshine.md)（顶点算子代数与月光猜想的证明）共同组成魔群月光专题。第 20、24、25s 章衔接[论文阅读第 4 篇](../paper-reading/docs/04-openai-arithmetic-tensor-geometry.md)（OpenAI 算术张量几何与丢番图大猜想系列导读）；第 25、25s 章与新书[数理逻辑与公理集合论](../logic-set-theory/README.md)（ZFC、力迫法、超滤/超幂与大基数、决定性公理）互为姊妹接口。
