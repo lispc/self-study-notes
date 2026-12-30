@@ -1,8 +1,8 @@
 # 拓扑学
 
-> 面向具备大学工科数学基础（微积分、线性代数、复变函数）的自学者。全书共 **11 篇**，分三部分展开：第一部分打下点集拓扑、曲面基本群、同调/上同调与 Lefschetz 迹公式的公共底座；第二部分建立纤维丛、主丛联络与 Chern–Weil 示性类，并延伸至高阶同伦群、分类空间 $BG$ 与 Eilenberg–MacLane 空间 $K(G,q)$（支撑[代数几何第四部分](../algebraic-geometry/README.md)、[弦论、共形场论与扭量几何](../string-twistor/README.md)与[凝聚态广义对称性](../condensed-matter/README.md)）；第三部分沿着**低维流形拓扑与几何**一路攀升——从复变多值性与黎曼面单值化，穿过 Thurston 三维几何化与 Ricci 流（庞加莱猜想），直抵四维流形的怪异 $\mathbb{R}^4$、Donaldson 瞬子模空间与 Seiberg–Witten 方程。
+> 面向具备大学工科数学基础（微积分、线性代数、复变函数）的自学者。全书共 **13 篇**，分三部分展开：第一部分打下点集拓扑、曲面基本群、同调/上同调与 Lefschetz 迹公式的公共底座；第二部分建立纤维丛、主丛联络与 Chern–Weil 示性类，并延伸至高阶同伦群、分类空间 $BG$ 与 Eilenberg–MacLane 空间 $K(G,q)$（支撑[代数几何第四部分](../algebraic-geometry/README.md)、[弦论、共形场论与扭量几何](../string-twistor/README.md)与[凝聚态广义对称性](../condensed-matter/README.md)）；第三部分沿着**低维流形拓扑与几何**一路攀升——从复变多值性与黎曼面单值化，穿过 Thurston 三维几何化与 Ricci 流（庞加莱猜想），直抵四维流形的怪异 $\mathbb{R}^4$、Donaldson/Seiberg–Witten 理论，以及 *Post-Millennium Problem 6* 的四维地理学（Rokhlin、$11/8$ 猜想、Furuta $10/8$）与植物学（Kirby 演算、Fintushel–Stern 纽结手术、Cork 与 Gluck 扭转）。
 >
-> 参考主线教材：Munkres《Topology》；Hatcher《Algebraic Topology》；Nakahara《Geometry, Topology and Physics》；Milnor & Stasheff《Characteristic Classes》；Miranda《Algebraic Curves and Riemann Surfaces》；Farb & Margalit；Scott《The Geometries of 3-Manifolds》；Morgan & Tian；Scorpan《The Wild World of 4-Manifolds》。
+> 参考主线教材：Munkres《Topology》；Hatcher《Algebraic Topology》；Nakahara《Geometry, Topology and Physics》；Milnor & Stasheff《Characteristic Classes》；Miranda《Algebraic Curves and Riemann Surfaces》；Farb & Margalit；Scott《The Geometries of 3-Manifolds》；Morgan & Tian；Scorpan《The Wild World of 4-Manifolds》；Gompf & Stipsicz《4-Manifolds and Kirby Calculus》。
 
 ---
 
@@ -29,6 +29,8 @@
 8. [单值化定理、双曲曲面密铺与 Teichmüller 空间](docs/08-uniformization-hyperbolic-surfaces-teichmuller.md)：Koebe–Poincaré 单值化定理（$\mathbb{CP}^1, \mathbb{C}, \mathbb{H}/\mathbb{D}$）、Gauss–Bonnet 锁死曲率符号与面积 $4\pi(g-1)$、双曲正 $4g$-边形密铺与 Fuchs 群、裤子分解与 Fenchel–Nielsen 坐标（$\dim_{\mathbb{R}}\mathcal{T}_g = 6g - 6$）
 9. [三维流形、Thurston 几何化、Mostow 刚性与 Ricci 流](docs/09-three-manifolds-geometrization-ricci-flow.md)：素分解（$S^2$）与 JSJ 分解（不可压缩 $T^2$）、Thurston 八种标准几何、2D vs 3D 四大鸿沟与 Mostow 刚性定理（体积成为拓扑不变量）、Hamilton–Perelman 带手术 Ricci 流（圆球坍缩精确解与 $\mathcal{W}$-熵）证毕庞加莱猜想
 10. [四维流形奇异世界：怪异 $\mathbb{R}^4$、Donaldson 理论与 Seiberg–Witten 方程](docs/10-four-manifolds-exotic-r4-donaldson-seiberg-witten.md)：群同构算法不可判定性与 Whitney 技巧在 $2+2=4$ 失效、相交形式 $Q_X$ 与 $E_8$ 矩阵、Freedman 定理（Casson 柄）vs Donaldson 对角化定理（$\mathrm{SU}(2)$ 瞬子 5 维模空间 $\mathcal{M}_1$、Uhlenbeck 紧化与 $\mathbb{CP}^2$ 锥配边）、怪异 $\mathbb{R}^4$ 与四维光滑庞加莱猜想、Seiberg–Witten 阿贝尔磁单极子方程
+12. [四维流形地理学：自旋结构、Rokhlin 定理、$11/8$ 猜想与 Furuta $10/8$ 定理](docs/12-four-manifold-geography-rokhlin-11-8-furuta.md)：不定幺模二次型分类与奇偶型、自旋流形（$w_2=0$）与 Rokhlin 定理（Atiyah–Singer 指标与四元数因子证明 $\sigma\equiv 0\pmod{16}$）、$K3$ 曲面手算 $Q_{K3}=-2E_8\oplus 3H$ 与 Matsumoto $11/8$ 猜想（*Post-Millennium Problem 6* 地理学）、$\mathrm{Pin}(2)$-等变 Seiberg–Witten 有限维逼近与 Furuta $10/8$ 定理（含 $10/8+4$ 进展）
+13. [四维流形植物学：Kirby 演算、Fintushel–Stern 纽结手术、Cork 与怪异 4-流形](docs/13-four-manifold-botany-kirby-calculus-knot-surgery-corks.md)：四维柄体分解与 Kirby 框化链环（环绕矩阵读出 $Q_M$、柄滑动与吹起/吹下、可数性论证）、Seiberg–Witten 基本类与 Taubes/连通和消失定理、Fintushel–Stern 纽结手术 $\mathcal{SW}_{X_K}=\mathcal{SW}_X\cdot\Delta_K(e^{2[T]})$ 批量造无穷多怪异 $K3$、有理爆破、Cork 软木塞定理与 Gluck 扭转（*Post-Millennium Problem 6* 植物学）
 
 ## 与其他书的接口
 

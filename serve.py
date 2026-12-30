@@ -21,8 +21,8 @@ PORT = int(os.environ.get("PORT", "9000"))
 # 书名目录 → (书的显示名, 一句话描述)
 BOOKS = {
     "abstract-algebra": ("抽象代数", "群、环、域、有限域、伽罗瓦理论、群表示、同调代数、群上同调与谱序列——现代数学各分支的公共代数语言"),
-    "topology": ("拓扑学", "从点集拓扑、同调上同调、纤维丛示性类到高阶同伦群、Eilenberg–MacLane 空间 K(G,q) 与 2D/3D/4D 低维流形几何"),
-    "analysis-pde": ("分析与偏微分方程", "从测度、Hilbert 空间与复分析进阶工具，走向 Sobolev 空间、Stokes 算子谱、Navier–Stokes PDE 与湍流反常耗散"),
+    "topology": ("拓扑学", "从点集拓扑、同调上同调、纤维丛示性类到高阶同伦群、K(G,q)，以及 2D/3D/4D 流形几何、光滑四维地理学与植物学"),
+    "analysis-pde": ("分析与偏微分方程", "从测度、Hilbert 空间、复分析与对数位势理论，走向 Sobolev 空间、Stokes 算子谱、Navier–Stokes PDE 与湍流反常耗散"),
     "algebraic-geometry": ("代数几何", "从多项式零点、椭圆曲线与概形，到有限域点计数、Weil 猜想与 Grothendieck 动机"),
     "number-theory": ("数论与自守形式", "从黎曼 ζ 函数与经典 L-函数家族，经阿代尔与模形式，走向尖点自守表示、朗兰兹互反律与大黎曼猜想"),
     "logic-set-theory": ("数理逻辑与公理集合论", "从 ZFC、序数基数与选择公理光谱出发，经哥德尔 L、HOD、Cohen 力迫与大基数天梯，走向决定性公理 AD、平稳塔与现代内模型前沿"),
@@ -30,7 +30,7 @@ BOOKS = {
     "electrodynamics": ("电动力学", "场概念与狭义相对论的诞生地——通向 QFT 的第一座桥"),
     "general-relativity": ("广义相对论", "时空几何即引力：从微分几何到零超曲面与带边界的作用量——量子引力的经典入口"),
     "quantum-mechanics": ("量子力学", "从旧量子论到多体语言——QFT 与凝聚态的共同上游"),
-    "thermal-physics": ("热力学与统计力学", "宏观唯象开路、微观统计为主体、公理化封顶——凝聚态与 QFT 统计工具的源头"),
+    "thermal-physics": ("热力学与统计力学", "宏观唯象开路、微观统计为主体、公理化封顶，含一维量子可积系统（Bethe Ansatz、Yang–Baxter、TBA 与 QTM）——凝聚态与 QFT 统计工具的源头"),
     "qft-sm": ("量子场论与标准模型", "从经典场论、费曼图与重整化走到标准模型拉氏量，含构造性场论与现代散射振幅支线"),
     "condensed-matter": ("凝聚态物理入门导论", "从晶格振动、能带论到超导、相变、拓扑物态、强关联，以及 FDQC/QCA、SPT 群上同调、格点反常与广义对称性分类"),
     "computational-many-body": ("计算多体物理与量子化学", "从精确对角化与高斯基组出发，经 MP2/CCSD(T)、DFT、GW/DMFT 到 DMRG、嵌入、QMC 与机器学习势的从头算方法阶梯"),

@@ -48,9 +48,15 @@
 26. [Boltzmann 输运方程](docs/26-boltzmann-transport-equation.md)：碰撞项与分子混沌假设、H 定理、弛豫时间近似（在金属中的应用见[凝聚态书第 3 章](../condensed-matter/docs/03-free-electron-gas.md)）
 27. [线性响应与涨落–耗散](docs/27-linear-response-fluctuation-dissipation.md)：Onsager 倒易关系、Brown 运动与 Einstein 关系（严格量子形式见[量子力学书第 10 篇](../quantum-mechanics/docs/10-linear-response-kubo.md)，量子输运见[凝聚态书第 10 章](../condensed-matter/docs/10-quantum-transport.md)）
 
+### 第六部分：精确可解模型与量子可积系统
+
+28. [量子可积系统入门：Bethe Ansatz、Yang–Baxter 方程与 Baxter $T$–$Q$ 方程](docs/28-quantum-integrability-bethe-ansatz-yang-baxter.md)：一维 XXZ 自旋链的坐标 Bethe Ansatz 与快度参数化、六顶点模型 $R$-矩阵与 Yang–Baxter 方程、单值矩阵与对易传递矩阵族（无穷守恒荷）、代数 Bethe Ansatz 与开链 Sklyanin 双行传递矩阵、Baxter $T$–$Q$ 方程与融合 Plücker 恒等式
+29. [弦假设、热力学 Bethe Ansatz（TBA）、Yang–Yang 变分原理与量子传递矩阵](docs/29-string-hypothesis-tba-yang-yang-qtm.md)：磁振子束缚态与 Takahashi–Suzuki 连分数弦分类、Vladimirov/EKS 单解反例、Bethe–Takahashi 计数方程与 Yang–Yang 熵变分推出 TBA 及 $Y$-系统（含 $\beta=0$ 精确解 $\eta_n = n(n+2)$）、不依赖弦假设的量子传递矩阵（QTM / 列传递矩阵），以及 Li–Batchelor（2026）对典型本征态弦假设的严格证明路线
+
 ## 与其他书的接口
 
 - 上游是[量子力学书](../quantum-mechanics/README.md)：第 11 章复用其密度矩阵语言；第 12 章的费米/玻色分布与 [9s](../quantum-mechanics/docs/09s-fermi-dirac-derivation.md) 互补——那里问"凭什么"，这里算"怎么用"。
 - 下游是[凝聚态书](../condensed-matter/README.md)：Fermi–Dirac 分布在[第 3 章](../condensed-matter/docs/03-free-electron-gas.md)投入使用；声子热容（Einstein/Debye）留在凝聚态书[第 2 章](../condensed-matter/docs/02-lattice-vibrations-phonons.md)，本书不重复；相变写到临界指数为止，重整化群在[第 9 章](../condensed-matter/docs/09-phase-transitions-criticality.md)；Boltzmann 方程的金属应用与量子输运分别在[第 3 章](../condensed-matter/docs/03-free-electron-gas.md)与[第 10 章](../condensed-matter/docs/10-quantum-transport.md)。
 - 与[QFT 书](../qft-sm/README.md)的接口：配分函数 $Z$ 与路径积分的虚时形式是同一对象（Wick 转动后温度对应虚时周期），见[路径积分笔记](../qft-sm/docs/stage-04-qft-core/07-path-integral.md)——QFT 与临界现象共享同一套数学。
 - 第 20 章的 Landauer 原理与[数字电路书](../digital-design/README.md)联动：计算能耗的物理下限。
+- 第 28–29 章（量子可积系统、Bethe Ansatz、TBA 与 QTM）横向衔接[凝聚态书 13s（Luttinger 液体与一维 XXZ）](../condensed-matter/docs/13s-luttinger-liquid.md)、[QFT 书 $\mathcal{N}=4$ SYM 可积性](../qft-sm/docs/stage-07-amplitudes/02-n4-sym-hydrogen-atom.md)，并依赖[分析与 PDE 第 8 章（对数位势与复零点分布）](../analysis-pde/docs/08-logarithmic-potential-equilibrium-measure-complex-zeros.md)。

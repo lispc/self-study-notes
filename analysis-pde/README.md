@@ -16,9 +16,10 @@
 2. [Hilbert 空间、正交投影与谱理论](docs/02-hilbert-spaces-spectral-theory.md)：内积完备化、正交分解与唯一投影、Bessel 与 Parseval 等式、Riesz 表示定理、伴随算子、紧自伴算子谱定理与二阶矩有效秩不等式 $\operatorname{rank} T \ge (\operatorname{tr} T)^2 / \operatorname{tr}(T^2)$
 3. [积分核算子与 Hilbert–Schmidt 算子](docs/03-integral-kernels-hilbert-schmidt.md)：平方可积核与紧算子、伴随核 $K^*(x,y)=\overline{K(y,x)}$、Hilbert–Schmidt 恒等式 $\lVert T\rVert_{\mathrm{HS}}^2 = \operatorname{tr}(T^*T) = \iint \lvert K\rvert^2 = \sum \lvert\lambda_n\rvert^2$、有限矩阵核配对作为 Kudla 跷跷板的原型
 
-### 第二部分：复分析进阶工具
+### 第二部分：复分析进阶工具与位势理论
 
 4. [复分析进阶工具：三线定理、Jensen 公式与 Mellin 变换](docs/04-advanced-complex-analysis-tools.md)：Pringsheim 正系数定理、Hadamard 三线定理、Jensen 公式与 Littlewood 引理（盒内零点计数）、Mellin 变换与平滑权（$1/n - 1/y$ 对应分母 $z(z+1)$）
+8. [对数位势理论、平衡测度与复零点分布](docs/08-logarithmic-potential-equilibrium-measure-complex-zeros.md)：归一化多项式对数位势与分布 Poisson 方程 $\Delta_w V_\mu = 2\pi\mu$、跨曲线法向导数跳变与 Sokhotski–Plemelj 公式、对数能量泛函与平衡测度（手算 Chebyshev 反正弦律与高斯外场 Wigner 半圆律）、辐角原理与 Rouché 指数精度零点定位、弱收敛两排点反例及共同围道多平移零点分配
 
 ### 第三部分：偏微分方程、Navier–Stokes 与湍流理论
 
@@ -29,5 +30,5 @@
 ## 与其他书的接口
 
 - 下游是[数论与自守形式](../number-theory/README.md)：第 4 章的 Pringsheim 定理支撑 [02s Landau 正性定理](../number-theory/docs/02s-pnt-perron-zero-free-landau.md)，三线定理与 Jensen 公式支撑 [03s 二次扭转零密度](../number-theory/docs/03s-mobius-reciprocity-zero-density.md)；第 2–3 章的 Hilbert–Schmidt 核、谱定理与有效秩不等式直接支撑 [07s 酉群对偶对与 Theta 提升跷跷板](../number-theory/docs/07s-unitary-dual-pairs-theta-lifts-seesaw.md)及[论文阅读第 2 篇](../paper-reading/docs/02-alpoge-rh-grh-proof-atlas.md)。
-- 与物理线[理论力学](../classical-mechanics/README.md)与[热统书](../thermal-physics/README.md)：第 6–7 章的 Navier–Stokes PDE 与湍流统计理论直接承接[理论力学第 16 章（连续介质与流体力学）](../classical-mechanics/docs/16-fluid-mechanics-navier-stokes.md)与[热统书第 17 章（涨落理论）](../thermal-physics/docs/17-fluctuation-theory.md)。
+- 与物理线[理论力学](../classical-mechanics/README.md)与[热统书](../thermal-physics/README.md)：第 6–7 章的 Navier–Stokes PDE 与湍流统计理论直接承接[理论力学第 16 章（连续介质与流体力学）](../classical-mechanics/docs/16-fluid-mechanics-navier-stokes.md)与[热统书第 17 章（涨落理论）](../thermal-physics/docs/17-fluctuation-theory.md)；第 8 章的对数位势跳变与辐角原理零点匹配直接支撑[热统书第 29 章（XXZ 弦假设、TBA 与 QTM）](../thermal-physics/docs/29-string-hypothesis-tba-yang-yang-qtm.md)。
 - 与物理线[量子力学书](../quantum-mechanics/README.md)：第 2 章的 Hilbert 空间与伴随/自伴算子是量子力学形式体系与 [09s2 二次量子化严格版](../quantum-mechanics/docs/09s2-second-quantization-rigor.md) 的严格数学对应。
