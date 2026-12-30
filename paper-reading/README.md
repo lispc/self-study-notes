@@ -19,6 +19,16 @@
     - 理论力学：[9 Hamilton 方程与 Poisson 括号](../classical-mechanics/docs/09-hamilton-equations-poisson-brackets.md)（辛形式与括号）、[12 约束与 Dirac 理论](../classical-mechanics/docs/12-constraints-dirac-theory.md)（约化相空间）
     - 量子力学：[03s2 相空间量子力学](../quantum-mechanics/docs/03s2-phase-space-quantum-mechanics.md)（Weyl 排序、Wigner 函数）、[09s2 二次量子化的严格版本](../quantum-mechanics/docs/09s2-second-quantization-rigor.md)（C*-代数与 GNS）、[14s 量子信息](../quantum-mechanics/docs/14s-quantum-information.md)（迹距离与保真度）
 
+### 第 5 篇 · [Hanyu Xue：规范-时间对偶与有限对称性的格点分类](docs/05-xue-gauge-time-duality-finite-symmetries.md)
+
+- **原文**：Hanyu Xue, *Gauge-Time Duality and the Classification of Finite Symmetries*（[arXiv:2607.06279](https://arxiv.org/abs/2607.06279)，2026 年 12 月版，61 页）
+- **主线**：对称跃迁代数与抽象输运代数（$H^{d+2}(K(G,q),\mathbb{R}/\mathbb{Z})$）→ 规范-时间对偶（$\mathcal{A}_U'=\mathcal{A}_T$ 且反线性同构）→ 胞腔骨架上的 QCA 守恒流（$H^2(G,Q_1)$ 与高维 $H^{d+1-m}(K(G,q),Q_m)$）→ 相容截断 patch 与余链辅助空间显式构造 FDQC → 任意维数有限阿贝尔 $(q-1)$-form 对称性的 sFDQC 滤过分类主定理 → 1D 交错区间 $W_2$、Bockstein 统计与 3D 分支膜障碍。
+- **核心前置**：
+    - 凝聚态物理：[12s 拓扑序](../condensed-matter/docs/12s-topological-order.md)、[14 FDQC、QCA 与 GNVW 指标](../condensed-matter/docs/14-fdqc-qca-gnvw-index.md)、[15 SPT 群上同调、Else–Nayak 指标与格点反常](../condensed-matter/docs/15-spt-group-cohomology-lattice-anomalies.md)、[16 广义对称性、拓扑激发统计公理与格点对称性分类](../condensed-matter/docs/16-generalized-symmetries-statistics-classification.md)
+    - 抽象代数：[7 模、张量积与范畴](../abstract-algebra/docs/07-modules-tensors-categories.md)、[9 同调代数、群上同调与谱序列入门](../abstract-algebra/docs/09-homological-algebra-group-cohomology-spectral-sequences.md)
+    - 拓扑学：[3 同调与上同调入门](../topology/docs/03-homology-and-cohomology.md)、[11 高阶同伦群、分类空间与 Eilenberg–MacLane 空间](../topology/docs/11-higher-homotopy-classifying-spaces-eilenberg-maclane.md)
+    - 量子场论：[第四部分 3s QCD 手征破缺与禁闭](../qft-sm/docs/stage-06-standard-model/03s-chiral-symmetry-breaking-confinement-hadrons.md)、[5 反常相消](../qft-sm/docs/stage-06-standard-model/05-anomalies-ckm-neutrinos-bsm.md)
+
 ---
 
 ## 数学

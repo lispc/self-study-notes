@@ -34,6 +34,12 @@
 12. [拓扑物态入门](docs/12-topological-phases.md)：Berry 相、SSH 模型、TKNN/Chern 数、拓扑绝缘体（[补充材料：拓扑序——长程纠缠、规范结构与弦网](docs/12s-topological-order.md)）
 13. [强关联浅尝](docs/13-strong-correlations.md)：Mott 绝缘体、Hubbard 模型、超交换、高温超导悬案（[补充材料：一维的无费米面世界——Luttinger 液体与玻色化](docs/13s-luttinger-liquid.md)）
 
+### 第四部分：量子电路、SPT 与广义对称性（现代多体拓扑进阶）
+
+14. [有限深度量子电路（FDQC）、量子元胞自动机（QCA）与 GNVW 指标](docs/14-fdqc-qca-gnvw-index.md)：格点局域算符代数、FDQC 与短程纠缠、QCA 与 $\alpha\otimes\alpha^{-1}\in\mathrm{FDQC}$、一维 GNVW 指标与完备性（$Q_1 \cong \mathbb{Q}_{\gt 0}^\times \cong \bigoplus_p \mathbb{Z}\ln p$）、加辅助自由度稳定等价与高维 $Q_m$（$Q_2=0$、三维非平凡 Clifford QCA）
+15. [SPT 相的群上同调构造、Else–Nayak 边缘指标与格点 't Hooft 反常](docs/15-spt-group-cohomology-lattice-anomalies.md)：对称 FDQC 与 1D 簇态 $H^2(G,U(1))$ 射影边缘模、Chen–Gu–Liu–Wen 群上同调固定点与 Levin–Gu 模型、Else–Nayak 区间截断 $H^3(G,U(1))$ 完整推导、非逐点化/无 SRE 基态/规范化三重障碍与二维磁盘边界 GNVW 障碍 $H^2(G, Q_1)$
+16. [广义对称性、拓扑激发统计公理与格点对称性分类](docs/16-generalized-symmetries-statistics-classification.md)：$(q-1)$-form 高阶形式对称性（Toric code 混合反常与 Yang–Mills 中心对称性统一）、格点余链与背景 $q$-form 规范场/规范化、拓扑激发构形公理与输运代数（$H^{d+2}(K(G,q), \mathbb{R}/\mathbb{Z})$ 与 T-junction）、规范-时间对偶与任意维数滤过分类定理总览
+
 > 注：原第四部分“多电子问题怎么算——近似阶梯（FCI/MP2/CCSD(T)/DFT/GW/DMFT/CASSCF/激发态/DMRG/嵌入/QMC/ML 势）”共 11 篇已独立成书，见[计算多体物理与量子化学](../computational-many-body/README.md)。
 
 ## 与量子力学书、QFT 书、计算多体书的接口
@@ -45,3 +51,4 @@
 - 第 7、8 章（磁性、超导）←→ 自发对称性破缺、Goldstone、希格斯机制（[电弱统一](../qft-sm/docs/stage-06-standard-model/02-electroweak-unification.md)）
 - 第 9 章（重整化群）←→ [Wilson 有效理论视角](../qft-sm/docs/stage-04-qft-core/06-one-loop-renormalization.md)
 - 下游计算方法：第 4、6、13 章（能带论、Hartree–Fock、强关联）直接衔接独立新书[计算多体物理与量子化学](../computational-many-body/README.md)（FCI/CCSD(T)/DFT/GW/DMFT/DMRG/QMC）。
+- 第四部分数学底座与前沿伴读：第 14–16 章直接衔接[抽象代数第 9 章](../abstract-algebra/docs/09-homological-algebra-group-cohomology-spectral-sequences.md)（群上同调、Bockstein 与谱序列）、[拓扑学第 11 章](../topology/docs/11-higher-homotopy-classifying-spaces-eilenberg-maclane.md)（CW 骨架与 $K(G,q)$ 上同调）、[QFT 书反常与禁闭](../qft-sm/docs/stage-06-standard-model/03s-chiral-symmetry-breaking-confinement-hadrons.md)，并直接伴读[论文阅读第 5 篇](../paper-reading/docs/05-xue-gauge-time-duality-finite-symmetries.md)（Hanyu Xue, arXiv:2607.06279）。
