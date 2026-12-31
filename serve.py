@@ -22,7 +22,7 @@ PORT = int(os.environ.get("PORT", "9000"))
 BOOKS = {
     "abstract-algebra": ("抽象代数", "群、环、域、有限域、伽罗瓦理论、群表示、同调代数、群上同调与谱序列——现代数学各分支的公共代数语言"),
     "topology": ("拓扑学", "从点集拓扑、同调上同调、纤维丛示性类到高阶同伦群、K(G,q)，以及 2D/3D/4D 流形几何、光滑四维地理学与植物学"),
-    "analysis-pde": ("分析与偏微分方程", "从测度、Hilbert 空间、复分析与对数位势理论，走向 Sobolev 空间、Stokes 算子谱、Navier–Stokes PDE 与湍流反常耗散"),
+    "analysis-pde": ("分析与偏微分方程", "从测度、Hilbert 空间、复分析与对数位势理论，走向 Sobolev 空间、Stokes 算子谱、Navier–Stokes PDE、湍流反常耗散、Ricci 流与 Monge–Ampère 几何分析"),
     "algebraic-geometry": ("代数几何", "从多项式零点、椭圆曲线与概形，到有限域点计数、Weil 猜想与 Grothendieck 动机"),
     "number-theory": ("数论与自守形式", "从黎曼 ζ 函数与经典 L-函数家族，经阿代尔与模形式，走向尖点自守表示、朗兰兹互反律与大黎曼猜想"),
     "logic-set-theory": ("数理逻辑与公理集合论", "从 ZFC、序数基数与选择公理光谱出发，经哥德尔 L、HOD、Cohen 力迫与大基数天梯，走向决定性公理 AD、平稳塔与现代内模型前沿"),

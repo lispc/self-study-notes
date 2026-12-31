@@ -8,7 +8,7 @@
 
 - **[抽象代数](abstract-algebra/README.md)** — 群、环、域、有限域 $\mathbb{F}_{p^n}$、伽罗瓦理论、群表示、散在单群，以及同调代数、群上同调与谱序列，数学线的共同代数地基。
 - **[拓扑学](topology/README.md)** — 点集拓扑、基本群、同调与上同调、纤维丛与示性类、高阶同伦群与 Eilenberg–MacLane 空间 $K(G,q)$，以及 2D/3D/4D 低维流形拓扑（含光滑四维地理学 $11/8$ 与植物学 Kirby/纽结手术）。
-- **[分析与偏微分方程](analysis-pde/README.md)** — 测度与 $L^p$ 空间、Hilbert 空间谱理论、积分核算子、复分析与对数位势理论，以及 Sobolev 空间、椭圆与 Stokes 算子谱、Navier–Stokes 数学理论与湍流反常耗散。
+- **[分析与偏微分方程](analysis-pde/README.md)** — 测度与 $L^p$ 空间、Hilbert 空间谱理论、积分核算子、复分析与对数位势理论，以及 Sobolev 空间、椭圆与 Stokes 算子谱、Navier–Stokes 数学理论、湍流反常耗散、Ricci 流与 Monge–Ampère 几何分析。
 - **[代数几何](algebraic-geometry/README.md)** — 从仿射/射影簇、椭圆曲线与阿贝尔簇，走到概形与点函子、Hasse–Weil Zeta 函数、Weil 猜想、$\ell$-进平展上同调与 Grothendieck 动机。
 - **[数论与自守形式](number-theory/README.md)** — 从黎曼 $\zeta$ 函数、Dirichlet / Dedekind / Artin $L$-函数，经 $p$-进数、阿代尔环与模形式，合龙到尖点自守表示、朗兰兹互反律与大黎曼猜想。
 - **[数理逻辑与公理集合论](logic-set-theory/README.md)** — 从 ZFC、选择公理光谱、哥德尔可构造宇宙 $L$ 与 Cohen 力迫法出发，攀登大基数天梯与决定性公理（$\mathrm{AD}$），通向平稳塔、$\mathrm{HOD}$ 二分与 $\mathbb{P}_{\max}$ 内模型前沿。

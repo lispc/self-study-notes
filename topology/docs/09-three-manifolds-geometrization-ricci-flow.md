@@ -116,6 +116,8 @@ $$\boxed{\;r(t) = \sqrt{r_0^2 - 2(n - 1)\,t}!}$$
 2. **带手术的 Ricci 流（Ricci flow with surgery）**：每当某根细颈快要 pinch 断时，**拿起手术刀精准切掉细颈、在两个断口各自平滑封上 3-球帽 $B^3$**，然后继续开跑 Ricci 流！（且由无局部坍缩定量控制手术尺度，保证手术**不会在有限时间内堆积成无穷次**！）
 3. **有限消光时间（Finite Extinction Time）**：对于单连通流形（$\pi_1(M) = \{1\}$），通过监测极小面积 2-球面宽度，Perelman 证明整块流形必在**有限时间**内全部蒸发成有限个 $S^3$！逆着每次手术把球帽重新缝回去（连通和 $S^3 \# S^3 = S^3$！），**原始流形 $M$ 必同胚于 $S^3$！**（而在一般非单连通情形下，长期演化自动在薄部切出不可压缩环面 $T^2$、厚部趋于双曲 $\mathbb{H}^3$，同时完整证毕 Thurston 几何化猜想！）
 
+> 完整的几何分析与 PDE 推导（DeTurck 技巧与短时存在性、$\partial_t R = \Delta R + 2\lvert\mathrm{Ric}\rvert^2$ 与 Hamilton 极大值原理、Perelman $\mathcal{F}/\mathcal{W}$-熵单调性与 $\kappa$-无局部坍缩定理、雪茄/Bryant 孤子计算）见[分析与偏微分方程第 9 章：Ricci 流与几何分析](../../analysis-pde/docs/09-ricci-flow-hamilton-perelman.md)。
+
 ---
 
 ## 小结

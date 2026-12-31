@@ -18,7 +18,7 @@
 
 $$\left[\frac{\rho}{2\pi}\right] = c_1(TX) \in H^2(X, \mathbb{R})!$$
 
-**Calabi 猜想（1954 提出，丘成桐 1978 年完整证明，获 1982 年菲尔兹奖）**：在紧 Kähler 流形 $X$ 上，给定**任何**代表 $c_1(TX)$ 的实闭 $(1,1)$-形式 $\rho'$，在每一个 Kähler 类 $[\omega]$ 中都存在**唯一**的 Kähler 度规 $\omega' = \omega + i\partial\bar\partial\varphi$，使其 Ricci 形式恰好等于 $\rho'$！（证明核心是求解高度非线性的**复 Monge–Ampère 方程** $\det(h_{i\bar j} + \partial_i\partial_{\bar j}\varphi) = e^F \det(h_{i\bar j})$ 的先验估计！）
+**Calabi 猜想（1954 提出，丘成桐 1978 年完整证明，获 1982 年菲尔兹奖）**：在紧 Kähler 流形 $X$ 上，给定**任何**代表 $c_1(TX)$ 的实闭 $(1,1)$-形式 $\rho'$，在每一个 Kähler 类 $[\omega]$ 中都存在**唯一**的 Kähler 度规 $\omega' = \omega + i\partial\bar\partial\varphi$，使其 Ricci 形式恰好等于 $\rho'$！（证明核心是求解高度非线性的[**复 Monge–Ampère 方程**](../../analysis-pde/docs/11-complex-monge-ampere-yau-calabi-conjecture.md) $\det(h_{i\bar j} + \partial_i\partial_{\bar j}\varphi) = e^F \det(h_{i\bar j})$ 的先验估计！）
 
 特别地，取 $\rho' = 0$，我们得到 **Calabi–Yau（CY）流形的四重等价刻画**（一般再要求单连通或 $h^{p,0}=0$ 对 $0\lt p\lt n$，排除复环面等可约情况）：
 
